@@ -1,0 +1,119 @@
+/** Supported UI languages. */
+export type Lang = "en" | "vi" | "ru";
+
+/** Jurisdiction flows offered by the checker. */
+export type Jurisdiction = "eu" | "vn" | "ru";
+
+/** Risk verdict levels, shared across jurisdictions. */
+export type VerdictKey = "high" | "limited" | "minimal";
+
+/** Status chip kinds for obligations. */
+export type ChipKind = "now" | "from";
+
+/** A single quiz question's localized text: question + option labels. */
+export interface QText {
+  text: string;
+  options: Record<string, string>;
+}
+
+/** Localized quiz text for one jurisdiction. */
+export interface JurisdictionQuizText {
+  questions: Record<string, QText>;
+}
+
+/** Localized verdict text: display label + explanatory detail. */
+export interface VerdictText {
+  label: string;
+  detail: string;
+}
+
+/** Localized obligation text. */
+export interface ObligationText {
+  title: string;
+  desc: string;
+}
+
+/** Localized result-screen text for one jurisdiction. */
+export interface JurisdictionResultText {
+  intro: string;
+  verdicts: Record<VerdictKey, VerdictText>;
+  obligations: Record<string, ObligationText>;
+  fines: { title: string; text: string };
+  note: { title: string; text: string };
+  steps: string[];
+}
+
+/** Shared UI chrome text (header, hero, cards, quiz shell, result shell, footer). */
+export interface UiText {
+  langLabel: string;
+  free: string;
+  hero: { badge: string; title: string; subtitle: string; trust: string };
+  steps: { jurisdiction: string; quiz: string; result: string };
+  jurisdictionCards: Record<
+    Jurisdiction,
+    { name: string; laws: string; desc: string; start: string }
+  >;
+  quiz: {
+    progressOf: string;
+    back: string;
+    next: string;
+    seeResults: string;
+    selectHint: string;
+  };
+  result: {
+    title: string;
+    riskLevelLabel: string;
+    meter: Record<VerdictKey, string>;
+    obligationsTitle: string;
+    stepsTitle: string;
+    chipNow: string;
+    chipFrom: string;
+    priorityBadge: string;
+    ctaTitle: string;
+    ctaPrimary: string;
+    ctaSecondary: string;
+    restart: string;
+    print: string;
+  };
+  footer: string;
+}
+
+/** Complete dictionary for one language. */
+export interface Dictionary {
+  ui: UiText;
+  quiz: Record<Jurisdiction, JurisdictionQuizText>;
+  results: Record<Jurisdiction, JurisdictionResultText>;
+}
+
+/** One question in a data-driven quiz definition (ids resolved via the dictionary). */
+export interface QuizQuestionDef {
+  id: string;
+  options: readonly string[];
+}
+
+/** A computed obligation for the result screen. */
+export interface ObligationResult {
+  /** Key into Dictionary.results[jurisdiction].obligations. */
+  key: string;
+  chip: ChipKind;
+  /** Required when chip === "from", e.g. "02.08.2027". */
+  chipDate?: string;
+  /** Marks the obligation as priority (highlighted chip). */
+  priority?: boolean;
+}
+
+/** The outcome of evaluating a completed quiz. */
+export interface QuizOutcome {
+  verdict: VerdictKey;
+  obligations: ObligationResult[];
+}
+
+/** Data-driven quiz definition per jurisdiction, rendered generically. */
+export interface QuizDef {
+  id: Jurisdiction;
+  questions: readonly QuizQuestionDef[];
+  evaluate: (answers: Record<string, string>) => QuizOutcome;
+}
+
+/** Application step of the funnel. */
+export type Step = "jurisdiction" | "quiz" | "result";
