@@ -28,6 +28,15 @@ export default function LanguageSwitcher({ lang, label }: LanguageSwitcherProps)
             key={code}
             href={LANG_HREF[code]}
             aria-current={active ? "true" : undefined}
+            onClick={() => {
+              // remember the explicit choice — the "/" gate and /pay/ gate
+              // respect it instead of the browser language
+              try {
+                localStorage.setItem("regkits.lang", code);
+              } catch {
+                /* private mode */
+              }
+            }}
             className={`rounded-full px-2.5 py-1.5 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 sm:text-sm ${
               active ? "bg-navy-900 text-white" : "text-slate-600 hover:bg-slate-100"
             }`}

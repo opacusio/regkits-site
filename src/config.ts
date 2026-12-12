@@ -28,11 +28,11 @@ export const CHECKOUT: Record<
   Jurisdiction,
   { url: string; price: string }
 > = {
-  eu: { url: "PENDING", price: "$149" }, // Paddle checkout (EU AI Act Kit Core) — while PENDING, mailto invoice
-  vn: { url: "/pay#vn", price: "₫1,9M" }, // VietQR BIDV (ИП) on the /pay page
-  ru: { url: "/pay#ru", price: "₽9 900" }, // СБП QR Сбер (ИП Копылов А.П.) on the /pay page.
+  eu: { url: "PENDING", price: "$149" }, // Paddle checkout (EU AI Act Kit Core) — while PENDING, mailto invoice (page: /pay/en/)
+  vn: { url: "/pay/vn/", price: "₫1,9M" }, // VietQR BIDV (ИП) — dedicated VN payment page
+  ru: { url: "/pay/ru/", price: "₽9 900" }, // СБП QR Сбер (ИП Копылов А.П.) — dedicated RU payment page
   // YooKassa: как только в личном кабинете ЮKassa появится «ссылка на оплату»
-  // (yookassa.ru/...), вставьте её сюда вместо "/pay#ru" — кнопка на экране
+  // (yookassa.ru/...), вставьте её сюда вместо "/pay/ru/" — кнопка на экране
   // результата сама начнёт открывать быстрый чекаут (ссылки начинаются с http
   // и открываются в новой вкладке автоматически).
 };
@@ -40,8 +40,8 @@ export const CHECKOUT: Record<
 /** Tripwire: personal full report sold straight from the result screen. */
 export const TRIPWIRE: Record<Jurisdiction, { url: string; price: string }> = {
   eu: { url: "PENDING", price: "$24" }, // mailto invoice while Paddle is pending
-  vn: { url: "/pay#vn", price: "₫390K" }, // VietQR BIDV on the /pay page
-  ru: { url: "/pay#ru", price: "₽1 990" }, // СБП QR Сбер on the /pay page
+  vn: { url: "/pay/vn/", price: "₫390K" }, // VietQR BIDV — dedicated VN payment page
+  ru: { url: "/pay/ru/", price: "₽1 990" }, // СБП QR Сбер — dedicated RU payment page
 };
 
 /** Manual-order mailto fallbacks (used while checkout URLs are "PENDING"). */

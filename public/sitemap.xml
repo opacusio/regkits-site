@@ -10,6 +10,9 @@
   <url><loc>https://regkits.com/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://regkits.com/243-fz/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://regkits.com/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://regkits.com/pay/ru/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/pay/vn/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/pay/en/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/tools/policy-generator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/tools/chatbot-disclosure/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>

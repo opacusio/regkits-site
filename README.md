@@ -93,15 +93,18 @@ the matching locale variant (`/landing/ru/#pricing`, `/landing/en/#pricing-en`,
 All buy-kit CTAs read from a single place: `src/config.ts`.
 
 - `CHECKOUT` — primary kit per jurisdiction (`eu` Paddle `$149` — while `url: "PENDING"`,
-  the button falls back to `ORDER_MAILTO`; `vn` → `/pay#vn` VietQR BIDV; `ru` → `/pay#ru`
-  СБП/transfer to the ИП). Paste a real `https://` checkout URL and the result-screen
-  button opens it in a new tab automatically.
+  the button falls back to `ORDER_MAILTO`; `vn` → `/pay/vn/` VietQR BIDV; `ru` → `/pay/ru/`
+  СБП/transfer to the ИП). Paste a real `https://` checkout URL (e.g. the ЮKassa payment
+  link) and the result-screen button opens it in a new tab automatically. Payment pages are
+  split per language: `/pay/ru/` (СБП + реквизиты ИП), `/pay/vn/` (VietQR BIDV),
+  `/pay/en/` (invoice) — `/pay/` remains the combined overview and auto-routes RU/VI
+  visitors unless a `#ru`/`#vn` anchor is present.
 - `TRIPWIRE` / `TRIPWIRE_MAILTO` — the personal-report offer (same PENDING → mailto logic).
 - `FORM_ENDPOINT` — e-mail capture (formsubmit.co; click the activation email once).
 - `ANALYTICS` / `SITE_VERIFICATION` — paste IDs; while `"PENDING"` nothing is rendered.
 - The landing's own payment buttons live in `public/landing/index.html` in the `CONFIG`
   object (`tg`, `pay152Ru`, `pay152En`, `payAiRu`, `payAiEn`, `payAiVi`, `paySubRu`,
-  `paySubEn`, …). RU/VN buttons already point at `/pay#ru` / `/pay#vn`; EN buttons are
+  `paySubEn`, …). RU/VN buttons already point at `/pay/ru/` / `/pay/vn/`; EN buttons are
   `mailto:` invoice requests — replace them with Paddle checkout URLs when ready.
 - `TELEGRAM_CHANNEL` / `TELEGRAM_SUPPORT` = https://t.me/regkits (created).
 - Run `npm run build` and redeploy (see above) after any config change.
