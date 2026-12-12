@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://regkits.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://regkits.com/landing/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://regkits.com/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/243-fz/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/pay/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/tools/chatbot-disclosure/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/tools/deadline-calculator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/tools/ai-label/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>

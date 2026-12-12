@@ -1,0 +1,55 @@
+name: Deploy to Cloudflare Pages
+
+# Авто-деплой в существующий Pages-проект "regkits" через wrangler.
+# Срабатывает ТОЛЬКО если в секретах репозитория заданы
+# CLOUDFLARE_API_TOKEN и CLOUDFLARE_ACCOUNT_ID.
+# Если вы используете интеграцию Cloudflare Pages ↔ GitHub
+# ("Connect to Git"), этот workflow просто пропускается.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for Cloudflare credentials
+        id: cfg
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -n "$CF_TOKEN" ] && [ -n "$CF_ACCOUNT" ]; then
+            echo "has_secrets=true" >> "$GITHUB_OUTPUT"
+            echo "Secrets found — will build and deploy to Pages project 'regkits'."
+          else
+            echo "has_secrets=false" >> "$GITHUB_OUTPUT"
+            echo "No CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets — skipping (Cloudflare Git integration builds instead)."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.cfg.outputs.has_secrets == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.cfg.outputs.has_secrets == 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        if: steps.cfg.outputs.has_secrets == 'true'
+        run: npm ci
+
+      - name: Build (static export)
+        if: steps.cfg.outputs.has_secrets == 'true'
+        run: npm run build
+
+      - name: Deploy to Cloudflare Pages
+        if: steps.cfg.outputs.has_secrets == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy out --project-name=regkits --branch=main --commit-dirty=true
