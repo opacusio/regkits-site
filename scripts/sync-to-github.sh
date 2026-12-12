@@ -61,7 +61,31 @@ if [ ! -d .git ]; then
 fi
 git remote get-url origin >/dev/null 2>&1 || git remote add origin "$REPO_URL"
 
-# 3. Коммит локальных изменений
+# 3. Получить origin/main и поставить ветку в правильное место
+echo "[sync] получаю origin/main…"
+FETCHED=0
+if git "${AUTH[@]}" fetch -q origin main; then
+  FETCHED=1
+else
+  echo "[sync] origin/main недоступен (возможно, репозиторий ещё пуст) — будет первый пуш"
+fi
+
+if [ "$FETCHED" = 1 ]; then
+  if ! git rev-parse -q --verify HEAD >/dev/null; then
+    # .git пересоздан с нуля: ставим ветку на удалённый main, файлы не трогаем
+    echo "[sync] локальной истории нет — ставлю ветку на origin/main (файлы остаются на месте)"
+    git update-ref HEAD "$(git rev-parse FETCH_HEAD)"
+    git reset -q --mixed HEAD
+  elif ! git merge-base HEAD FETCH_HEAD >/dev/null 2>&1; then
+    # локальная история не связана с удалённой (обрыв посреди прошлого sync):
+    # merge здесь невозможен — выравниваем ветку по origin/main, файлы остаются
+    echo "[sync] история не связана с origin/main — выравниваю ветку (файлы остаются на месте)"
+    git update-ref HEAD "$(git rev-parse FETCH_HEAD)"
+    git reset -q --mixed HEAD
+  fi
+fi
+
+# 4. Коммит локальных изменений (после выравнивания в индексе только реальные отличия)
 git add -A
 if ! git diff --cached --quiet; then
   MSG="${MSG:-sync: $(date '+%Y-%m-%d %H:%M')}"
@@ -71,23 +95,19 @@ else
   echo "[sync] локальных изменений нет"
 fi
 
-# 4. Подшить удалённый main (история сохраняется) и отправить
-echo "[sync] получаю origin/main…"
-git "${AUTH[@]}" fetch -q origin main
-if git rev-parse -q --verify HEAD >/dev/null; then
+# 5. Если ветка разошлась с удалённой (общая история) — слияние, приоритет у локальных файлов
+if [ "$FETCHED" = 1 ] && git rev-parse -q --verify HEAD >/dev/null; then
   if ! git merge-base --is-ancestor FETCH_HEAD HEAD 2>/dev/null; then
     echo "[sync] сливаю удалённый main (при конфликтах приоритет у локальных файлов)"
-    git merge --allow-unrelated-histories -X ours FETCH_HEAD -m "Merge remote main (sync)"
+    git merge -X ours FETCH_HEAD -m "Merge remote main (sync)"
   fi
-else
-  echo "[sync] локальной истории нет — подшиваю удалённую"
-  git merge --allow-unrelated-histories -X ours FETCH_HEAD -m "Merge remote main (sync)"
 fi
+
 echo "[sync] отправляю main…"
 git "${AUTH[@]}" push -q origin main
 echo "[sync] отправлено: $(git log --oneline -1)"
 
-# 5. Пересборка сайта и обновление zip для Cloudflare Pages
+# 6. Пересборка сайта и обновление zip для Cloudflare Pages
 if [ "$BUILD" = 1 ]; then
   echo "[sync] сборка сайта…"
   if [ ! -d node_modules ]; then
