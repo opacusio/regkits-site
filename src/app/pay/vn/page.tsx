@@ -1,3 +1,4 @@
+import { HREFLANG_PAY } from "@/config";
 import type { Metadata } from "next";
 import { PayShell, PayVnSection, PayCrossLinks } from "@/components/pay/Sections";
 
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
     "Thanh toán bộ kit RegKit tại Việt Nam: VietQR BIDV — chuyển khoản nhanh 24/7, hộ kinh doanh nhận trực tiếp. Bộ file được gửi qua email trong vòng một ngày làm việc. Mã FIRST10 — giảm 20%.",
   alternates: {
     canonical: "/pay/vn/",
-    languages: { en: "/pay/en/", ru: "/pay/ru/", vi: "/pay/vn/", "x-default": "/pay/" },
+    languages: HREFLANG_PAY,
   },
 };
 

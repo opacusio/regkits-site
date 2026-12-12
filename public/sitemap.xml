@@ -3,6 +3,11 @@
   <url><loc>https://regkits.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://regkits.com/ru/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://regkits.com/vi/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://regkits.com/ko/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://regkits.com/ja/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://regkits.com/id/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://regkits.com/es/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://regkits.com/pt/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://regkits.com/landing/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://regkits.com/landing/ru/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://regkits.com/landing/en/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>

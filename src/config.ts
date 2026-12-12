@@ -13,6 +13,31 @@ export const SITE_NAME = "AI Compliance Checker";
 
 export const SITE_URL = "https://regkits.com";
 
+/**
+ * hreflang cluster for the checker home pages. Every locale route (/,
+ * /ru/, /vi/, /ko/, /ja/, /id/, /es/, /pt/) repeats this exact set so
+ * search engines can bind the language versions together.
+ */
+export const HREFLANG_HOME = {
+  en: "/",
+  ru: "/ru",
+  vi: "/vi",
+  ko: "/ko",
+  ja: "/ja",
+  id: "/id",
+  es: "/es",
+  pt: "/pt",
+  "x-default": "/",
+} as const;
+
+/** hreflang cluster for the payment pages (three payment routes). */
+export const HREFLANG_PAY = {
+  en: "/pay/en/",
+  ru: "/pay/ru/",
+  vi: "/pay/vn/",
+  "x-default": "/pay/",
+} as const;
+
 /** Free forwarding via Cloudflare Email Routing (hello@regkits.com). */
 export const CONTACT_MAILTO = "mailto:hello@regkits.com";
 

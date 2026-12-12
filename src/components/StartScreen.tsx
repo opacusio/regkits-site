@@ -3,6 +3,7 @@
 import { ArrowRight, ShieldCheck } from "lucide-react";
 import { track } from "@/analytics";
 import type { Dictionary, Jurisdiction, Lang } from "@/types";
+import WhyRisks from "./WhyRisks";
 
 interface StartScreenProps {
   t: Dictionary;
@@ -14,7 +15,7 @@ const JURISDICTIONS: Jurisdiction[] = ["eu", "vn", "ru"];
 
 export default function StartScreen({ t, lang, onStart }: StartScreenProps) {
   return (
-    <section className="mx-auto w-full max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+    <section id="app-start" className="mx-auto w-full max-w-6xl scroll-mt-16 px-4 py-10 sm:px-6 sm:py-14">
       <div className="mx-auto max-w-3xl text-center">
         <p className="inline-flex items-center rounded-full border border-amber-300 bg-amber-50 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-800">
           {t.ui.hero.badge}
@@ -62,6 +63,9 @@ export default function StartScreen({ t, lang, onStart }: StartScreenProps) {
           );
         })}
       </div>
+
+      {/* Dataiku-style landing block: why / risks / where it applies (localized). */}
+      <WhyRisks lang={lang} />
     </section>
   );
 }

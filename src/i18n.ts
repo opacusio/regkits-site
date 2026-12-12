@@ -1121,15 +1121,34 @@ const ru: Dictionary = {
 
 // ---------------------------------------------------------------------------
 
-export const DICTIONARIES: Record<Lang, Dictionary> = { en, vi, ru };
+/**
+ * en/ru/vi have hand-written dictionaries. ko/ja/id/es/pt are landing-first
+ * locales: the localized landing content lives in src/content/why-risks*.ts,
+ * while the checker UI below it falls back to the English dictionary.
+ */
+export const DICTIONARIES: Record<Lang, Dictionary> = {
+  en,
+  vi,
+  ru,
+  ko: en,
+  ja: en,
+  id: en,
+  es: en,
+  pt: en,
+};
 
-export const LANGS: readonly Lang[] = ["en", "vi", "ru"];
+export const LANGS: readonly Lang[] = ["en", "vi", "ru", "ko", "ja", "id", "es", "pt"];
 
 /** Locale used for Intl date formatting on the printable result header. */
 export const LOCALES: Record<Lang, string> = {
   en: "en-GB",
   vi: "vi-VN",
   ru: "ru-RU",
+  ko: "ko-KR",
+  ja: "ja-JP",
+  id: "id-ID",
+  es: "es-ES",
+  pt: "pt-PT",
 };
 
 /** Native labels for the language switcher (constant across UI languages). */
@@ -1137,6 +1156,11 @@ export const LANG_LABELS: Record<Lang, string> = {
   en: "EN",
   vi: "Tiếng Việt",
   ru: "Русский",
+  ko: "한국어",
+  ja: "日本語",
+  id: "Bahasa",
+  es: "Español",
+  pt: "Português",
 };
 
 /** Minimal template interpolation: replaces {token} placeholders. */

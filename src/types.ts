@@ -1,5 +1,10 @@
-/** Supported UI languages. */
-export type Lang = "en" | "vi" | "ru";
+/**
+ * Supported UI languages. en/ru/vi ship full dictionaries (quiz, results,
+ * chrome). ko/ja/id/es/pt are "landing-first" locales: the start-screen
+ * landing (why / risks / coverage) is fully localized, while the checker UI
+ * itself falls back to English (see DICTIONARIES in src/i18n.ts).
+ */
+export type Lang = "en" | "vi" | "ru" | "ko" | "ja" | "id" | "es" | "pt";
 
 /** Jurisdiction flows offered by the checker. */
 export type Jurisdiction = "eu" | "vn" | "ru";

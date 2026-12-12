@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import CheckerApp from "@/components/CheckerApp";
-import { SITE_NAME, SITE_URL } from "@/config";
+import { HREFLANG_HOME, SITE_NAME, SITE_URL } from "@/config";
 
 const SEO_TITLE = "Kiểm tra tuân thủ AI trong 5 phút — EU AI Act, Luật AI Việt Nam, 243-FZ";
 const SEO_DESCRIPTION =
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: SEO_DESCRIPTION,
   alternates: {
     canonical: "/vi",
-    languages: { en: "/", ru: "/ru", vi: "/vi", "x-default": "/" },
+    languages: HREFLANG_HOME,
   },
   openGraph: {
     type: "website",

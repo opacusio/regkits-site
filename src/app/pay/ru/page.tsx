@@ -1,3 +1,4 @@
+import { HREFLANG_PAY } from "@/config";
 import type { Metadata } from "next";
 import { PayShell, PayRuSection, PayCrossLinks } from "@/components/pay/Sections";
 
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
     "Оплата китов RegKit из России: СБП «Плати QR» и перевод по реквизитам ИП Копылов А.П. (Сбербанк). Файлы приходят на e-mail в течение одного рабочего дня. Промокод FIRST10 — скидка 20%.",
   alternates: {
     canonical: "/pay/ru/",
-    languages: { en: "/pay/en/", ru: "/pay/ru/", vi: "/pay/vn/", "x-default": "/pay/" },
+    languages: HREFLANG_PAY,
   },
 };
 

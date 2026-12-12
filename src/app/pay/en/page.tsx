@@ -1,3 +1,4 @@
+import { HREFLANG_PAY } from "@/config";
 import type { Metadata } from "next";
 import { PayShell, PayEnSection, PayCrossLinks } from "@/components/pay/Sections";
 
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
     "Pay for RegKit kits: international customers order the EU AI Act Kit Core ($149) by email invoice while the card checkout (Paddle) is being connected. Files are delivered by e-mail within one business day.",
   alternates: {
     canonical: "/pay/en/",
-    languages: { en: "/pay/en/", ru: "/pay/ru/", vi: "/pay/vn/", "x-default": "/pay/" },
+    languages: HREFLANG_PAY,
   },
 };
 
