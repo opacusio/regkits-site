@@ -91,7 +91,7 @@ export default function AiLabelClient() {
       subtitle="Generate the visible wording and a machine-readable snippet for AI-generated text, images, audio and video — for the EU AI Act, Russia's 243-FZ and Vietnam's AI Law."
       ctaText="Marking is one piece: the kits include the full register, policy and checklists behind the label."
       ctaPrimaryLabel="See the kits"
-      ctaPrimaryHref="/landing#kits"
+      ctaPrimaryHref="/landing/en/#kits"
       disclaimer={DISCLAIMER}
       seeAlso={[
         { href: "/tools/chatbot-disclosure", label: "Chatbot disclosure generator" },

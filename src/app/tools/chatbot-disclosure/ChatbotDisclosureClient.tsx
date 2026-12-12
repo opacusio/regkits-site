@@ -44,7 +44,7 @@ export default function ChatbotDisclosureClient() {
       subtitle="Since 02.08.2026, chatbots must tell users they are talking to AI. Fill in three fields and paste the result into your chat widget, footer or support page."
       ctaText="Need the full Article 50 pack — chatbot notice, AI-content labels, AI systems register and staff training?"
       ctaPrimaryLabel="EU AI Act Kit Core — $149"
-      ctaPrimaryHref="/landing#pricing-en"
+      ctaPrimaryHref="/landing/en/#pricing-en"
       disclaimer={DISCLAIMER}
       seeAlso={[
         { href: "/tools/deadline-calculator", label: "Deadline calculator" },

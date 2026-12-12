@@ -12,8 +12,8 @@ import Result from "./Result";
 import StartScreen from "./StartScreen";
 import StepIndicator from "./StepIndicator";
 
-export default function CheckerApp() {
-  const [lang, setLang] = useState<Lang>("en");
+export default function CheckerApp({ initialLang = "en" }: { initialLang?: Lang }) {
+  const [lang, setLang] = useState<Lang>(initialLang);
   const [step, setStep] = useState<Step>("jurisdiction");
   const [jurisdiction, setJurisdiction] = useState<Jurisdiction | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -85,7 +85,7 @@ export default function CheckerApp() {
 
   return (
     <div className="flex min-h-screen flex-col bg-white">
-      <Header t={t} lang={lang} onLangChange={setLang} onHome={restart} />
+      <Header t={t} lang={lang} onHome={restart} />
       <main className="flex-1">
         {step !== "jurisdiction" && (
           <div className="border-b border-slate-100 bg-slate-50 px-4 py-4 sm:py-5">

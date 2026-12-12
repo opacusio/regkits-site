@@ -7,12 +7,11 @@ import LanguageSwitcher from "./LanguageSwitcher";
 interface HeaderProps {
   t: Dictionary;
   lang: Lang;
-  onLangChange: (lang: Lang) => void;
   /** Resets the app to the start screen — the brand link IS the home button. */
   onHome: () => void;
 }
 
-export default function Header({ t, lang, onLangChange, onHome }: HeaderProps) {
+export default function Header({ t, lang, onHome }: HeaderProps) {
   return (
     <header className="print-hide sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
@@ -38,7 +37,7 @@ export default function Header({ t, lang, onLangChange, onHome }: HeaderProps) {
             {SITE_NAME}
           </span>
         </Link>
-        <LanguageSwitcher lang={lang} label={t.ui.langLabel} onChange={onLangChange} />
+        <LanguageSwitcher lang={lang} label={t.ui.langLabel} />
       </div>
     </header>
   );

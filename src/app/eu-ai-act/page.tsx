@@ -69,7 +69,7 @@ const data: JurisdictionPageData = {
     title: "Implement Article 50 in one evening",
     text: "Templates, a chatbot disclosure generator and the free checker — start with the free self-assessment, buy the kit when you are ready to fill in the documents.",
     primaryLabel: "Get the EU AI Act Kit Core — $149",
-    primaryHref: "/landing#pricing-en",
+    primaryHref: "/landing/en/#pricing-en",
     checkerLabel: "Run the free check first",
     telegramNote: "We track AI-law changes daily —",
     telegramLabel: "Telegram digest",

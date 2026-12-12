@@ -31,6 +31,7 @@ const VN_REQUISITES: Array<[string, string]> = [
 
 const RU_PRICES: Array<[string, string, string]> = [
   ["Кит «243-ФЗ Старт»", "9 900 ₽", "маркировка ИИ-контента, реестр ИИ-систем, политика — PDF/Word/Excel"],
+  ["Кит «152-ФЗ Сайт»", "4 900 ₽", "политика ПД для сайта, формы согласий, уведомление РКН и чек-лист страницы"],
   ["Персональный отчёт по вашей проверке", "1 990 ₽", "карта обязанностей + календарь дедлайнов по вашим ответам из чекера"],
   ["EU AI Act Kit Core (EN)", "$149", "транспарентность ст. 50 + обучение ст. 4; счёт в рублях по запросу"],
 ];
@@ -38,7 +39,7 @@ const RU_PRICES: Array<[string, string, string]> = [
 const VN_PRICES: Array<[string, string, string, string?]> = [
   ["Báo cáo cá nhân theo kết quả kiểm tra", "390.000 ₫", "bản đồ nghĩa vụ + lịch deadline theo câu trả lời của bạn"],
   ["EU AI Act Kit Core (EN)", "149 USD", "số tiền VND tương ứng sẽ được xác nhận trong hóa đơn email"],
-  ["Bộ kit Việt Nam (Luật AI + PDPL)", "Sắp ra mắt", "đang hoàn thiện — tham gia danh sách chờ để nhận thông báo phát hành", "/landing#pricing-vi"],
+  ["Bộ kit Việt Nam (Luật AI + PDPL)", "Sắp ra mắt", "đang hoàn thiện — tham gia danh sách chờ để nhận thông báo phát hành", "/landing/vi/#pricing-vi"],
 ];
 
 const RU_STEPS = [
@@ -47,6 +48,9 @@ const RU_STEPS = [
   `Напишите на ${MAIL} или в Telegram @regkits: какой продукт оплачен, на какой e-mail прислать файлы. Приложите скриншот платежа.`,
   "Комплект (PDF/Word/Excel + лицензия) придёт на вашу почту в течение одного рабочего дня.",
 ];
+
+const YOOKASSA_NOTE =
+  "Оплата картой и по короткой ссылке ЮKassa подключается — реквизиты и СБП выше работают уже сейчас, карта (Paddle) появится в английской версии.";
 
 const VN_STEPS = [
   "Quét mã QR bằng ứng dụng ngân hàng và chuyển số tiền theo bảng giá bên dưới.",
@@ -174,6 +178,7 @@ export default function PayPage() {
         </div>
         <h3 className="mt-6 text-base font-bold text-navy-900">Как получить комплект</h3>
         <Steps items={RU_STEPS} />
+        <p className="mt-4 text-xs leading-relaxed text-slate-500">{YOOKASSA_NOTE}</p>
         <h3 className="mt-6 text-base font-bold text-navy-900">Прайс</h3>
         <PriceTable rows={RU_PRICES} />
       </section>

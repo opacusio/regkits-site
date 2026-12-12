@@ -30,7 +30,11 @@ export const CHECKOUT: Record<
 > = {
   eu: { url: "PENDING", price: "$149" }, // Paddle checkout (EU AI Act Kit Core) — while PENDING, mailto invoice
   vn: { url: "/pay#vn", price: "₫1,9M" }, // VietQR BIDV (ИП) on the /pay page
-  ru: { url: "/pay#ru", price: "₽9 900" }, // СБП QR Сбер (ИП Копылов А.П.) on the /pay page
+  ru: { url: "/pay#ru", price: "₽9 900" }, // СБП QR Сбер (ИП Копылов А.П.) on the /pay page.
+  // YooKassa: как только в личном кабинете ЮKassa появится «ссылка на оплату»
+  // (yookassa.ru/...), вставьте её сюда вместо "/pay#ru" — кнопка на экране
+  // результата сама начнёт открывать быстрый чекаут (ссылки начинаются с http
+  // и открываются в новой вкладке автоматически).
 };
 
 /** Tripwire: personal full report sold straight from the result screen. */

@@ -35,7 +35,8 @@ Cloudflare builds and deploys automatically on every push to `main`. One-time se
 1. dash.cloudflare.com → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**
    → authorize GitHub (GitHub App) → pick repo **regkits-site** → **Begin setup**.
 2. Build settings: Framework preset **None**;
-   Build command: `npx next build`;  Build output directory: `out`.
+   Build command: `npm run build` (runs the landing-variants generator, then `next build`);
+   Build output directory: `out`.
    (`.node-version` = 22 pins the Node runtime; nothing else to configure.)
 3. Move the custom domain: in the OLD project (upload-assets mode) →
    **Custom domains** → regkits.com → **Remove**; then in the NEW project →
@@ -65,15 +66,27 @@ Then in dash.cloudflare.com → Workers & Pages → regkits → **Create deploym
 (Ctrl+Shift+R) — browsers cache the previous JS chunks, a normal reload can show a mix of
 old and new code.
 
-Two pages ship in the export:
+The export ships these pages (each with its own canonical + hreflang cluster):
 
-- `/` — the free AI Compliance Checker (the app above);
-- `/landing` — the RegKit sales page (RU/EN/VI versions toggled by the RU/EN/VN buttons).
+- `/` — AI Compliance Checker (EN default), `/ru` — Russian, `/vi` — Vietnamese;
+  the header switcher navigates between the locale URLs;
+- `/landing` — the RegKit sales page with the in-page RU/EN/VN switcher (legacy
+  anchors like `/landing#pricing-en` still work), plus per-language variants
+  `/landing/ru/`, `/landing/en/`, `/landing/vi/` generated at build time by
+  `scripts/build-landing-variants.mjs` (the master stays the single source of truth);
+- `/pay` — payment and delivery (RU: Sber SBP QR + ИП requisites, VN: VietQR BIDV,
+  EN: e-mail invoice);
+- `/243-fz`, `/eu-ai-act`, `/luat-ai-vn` — jurisdiction deep-dives;
+- `/tools/deadline-calculator`, `/tools/ai-label`, `/tools/chatbot-disclosure`,
+  `/tools/policy-generator` — free generators (the last one is the RU 152-FZ
+  privacy-policy draft generator feeding the «152-ФЗ Сайт» kit).
 
 The landing auto-selects the language from the URL anchor: `/landing#pricing-en` opens the
 English version scrolled to pricing; `#pricing-vi` — Vietnamese; plain `#pricing` — Russian.
 The checker's result-screen CTA uses these anchors (see `src/config.ts`), so the funnel
-checker → pricing works in every language.
+checker → pricing works in every language. Kit CTAs on the jurisdiction pages point at
+the matching locale variant (`/landing/ru/#pricing`, `/landing/en/#pricing-en`,
+`/landing/vi/#pricing-vi`).
 
 ## Updating payment links when checkouts are ready
 

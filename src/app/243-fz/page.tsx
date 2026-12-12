@@ -66,7 +66,7 @@ const data: JurisdictionPageData = {
     title: "Подготовьте маркировку за один вечер",
     text: "Сначала пройдите бесплатную проверку — увидите свои обязательства по датам. Затем кит: заполняете шаблоны по инструкции.",
     primaryLabel: "Кит «243-ФЗ Старт» — 9 900 ₽",
-    primaryHref: "/landing#pricing",
+    primaryHref: "/landing/ru/#pricing",
     checkerLabel: "Бесплатная проверка",
     telegramNote: "Мы ежедневно отслеживаем изменения законов об ИИ —",
     telegramLabel: "Telegram-дайджест",

@@ -1,15 +1,21 @@
 "use client";
 
+import Link from "next/link";
 import { LANGS, LANG_LABELS } from "@/i18n";
 import type { Lang } from "@/types";
+
+/**
+ * Separate locale URLs (static-export friendly): each language is its own
+ * prerendered route with its own canonical + hreflang cluster.
+ */
+const LANG_HREF: Record<Lang, string> = { en: "/", ru: "/ru", vi: "/vi" };
 
 interface LanguageSwitcherProps {
   lang: Lang;
   label: string;
-  onChange: (lang: Lang) => void;
 }
 
-export default function LanguageSwitcher({ lang, label, onChange }: LanguageSwitcherProps) {
+export default function LanguageSwitcher({ lang, label }: LanguageSwitcherProps) {
   return (
     <nav
       aria-label={label}
@@ -18,17 +24,16 @@ export default function LanguageSwitcher({ lang, label, onChange }: LanguageSwit
       {LANGS.map((code) => {
         const active = code === lang;
         return (
-          <button
+          <Link
             key={code}
-            type="button"
-            aria-pressed={active}
-            onClick={() => onChange(code)}
+            href={LANG_HREF[code]}
+            aria-current={active ? "true" : undefined}
             className={`rounded-full px-2.5 py-1.5 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 sm:text-sm ${
               active ? "bg-navy-900 text-white" : "text-slate-600 hover:bg-slate-100"
             }`}
           >
             {LANG_LABELS[code]}
-          </button>
+          </Link>
         );
       })}
     </nav>
