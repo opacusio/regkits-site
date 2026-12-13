@@ -6,6 +6,13 @@ export interface FaqItem {
   a: string;
 }
 
+export interface JurisdictionLangVariant {
+  lang: string;
+  href: string;
+  label: string;
+  active: boolean;
+}
+
 export interface JurisdictionSection {
   h2: string;
   paragraphs?: string[];
@@ -34,12 +41,20 @@ export interface JurisdictionPageData {
   disclaimer: string;
 }
 
+/** Extra props for the shared template (language pills, canonical URL). */
+export interface JurisdictionPageExtras {
+  langVariants?: JurisdictionLangVariant[];
+}
+
 /**
  * Shared server-rendered template for the per-jurisdiction SEO pages
  * (/eu-ai-act, /243-fz, /luat-ai-vn). Emits FAQPage JSON-LD and an og:image
  * reference; all links are plain <a> so they work in the static export.
  */
-export default function JurisdictionPage({ data }: { data: JurisdictionPageData }) {
+export default function JurisdictionPage({
+  data,
+  langVariants = [],
+}: { data: JurisdictionPageData } & JurisdictionPageExtras) {
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -73,6 +88,28 @@ export default function JurisdictionPage({ data }: { data: JurisdictionPageData 
           <p className="mt-4 text-base leading-relaxed text-slate-200 sm:text-lg">
             {data.subtitle}
           </p>
+          {langVariants.length > 0 && (
+            <nav
+              aria-label="Language / Язык / Ngôn ngữ / 언어 / 言語 / Bahasa / Idioma / Idioma"
+              className="mt-6 flex flex-wrap items-center gap-2"
+            >
+              {langVariants.map((v) => (
+                <a
+                  key={v.lang}
+                  href={v.href}
+                  hrefLang={v.lang}
+                  aria-current={v.active ? "true" : undefined}
+                  className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+                    v.active
+                      ? "border-amber-400/60 bg-amber-400/15 text-amber-200"
+                      : "border-white/25 text-white/80 hover:border-white/60 hover:text-white"
+                  }`}
+                >
+                  {v.label}
+                </a>
+              ))}
+            </nav>
+          )}
         </div>
       </header>
 

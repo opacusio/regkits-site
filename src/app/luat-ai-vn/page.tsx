@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import JurisdictionPage, { type JurisdictionPageData } from "@/components/JurisdictionPage";
 import { SITE_URL } from "@/config";
+import { clusterLanguages, langVariants, siblingJurisdictionLinks } from "@/content/jurisdiction-urls";
 
 const data: JurisdictionPageData = {
   badge: "Cập nhật: tháng 12/2026 · Luật AI 134/2025/QH15 + PDPL 91/2025/QH15",
@@ -74,10 +75,9 @@ const data: JurisdictionPageData = {
     telegramLabel: "Bản tin Telegram",
   },
   seeAlso: [
-    { href: "/eu-ai-act", label: "EN: EU AI Act" },
-    { href: "/243-fz", label: "Россия: 243-ФЗ" },
-    { href: "/tools/deadline-calculator", label: "Free: deadline calculator" },
-    { href: "/tools/chatbot-disclosure", label: "Free: chatbot disclosure" },
+    ...siblingJurisdictionLinks("luat-ai-vn", "vi"),
+    { href: "/tools/deadline-calculator", label: "Máy tính thời hạn" },
+    { href: "/tools/chatbot-disclosure", label: "Trình tạo thông báo chatbot" },
   ],
   disclaimer:
     "Trang này cung cấp thông tin chung, không phải tư vấn pháp lý. Thời hạn và yêu cầu phản ánh tình trạng tháng 12/2026 — hãy kiểm tra văn bản hiện hành trước khi ra quyết định.",
@@ -87,7 +87,12 @@ export const metadata: Metadata = {
   title: "Luật AI 134/2025 & PDPL 91/2025: checklist và thời hạn cho sản phẩm",
   description:
     "Việt Nam: Luật AI 134/2025/QH15 (hiệu lực 01.03.2026), PDPL 91/2025/QH15 (01.01.2026), Nghị định 142/2026/NĐ-CP (01.05.2026). Phân loại rủi ro, minh bạch chatbot, gắn nhãn nội dung AI, đồng ý PDPL — checklist tiếng Việt.",
-  alternates: { canonical: `${SITE_URL}/luat-ai-vn` },
+  alternates: {
+    canonical: `${SITE_URL}/luat-ai-vn`,
+    languages: Object.fromEntries(
+      Object.entries(clusterLanguages("luat-ai-vn")).map(([lang, path]) => [lang, `${SITE_URL}${path}`]),
+    ),
+  },
   openGraph: {
     title: "Luật AI 134/2025 & PDPL 91/2025: checklist cho sản phẩm của bạn",
     description: "Thời hạn, nghĩa vụ minh bạch, dữ liệu cá nhân — checklist tiếng Việt.",
@@ -97,5 +102,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <JurisdictionPage data={data} />;
+  return <JurisdictionPage data={data} langVariants={langVariants("luat-ai-vn", "vi")} />;
 }

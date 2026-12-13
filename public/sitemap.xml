@@ -13,8 +13,29 @@
   <url><loc>https://regkits.com/landing/en/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://regkits.com/landing/vi/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://regkits.com/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/ru/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/vi/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ko/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ja/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/id/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/es/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/pt/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/243-fz/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/en/243-fz/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/vi/243-fz/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ko/243-fz/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ja/243-fz/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/id/243-fz/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/es/243-fz/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/pt/243-fz/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/en/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ru/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ko/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ja/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/id/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/es/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/pt/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
     <url><loc>https://regkits.com/pay/ru/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/vn/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/en/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>

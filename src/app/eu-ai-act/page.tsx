@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import JurisdictionPage, { type JurisdictionPageData } from "@/components/JurisdictionPage";
 import { SITE_URL } from "@/config";
+import { clusterLanguages, langVariants, siblingJurisdictionLinks } from "@/content/jurisdiction-urls";
 
 const data: JurisdictionPageData = {
   badge: "Updated: December 2026 · reflects the AI Omnibus (Reg. 2026/1744)",
@@ -75,8 +76,7 @@ const data: JurisdictionPageData = {
     telegramLabel: "Telegram digest",
   },
   seeAlso: [
-    { href: "/243-fz", label: "Россия: 243-ФЗ" },
-    { href: "/luat-ai-vn", label: "Việt Nam: Luật AI 134/2025" },
+    ...siblingJurisdictionLinks("eu-ai-act", "en"),
     { href: "/tools/chatbot-disclosure", label: "Free: chatbot disclosure generator" },
     { href: "/tools/deadline-calculator", label: "Free: AI deadline calculator" },
   ],
@@ -88,7 +88,12 @@ export const metadata: Metadata = {
   title: "EU AI Act for SaaS: deadlines, obligations, templates (2026–2028)",
   description:
     "EU AI Act after the AI Omnibus: what applies to chatbots and AI content since 02.08.2026, high-risk deadlines (02.12.2027 / 02.08.2028), fines, and a $149 template kit to implement Article 50 in one evening.",
-  alternates: { canonical: `${SITE_URL}/eu-ai-act` },
+  alternates: {
+    canonical: `${SITE_URL}/eu-ai-act`,
+    languages: Object.fromEntries(
+      Object.entries(clusterLanguages("eu-ai-act")).map(([lang, path]) => [lang, `${SITE_URL}${path}`]),
+    ),
+  },
   openGraph: {
     title: "EU AI Act for SaaS: deadlines, obligations, templates",
     description:
@@ -99,5 +104,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <JurisdictionPage data={data} />;
+  return <JurisdictionPage data={data} langVariants={langVariants("eu-ai-act", "en")} />;
 }

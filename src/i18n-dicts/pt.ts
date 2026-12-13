@@ -31,18 +31,21 @@ export const pt: Dictionary = {
         laws: "Regulamento (UE) 2024/1689",
         desc: "Para organizações que desenvolvem ou utilizam IA na UE: classes de risco, deveres de transparência e coimas de até 7% do volume de negócios global.",
         start: "Iniciar",
+        more: "Saber mais",
       },
       vn: {
         name: "Vietnam AI Law + PDPL",
         laws: "Lei 134/2025/QH15 · PDPL 91/2025/QH15",
         desc: "Para fornecedores e implantadores de sistemas de IA no Vietname: classificação de risco antes do lançamento e regras de dados pessoais centradas no consentimento.",
         start: "Iniciar",
+        more: "Saber mais",
       },
       ru: {
         name: "Rússia 243-FZ",
         laws: "243-FZ · 152-FZ",
         desc: "Para empresas que trabalham com IA na Rússia: marcação de conteúdos de IA a partir de 01.03.2027, regimes jurídicos experimentais e deveres de dados ao abrigo da 152-FZ.",
         start: "Iniciar",
+        more: "Saber mais",
       },
     },
     quiz: {

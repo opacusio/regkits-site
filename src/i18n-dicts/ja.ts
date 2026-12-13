@@ -31,18 +31,21 @@ export const ja: Dictionary = {
         laws: "Regulation (EU) 2024/1689",
         desc: "EU でAIを構築または利用する組織向け：リスククラス、透明性義務、全世界売上高の最大7%に及ぶ制裁金。",
         start: "開始",
+        more: "詳しく見る",
       },
       vn: {
         name: "Vietnam AI Law + PDPL",
         laws: "Law 134/2025/QH15 · PDPL 91/2025/QH15",
         desc: "ベトナムにおけるAIシステムのプロバイダー(提供者)と展開者(利用事業者)向け：リリース前のリスク分類、同意を第一とする個人データ規則。",
         start: "開始",
+        more: "詳しく見る",
       },
       ru: {
         name: "ロシア 243-FZ",
         laws: "243-FZ · 152-FZ",
         desc: "ロシアでAIを活用する企業向け：01.03.2027 からのAIコンテンツのマーキング、実験的法制度(EPR)、152-FZ に基づくデータに関する義務。",
         start: "開始",
+        more: "詳しく見る",
       },
     },
     quiz: {

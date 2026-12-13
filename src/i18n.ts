@@ -65,18 +65,21 @@ const en: Dictionary = {
         laws: "Regulation (EU) 2024/1689",
         desc: "For organisations that build or use AI in the EU: risk classes, transparency duties and fines of up to 7% of global turnover.",
         start: "Start",
+        more: "Learn more",
       },
       vn: {
         name: "Vietnam AI Law + PDPL",
         laws: "Law 134/2025/QH15 · PDPL 91/2025/QH15",
         desc: "For providers and deployers of AI systems in Vietnam: risk classification before launch and consent-first personal data rules.",
         start: "Start",
+        more: "Learn more",
       },
       ru: {
         name: "Russia 243-FZ",
         laws: "243-FZ · 152-FZ",
         desc: "For companies working with AI in Russia: AI content marking from 01.03.2027, experimental legal regimes and 152-FZ data duties.",
         start: "Start",
+        more: "Learn more",
       },
     },
     quiz: {
@@ -427,18 +430,21 @@ const vi: Dictionary = {
         laws: "Quy định (EU) 2024/1689",
         desc: "Dành cho tổ chức xây dựng hoặc sử dụng AI tại EU: phân loại rủi ro, nghĩa vụ minh bạch và mức phạt lên đến 7% doanh thu toàn cầu.",
         start: "Bắt đầu",
+        more: "Tìm hiểu thêm",
       },
       vn: {
         name: "Luật AI Việt Nam + PDPL",
         laws: "Luật 134/2025/QH15 · PDPL 91/2025/QH15",
         desc: "Dành cho nhà cung cấp và bên triển khai hệ thống AI tại Việt Nam: phân loại rủi ro trước khi ra mắt và quy tắc dữ liệu cá nhân dựa trên đồng ý.",
         start: "Bắt đầu",
+        more: "Tìm hiểu thêm",
       },
       ru: {
         name: "Nga 243-FZ",
         laws: "243-FZ · 152-FZ",
         desc: "Dành cho doanh nghiệp làm việc với AI tại Nga: gắn nhãn nội dung AI từ 01.03.2027, chế độ pháp lý thử nghiệm và nghĩa vụ dữ liệu theo 152-FZ.",
         start: "Bắt đầu",
+        more: "Tìm hiểu thêm",
       },
     },
     quiz: {
@@ -789,18 +795,21 @@ const ru: Dictionary = {
         laws: "Регламент (ЕС) 2024/1689",
         desc: "Для организаций, которые создают или используют ИИ в ЕС: классы риска, требования прозрачности и штрафы до 7% мирового оборота.",
         start: "Начать",
+        more: "Подробнее",
       },
       vn: {
         name: "Закон Вьетнама об ИИ + PDPL",
         laws: "Закон 134/2025/QH15 · PDPL 91/2025/QH15",
         desc: "Для поставщиков и пользователей ИИ-систем во Вьетнаме: классификация рисков до запуска и правила работы с персональными данными на основе согласия.",
         start: "Начать",
+        more: "Подробнее",
       },
       ru: {
         name: "Россия, 243-ФЗ",
         laws: "243-ФЗ · 152-ФЗ",
         desc: "Для компаний, работающих с ИИ в России: маркировка ИИ-контента с 01.03.2027, экспериментальные правовые режимы и требования 152-ФЗ.",
         start: "Начать",
+        more: "Подробнее",
       },
     },
     quiz: {
@@ -1143,6 +1152,22 @@ export const DICTIONARIES: Record<Lang, Dictionary> = {
 };
 
 export const LANGS: readonly Lang[] = ["en", "vi", "ru", "ko", "ja", "id", "es", "pt"];
+
+/**
+ * Two-letter codes for the header language pills — all 8 locales stay visible
+ * even on a narrow phone screen. Full native names live in LANG_LABELS and are
+ * used as tooltips / aria-labels.
+ */
+export const LANG_SHORT: Record<Lang, string> = {
+  en: "EN",
+  vi: "VI",
+  ru: "RU",
+  ko: "KO",
+  ja: "JA",
+  id: "ID",
+  es: "ES",
+  pt: "PT",
+};
 
 /** Locale used for Intl date formatting on the printable result header. */
 export const LOCALES: Record<Lang, string> = {

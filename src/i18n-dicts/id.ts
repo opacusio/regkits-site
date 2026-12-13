@@ -31,18 +31,21 @@ export const id: Dictionary = {
         laws: "Regulation (EU) 2024/1689",
         desc: "Untuk organisasi yang membangun atau menggunakan AI di Uni Eropa: kelas risiko, kewajiban transparansi, dan denda hingga 7% dari omzet global.",
         start: "Mulai",
+        more: "Selengkapnya",
       },
       vn: {
         name: "Vietnam AI Law + PDPL",
         laws: "Law 134/2025/QH15 · PDPL 91/2025/QH15",
         desc: "Untuk penyedia dan pengguna/deployer sistem AI di Vietnam: klasifikasi risiko sebelum peluncuran dan aturan data pribadi yang mengutamakan persetujuan.",
         start: "Mulai",
+        more: "Selengkapnya",
       },
       ru: {
         name: "Rusia 243-FZ",
         laws: "243-FZ · 152-FZ",
         desc: "Untuk perusahaan yang bekerja dengan AI di Rusia: penandaan konten AI mulai 01.03.2027, rezim hukum eksperimental, dan kewajiban data berdasarkan 152-FZ.",
         start: "Mulai",
+        more: "Selengkapnya",
       },
     },
     quiz: {

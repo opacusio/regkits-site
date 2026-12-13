@@ -56,7 +56,7 @@ export interface UiText {
   steps: { jurisdiction: string; quiz: string; result: string };
   jurisdictionCards: Record<
     Jurisdiction,
-    { name: string; laws: string; desc: string; start: string }
+    { name: string; laws: string; desc: string; start: string; more: string }
   >;
   quiz: {
     progressOf: string;

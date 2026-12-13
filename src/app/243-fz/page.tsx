@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import JurisdictionPage, { type JurisdictionPageData } from "@/components/JurisdictionPage";
 import { SITE_URL } from "@/config";
+import { clusterLanguages, langVariants, siblingJurisdictionLinks } from "@/content/jurisdiction-urls";
 
 const data: JurisdictionPageData = {
   badge: "Обновлено: декабрь 2026 · 243-ФЗ, слой 152-ФЗ",
@@ -72,8 +73,7 @@ const data: JurisdictionPageData = {
     telegramLabel: "Telegram-дайджест",
   },
   seeAlso: [
-    { href: "/eu-ai-act", label: "EN: EU AI Act" },
-    { href: "/luat-ai-vn", label: "Việt Nam: Luật AI 134/2025" },
+    ...siblingJurisdictionLinks("243-fz", "ru"),
     { href: "/tools/ai-label", label: "Генератор этикетки ИИ-контента" },
     { href: "/tools/deadline-calculator", label: "Калькулятор дедлайнов" },
   ],
@@ -85,7 +85,12 @@ export const metadata: Metadata = {
   title: "243-ФЗ: маркировка ИИ-контента с 01.03.2027 — что делать сайту",
   description:
     "243-ФЗ об ИИ и слой 152-ФЗ: ключевые даты (01.09.2026, 01.03.2027), реестр ИИ-систем, маркировка ИИ-контента, политика и согласия, уведомление РКН. Шаблоны и чек-листы — кит «243-ФЗ Старт» за 9 900 ₽.",
-  alternates: { canonical: `${SITE_URL}/243-fz` },
+  alternates: {
+    canonical: `${SITE_URL}/243-fz`,
+    languages: Object.fromEntries(
+      Object.entries(clusterLanguages("243-fz")).map(([lang, path]) => [lang, `${SITE_URL}${path}`]),
+    ),
+  },
   openGraph: {
     title: "243-ФЗ: маркировка ИИ-контента с 01.03.2027",
     description: "Что делать сайту и SaaS: даты, реестр ИИ-систем, маркировка, шаблоны.",
@@ -95,5 +100,5 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <JurisdictionPage data={data} />;
+  return <JurisdictionPage data={data} langVariants={langVariants("243-fz", "ru")} />;
 }
