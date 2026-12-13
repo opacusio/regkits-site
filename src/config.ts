@@ -56,15 +56,27 @@ export const TELEGRAM_SUPPORT = "https://t.me/regkits";
 /**
  * Primary kit checkout per jurisdiction.
  *
- * Payment strategy for the new markets (December 2026):
- * - Paddle is the merchant of record for every card market: it supports KRW
- *   (plus Korean local methods KakaoPay / Naver Pay / Payco / Samsung Pay),
- *   JPY, MXN, BRL (incl. Pix) and charges VAT/GST as MoR — no local entity
- *   needed. While the Paddle checkout URL is "PENDING" the dedicated pay page
- *   (mailto order) is used, exactly like the RU/VN pages.
+ * Payment strategy, hybrid (December 2026 → Q1 2027):
+ * - Paddle (merchant of record) is the primary rail for the card markets: KRW
+ *   (incl. KakaoPay / Naver Pay / Payco / Samsung Pay), JPY, MXN, BRL (incl.
+ *   Pix), USD/EUR. Seller onboarding from Vietnam is supported ("works with
+ *   businesses anywhere in the world" outside its blocked-country list);
+ *   payouts go via Payoneer to BIDV. While the Paddle checkout URL is
+ *   "PENDING" the dedicated pay page (mailto order) is used, exactly like the
+ *   RU/VN pages. Product catalog, prices and integration steps: see the
+ *   launch document in download/ («Запуск платежей: Payoneer + Paddle + Gumroad»).
+ * - Gumroad storefront runs in parallel (Discover + affiliates + license
+ *   keys); Gumroad pays out directly in VND to BIDV (bank payout table has a
+ *   "Vietnam — VND" row). Insert Gumroad product links into CHECKOUT/TRIPWIRE
+ *   the same way if a market should point there first.
  * - Indonesia: Paddle has no IDR currency, so checkout stays USD; the pay page
  *   shows the rupiah equivalent. Local QRIS (Midtrans/Xendit) needs an Indonesian
  *   legal entity (PT) — a phase-2 option, noted on /pay/id/.
+ * - RU: СБП QR works now; a YooKassa payment link from the dashboard (invoice
+ *   feature) is the next step — paste it into CHECKOUT.ru.
+ * - VN: VietQR BIDV (personal account) works now; after the TRC arrives (late
+ *   Feb 2027) an optional VN-entity phase adds corporate BIDV + MoMo/ZaloPay/
+ *   VNPayQR rails.
  */
 export const CHECKOUT: Record<
   Jurisdiction,

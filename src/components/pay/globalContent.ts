@@ -51,7 +51,7 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
       ["RegKit Monitor", "$29/mo", "legal-monitoring subscription: law changes, updated files"],
       ["Agency License", "$399/yr", "pass the kits to your clients + 20% affiliate share"],
     ],
-    note: "Paddle checkout link will be pasted here as soon as the account is approved — the button switches to instant card payment automatically.",
+    note: "Paddle checkout link will be pasted here as soon as the account is approved — the button switches to instant card payment automatically. In parallel, a Gumroad storefront with the same products is being opened — e-mail orders keep working as usual.",
   },
   ko: {
     badge: "결제 — 글로벌",
@@ -74,7 +74,7 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
       ["RegKit Monitor", "$29/월", "법령 모니터링 구독: 개정 사항과 업데이트 파일 제공"],
       ["Agency License", "$399/년", "고객사에 키트 제공 가능 + 20% 제휴 수익 공유"],
     ],
-    note: "Paddle 체크아웃 링크는 계정 승인되는 대로 연결됩니다 — 버튼이 자동으로 즉시 카드 결제로 전환됩니다.",
+    note: "Paddle 체크아웃 링크는 계정 승인되는 대로 연결됩니다 — 버튼이 자동으로 즉시 카드 결제로 전환됩니다. 동시에 동일한 제품의 Gumroad 스토어가 열리는 중입니다 — 이메일 주문은 평소와 같이 진행됩니다.",
   },
   ja: {
     badge: "決済 — グローバル",
@@ -97,7 +97,7 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
       ["RegKit Monitor", "$29/月", "法改正モニタリング購読: 改正情報と更新ファイル"],
       ["Agency License", "$399/年", "顧客へのキット提供権 + 20%アフィリエイト報酬"],
     ],
-    note: "Paddle決済リンクはアカウント承認後すぐに反映されます — ボタンは自動的に即時カード決済に切り替わります。",
+    note: "Paddle決済リンクはアカウント承認後すぐに反映されます — ボタンは自動的に即時カード決済に切り替わります。並行して、同じ製品を取り扱う Gumroad ストアを開設中です — メールでのご注文は通常どおり承ります。",
   },
   id: {
     badge: "Pembayaran — Global",
@@ -120,7 +120,7 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
       ["RegKit Monitor", "$29/bln", "langganan pemantauan hukum: perubahan regulasi, file terbaru"],
       ["Agency License", "$399/thn", "teruskan kit ke klien Anda + bagi hasil afiliasi 20%"],
     ],
-    note: "Tautan checkout Paddle akan dipasang begitu akun disetujui — tombol otomatis beralih ke pembayaran kartu instan.",
+    note: "Tautan checkout Paddle akan dipasang begitu akun disetujui — tombol otomatis beralih ke pembayaran kartu instan. Paralel, toko Gumroad dengan produk yang sama sedang dibuka — pesanan via e-mail tetap berjalan seperti biasa.",
   },
   es: {
     badge: "Pago — Global",
@@ -143,7 +143,7 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
       ["RegKit Monitor", "$29/mes", "suscripción de seguimiento legal: cambios normativos y archivos actualizados"],
       ["Agency License", "$399/año", "entregue los kits a sus clientes + 20% de comisión de afiliado"],
     ],
-    note: "El enlace de Paddle se incorporará en cuanto se apruebe la cuenta — el botón cambiará automáticamente al pago instantáneo con tarjeta.",
+    note: "El enlace de Paddle se incorporará en cuanto se apruebe la cuenta — el botón cambiará automáticamente al pago instantáneo con tarjeta. En paralelo abrimos una tienda en Gumroad con los mismos productos — los pedidos por correo siguen funcionando con normalidad.",
   },
   pt: {
     badge: "Pagamento — Global",
@@ -166,6 +166,6 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
       ["RegKit Monitor", "$29/mês", "subscrição de monitorização legal: alterações legislativas e ficheiros atualizados"],
       ["Agency License", "$399/ano", "entregue os kits aos seus clientes + 20% de partilha de afiliado"],
     ],
-    note: "O link de checkout Paddle será inserido assim que a conta for aprovada — o botão passa automaticamente a pagamento instantâneo por cartão.",
+    note: "O link de checkout Paddle será inserido assim que a conta for aprovada — o botão passa automaticamente a pagamento instantâneo por cartão. Em paralelo estamos a abrir uma loja Gumroad com os mesmos produtos — as encomendas por e-mail continuam a funcionar normalmente.",
   },
 };

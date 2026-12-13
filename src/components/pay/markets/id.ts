@@ -61,5 +61,5 @@ export const PAY_ID: PayMarketCopy = {
       "teruskan kit ke klien Anda + bagi hasil afiliasi 20%",
     ],
   ],
-  note: "Tautan checkout Paddle akan dipasang di sini begitu akun disetujui — tombol otomatis beralih ke pembayaran instan.",
+  note: "Tautan checkout Paddle akan dipasang di sini begitu akun disetujui — tombol otomatis beralih ke pembayaran instan. Paralel, toko Gumroad dengan produk yang sama sedang dibuka — pesanan via e-mail tetap berjalan seperti biasa.",
 };

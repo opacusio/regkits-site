@@ -65,5 +65,5 @@ export const PAY_PT: PayMarketCopy = {
       "entregue os kits aos seus clientes + 20% de comissão de afiliado",
     ],
   ],
-  note: "O link de checkout do Paddle será publicado aqui assim que a conta for aprovada — o botão muda para pagamento instantâneo automaticamente.",
+  note: "O link de checkout do Paddle será publicado aqui assim que a conta for aprovada — o botão muda para pagamento instantâneo automaticamente. Em paralelo estamos a abrir uma loja Gumroad com os mesmos produtos — as encomendas por e-mail continuam a funcionar normalmente.",
 };
