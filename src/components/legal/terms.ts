@@ -6,8 +6,13 @@
  */
 
 import type { LegalDoc, LegalLang } from "./types";
+import { DOCS_KO } from "./docs/ko";
+import { DOCS_JA } from "./docs/ja";
+import { DOCS_ID } from "./docs/id";
+import { DOCS_ES } from "./docs/es";
+import { DOCS_PT } from "./docs/pt";
 
-export const TERMS: Record<LegalLang, LegalDoc> = {
+const TERMS_BASE: Record<"en" | "ru" | "vi", LegalDoc> = {
   en: {
     title: "Terms of sale (public offer)",
     updated: "Draft v1.0 · December 2026",
@@ -50,7 +55,7 @@ export const TERMS: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "Русская версия: /legal/ru/terms/ · Tiếng Việt: /legal/vi/terms/ · Governing documents: these terms + the payment pages of regkits.com.",
+    note: "English version: /legal/terms/ · Русская версия: /legal/ru/terms/ · Tiếng Việt: /legal/vi/terms/ · 한국어: /legal/ko/terms/ · 日本語: /legal/ja/terms/ · Bahasa Indonesia: /legal/id/terms/ · Español: /legal/es/terms/ · Português: /legal/pt/terms/ · Governing documents: these terms + the payment pages of regkits.com.",
   },
   ru: {
     title: "Условия продажи (публичная оферта)",
@@ -94,7 +99,7 @@ export const TERMS: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "English version: /legal/terms/ · Tiếng Việt: /legal/vi/terms/ · Регулирующие документы: настоящие условия + страницы оплаты regkits.com.",
+    note: "English version: /legal/terms/ · Русская версия: /legal/ru/terms/ · Tiếng Việt: /legal/vi/terms/ · 한국어: /legal/ko/terms/ · 日本語: /legal/ja/terms/ · Bahasa Indonesia: /legal/id/terms/ · Español: /legal/es/terms/ · Português: /legal/pt/terms/ · Регулирующие документы: настоящие условия + страницы оплаты regkits.com.",
   },
   vi: {
     title: "Điều khoản bán hàng (chào hàng công khai)",
@@ -138,6 +143,16 @@ export const TERMS: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "English version: /legal/terms/ · Русская версия: /legal/ru/terms/ · Văn bản điều chỉnh: các điều khoản này + các trang thanh toán regkits.com.",
+    note: "English version: /legal/terms/ · Русская версия: /legal/ru/terms/ · Tiếng Việt: /legal/vi/terms/ · 한국어: /legal/ko/terms/ · 日本語: /legal/ja/terms/ · Bahasa Indonesia: /legal/id/terms/ · Español: /legal/es/terms/ · Português: /legal/pt/terms/ · Văn bản điều chỉnh: các điều khoản này + các trang thanh toán regkits.com.",
   },
+};
+
+/** Full eight-language terms record (en/ru/vi inline + translated bundles). */
+export const TERMS: Record<LegalLang, LegalDoc> = {
+  ...TERMS_BASE,
+  ko: DOCS_KO.terms,
+  ja: DOCS_JA.terms,
+  id: DOCS_ID.terms,
+  es: DOCS_ES.terms,
+  pt: DOCS_PT.terms,
 };

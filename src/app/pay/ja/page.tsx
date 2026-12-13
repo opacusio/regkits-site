@@ -1,18 +1,13 @@
 import { HREFLANG_PAY, SITE_NAME, SITE_URL } from "@/config";
 import type { Metadata } from "next";
-import {
-  PayGlobalSection,
-  PayShell,
-  PayCrossLinks,
-} from "@/components/pay/Sections";
+import { PayShell, PayMarketSection, PayCrossLinks } from "@/components/pay/Sections";
+import { PAY_MARKETS } from "@/components/pay/marketContent";
 
-const SEO_TITLE = "決済と納品 — RegKit(グローバル:メール請求書)";
-const SEO_DESCRIPTION =
-  "RegKit キットのお支払い:メールで請求書をご請求ください(カード決済 Paddle は準備中)。ファイルは1営業日以内にメールで納品。プロモコード FIRST10 — 先着10社様 20% オフ。";
+const c = PAY_MARKETS.ja;
 
 export const metadata: Metadata = {
-  title: SEO_TITLE,
-  description: SEO_DESCRIPTION,
+  title: c.title,
+  description: c.description,
   alternates: {
     canonical: "/pay/ja/",
     languages: HREFLANG_PAY,
@@ -20,8 +15,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: SEO_TITLE,
-    description: SEO_DESCRIPTION,
+    title: c.title,
+    description: c.description,
     url: `${SITE_URL}/pay/ja/`,
     locale: "ja_JP",
   },
@@ -30,19 +25,19 @@ export const metadata: Metadata = {
 export default function PayJaPage() {
   return (
     <PayShell
-      badge="決済 — グローバル"
-      title="RegKit の決済と納品"
-      contactLabel="決済に関するご質問:"
+      badge={c.badge}
+      title={c.heading}
+      contactLabel={c.contactLabel}
       homeHref="/ja/"
       intro={
         <>
-          請求書1通で支払いが完了します — 仲介手数料・サブスク・自動課金はありません。ファイルは1営業日以内にメールで届きます。プロモコード{" "}
-          <span className="font-bold text-navy-900">FIRST10</span> — 先着10社限定 20% オフ:
-          注文メールにコードをご記入ください。
+          {c.introBefore}
+          <span className="font-bold text-navy-900">FIRST10</span>
+          {c.introAfter}
         </>
       }
     >
-      <PayGlobalSection lang="ja" />
+      <PayMarketSection lang="ja" />
       <PayCrossLinks current="ja" />
     </PayShell>
   );

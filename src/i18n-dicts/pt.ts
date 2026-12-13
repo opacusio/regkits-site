@@ -17,7 +17,7 @@ export const pt: Dictionary = {
       badge: "Autoavaliação gratuita",
       title: "Verifique a conformidade da sua IA em 5 minutos",
       subtitle:
-        "Responda a um breve questionário e obtenha um mapa indicativo das suas obrigações ao abrigo do Regulamento IA da UE (AI Act), da Lei da IA e do PDPL do Vietname, ou da Lei 243-FZ da Rússia — com um parecer de risco, prazos e próximos passos recomendados.",
+        "Responda a um breve questionário e receba um mapa indicativo das suas obrigações sob o Regulamento IA da UE (AI Act), a Lei Básica de IA da Coreia, a Lei de Fomento da IA do Japão, a Lei da IA e o PDPL do Vietnã, a Lei PDP da Indonésia, a LGPD do Brasil, a LFPDPPP do México ou a Lei 243-FZ da Rússia — com um parecer de risco, prazos e próximos passos recomendados.",
       trust: "Não é necessário registo. As suas respostas nunca saem do navegador.",
     },
     steps: {
@@ -44,6 +44,41 @@ export const pt: Dictionary = {
         name: "Rússia 243-FZ",
         laws: "243-FZ · 152-FZ",
         desc: "Para empresas que trabalham com IA na Rússia: marcação de conteúdos de IA a partir de 01.03.2027, regimes jurídicos experimentais e deveres de dados ao abrigo da 152-FZ.",
+        start: "Iniciar",
+        more: "Saber mais",
+      },
+      kr: {
+        name: "Coreia: Lei Básica de IA",
+        laws: "Framework Act on AI (Law No. 20676) · PIPA",
+        desc: "Para fornecedores e usuários de IA com impacto sobre usuários na Coreia: deveres para IA de alto impacto, transparência e rotulagem, regras de agente doméstico — em vigor desde 22.01.2026.",
+        start: "Iniciar",
+        more: "Saber mais",
+      },
+      jp: {
+        name: "Japão: IA + APPI",
+        laws: "AI Promotion Act (Act No. 74 of 2025) · APPI",
+        desc: "Para equipes que desenvolvem ou usam IA para o Japão: a Lei de Fomento da IA (AI Promotion Act), centrada na inovação, as diretrizes para empresas e os deveres da APPI para dados de IA.",
+        start: "Iniciar",
+        more: "Saber mais",
+      },
+      id: {
+        name: "Indonésia: Lei PDP",
+        laws: "Law 27/2022 · GR 33/2026",
+        desc: "Para provedores que tratam dados pessoais na Indonésia: deveres da Lei PDP em vigor desde 17.10.2024, o GR 33/2026 a partir de 16.01.2027, registro como PSE e regras de ética de IA.",
+        start: "Iniciar",
+        more: "Saber mais",
+      },
+      br: {
+        name: "Brasil: LGPD + PL de IA",
+        laws: "LGPD (Lei 13.709/2018) · PL 2338/2023",
+        desc: "Para empresas que atendem o Brasil: obrigações da LGPD fiscalizadas pela ANPD, revisão de decisões automatizadas e preparação para o projeto de lei de IA PL 2338/2023.",
+        start: "Iniciar",
+        more: "Saber mais",
+      },
+      mx: {
+        name: "México: dados + IA",
+        laws: "LFPDPPP 2025 (DOF 20.03.2025)",
+        desc: "Para empresas que tratam dados pessoais no México: o novo regime da LFPDPPP em vigor desde 21.03.2025, direitos ARCO e oposição a decisões automatizadas.",
         start: "Iniciar",
         more: "Saber mais",
       },
@@ -191,6 +226,180 @@ export const pt: Dictionary = {
         epr: {
           text: "Sabe quais dos seus sistemas poderão estar abrangidos por um regime jurídico experimental (EPR)?",
           options: { yes: PT_OPTS.yes, no: PT_OPTS.no, unknown: PT_OPTS.unknown },
+        },
+      },
+    },
+    kr: {
+      questions: {
+        role: {
+          text: "Sua organização constrói/desenvolve sistemas de IA, ou principalmente compra e usa/implanta esses sistemas?",
+          options: {
+            build: "Construímos / fornecemos sistemas de IA",
+            deploy: "Compramos e usamos / implantamos esses sistemas",
+            both: "Ambos",
+            unsure: PT_OPTS.unsure,
+          },
+        },
+        krUsers: {
+          text: "Usuários ou clientes na Coreia do Sul interagem com seus produtos ou serviços de IA?",
+          options: PT_OPTS,
+        },
+        highImpactArea: {
+          text: "Sua IA é usada em áreas que a AI Basic Act trata como de alto impacto: saúde, energia, transporte, contratação/emprego, análise biométrica ou outras áreas nomeadas no decreto de execução?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        genContent: {
+          text: "Você gera ou publica imagens, vídeos, áudios ou textos gerados por IA (incluindo conteúdos difíceis de distinguir de criações humanas)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        chatbots: {
+          text: "Você opera IA generativa ou chatbots para usuários na Coreia?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        noKrOffice: {
+          text: "Sua empresa opera fora da Coreia do Sul sem um escritório coreano?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        bigModel: {
+          text: "Você treina modelos de IA com poder computacional de 10^26 FLOPs ou mais, ou opera serviços de IA em larga escala?",
+          options: PT_OPTS,
+        },
+      },
+    },
+    jp: {
+      questions: {
+        role: {
+          text: "Sua organização constrói/desenvolve sistemas de IA, ou principalmente compra e usa/implanta esses sistemas?",
+          options: {
+            build: "Construímos / fornecemos sistemas de IA",
+            deploy: "Compramos e usamos / implantamos esses sistemas",
+            both: "Ambos",
+            unsure: PT_OPTS.unsure,
+          },
+        },
+        jpUsers: {
+          text: "Usuários ou clientes no Japão interagem com seus produtos ou serviços de IA?",
+          options: PT_OPTS,
+        },
+        pdata: {
+          text: "Você trata dados pessoais de pessoas no Japão (clientes, visitantes do site, usuários de aplicativos) — inclusive por meio de IA?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        genContent: {
+          text: "Você gera ou publica imagens, vídeos, áudios ou textos gerados por IA?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        chatbots: {
+          text: "Você opera chatbots ou serviços de IA generativa?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Seus sistemas tomam decisões automatizadas com efeitos significativos sobre as pessoas (pontuação, precificação, contratação, bloqueio, recomendações que determinam acesso)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+      },
+    },
+    id: {
+      questions: {
+        role: {
+          text: "Sua organização constrói/desenvolve sistemas de IA, ou principalmente compra e usa/implanta esses sistemas?",
+          options: {
+            build: "Construímos / fornecemos sistemas de IA",
+            deploy: "Compramos e usamos / implantamos esses sistemas",
+            both: "Ambos",
+            unsure: PT_OPTS.unsure,
+          },
+        },
+        idUsers: {
+          text: "Usuários ou clientes na Indonésia interagem com seus produtos ou serviços de IA?",
+          options: PT_OPTS,
+        },
+        pdata: {
+          text: "Você trata dados pessoais de pessoas na Indonésia (clientes, visitantes do site, usuários de aplicativos)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        pse: {
+          text: "Você opera um sistema eletrônico para o mercado indonésio (site, aplicativo, API)? Em caso afirmativo — está registrado como PSE?",
+          options: {
+            yes: "Sim, registrado como PSE",
+            plan: "Em operação, ainda não registrado",
+            no: "Não tenho sistema eletrônico",
+            unknown: "Não tenho certeza",
+          },
+        },
+        autoDecisions: {
+          text: "Seus sistemas tomam decisões automatizadas ou fazem perfilamento com efeitos significativos (pontuação, precificação, acesso, moderação)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        aicontent: {
+          text: "Você gera ou publica conteúdos gerados por IA para o público?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+      },
+    },
+    br: {
+      questions: {
+        role: {
+          text: "Sua organização constrói/desenvolve sistemas de IA, ou principalmente compra e usa/implanta esses sistemas?",
+          options: {
+            build: "Construímos / fornecemos sistemas de IA",
+            deploy: "Compramos e usamos / implantamos esses sistemas",
+            both: "Ambos",
+            unsure: PT_OPTS.unsure,
+          },
+        },
+        brUsers: {
+          text: "Usuários ou clientes no Brasil interagem com seus produtos ou serviços de IA?",
+          options: PT_OPTS,
+        },
+        pdata: {
+          text: "Você trata dados pessoais de pessoas no Brasil (clientes, visitantes do site, usuários de aplicativos)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Seus sistemas tomam decisões automatizadas que afetam pessoas (crédito, pontuação, precificação, contratação, acesso, moderação)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        aitrain: {
+          text: "Você treina ou faz fine-tuning de modelos de IA com dados pessoais (seus ou de clientes)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        aiRiskyArea: {
+          text: "A IA é usada em áreas que o projeto de lei trata como de alto risco: emprego, crédito, educação, saúde, serviços essenciais, segurança?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+      },
+    },
+    mx: {
+      questions: {
+        role: {
+          text: "Sua organização constrói/desenvolve sistemas de IA, ou principalmente compra e usa/implanta esses sistemas?",
+          options: {
+            build: "Construímos / fornecemos sistemas de IA",
+            deploy: "Compramos e usamos / implantamos esses sistemas",
+            both: "Ambos",
+            unsure: PT_OPTS.unsure,
+          },
+        },
+        mxUsers: {
+          text: "Usuários ou clientes no México interagem com seus produtos ou serviços de IA?",
+          options: PT_OPTS,
+        },
+        pdata: {
+          text: "Você trata dados pessoais de pessoas no México (clientes, visitantes do site, usuários de aplicativos)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Seus sistemas realizam tratamento automatizado que produz efeitos jurídicos ou afeta significativamente as pessoas (pontuação, precificação, acesso, bloqueio)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        aitrain: {
+          text: "Você usa dados pessoais para treinar ou executar modelos de IA?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        notice: {
+          text: "Você tem um aviso de privacidade (aviso de privacidad) atualizado para o uso de IA?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
         },
       },
     },
@@ -365,6 +574,296 @@ export const pt: Dictionary = {
         "Prepare a mecânica de marcação de conteúdos de IA antes de 01.03.2027 (art. 9.º da 243-FZ).",
         "Atualize a política de tratamento de dados pessoais, os formulários de consentimento e a notificação ao Roskomnadzor.",
         "Lance a formação do pessoal em IA e registe as conclusões.",
+      ],
+    },
+    kr: {
+      intro:
+        "Com base nas suas respostas, eis a sua posição indicativa sob a AI Basic Act da Coreia (Framework Act on the Development of AI and Establishment of a Trust Base, Law No. 20676 — em vigor desde 22.01.2026).",
+      verdicts: {
+        high: {
+          label: "Provável IA de alto impacto",
+          detail:
+            "Sua IA é usada em uma área que a lei trata como de alto impacto (saúde, energia, transporte, contratação, biometria e outras nomeadas no decreto de execução). Desde a implantação, você deve adotar medidas de segurança e confiabilidade: explicação significativa dos resultados, um plano de proteção ao usuário, supervisão humana, documentação e uma avaliação de impacto sobre direitos fundamentais.",
+        },
+        limited: {
+          label: "Risco limitado (transparência e rotulagem)",
+          detail:
+            "Você interage com usuários por meio de IA generativa ou publica conteúdos gerados por IA. A lei exige aviso prévio de que a IA é usada e identificação clara dos conteúdos gerados por IA — incluindo conteúdos difíceis de distinguir de criações humanas.",
+        },
+        minimal: {
+          label: "Risco mínimo",
+          detail:
+            "Nas suas respostas não há gatilhos de alto impacto ou de transparência. Os deveres básicos continuam valendo: um inventário de IA atualizado, cooperação com as medidas do governo e acompanhamento do decreto de execução e das diretrizes do MSIT.",
+        },
+      },
+      obligations: {
+        notice: {
+          title: "Aviso prévio sobre o uso de IA (art. 31)",
+          desc: "Fornecedores de IA generativa e de alto impacto devem informar os usuários antecipadamente que o produto ou serviço usa IA. O aviso deve ser claro e estar posicionado onde os usuários realmente veem.",
+        },
+        labeling: {
+          title: "Rotulagem de conteúdos gerados por IA",
+          desc: "Quando som, imagem ou vídeo gerado por IA for difícil de distinguir de conteúdo feito por humanos, você deve avisar os usuários com clareza — e, quando exigido, aplicar marcação legível por máquina à saída da IA generativa.",
+        },
+        highImpact: {
+          title: "Avaliação de IA de alto impacto e medidas de segurança",
+          desc: "Antes de implantar IA em uma área de alto impacto, faça a autoavaliação de impacto (você pode pedir ao MSIT que avalie). Depois mantenha: explicação significativa dos resultados e dos critérios, um resumo dos dados de treinamento, um plano de proteção ao usuário, supervisão humana e documentação.",
+        },
+        agent: {
+          title: "Agente doméstico (국내대리인)",
+          desc: "Empresas estrangeiras sem escritório na Coreia devem nomear um agente doméstico se ultrapassarem os limiares: receita total acima de 1 trilhão de wones, receita de serviços de IA acima de 10 bilhões de wones ou mais de 1 milhão de usuários ativos diários médios na Coreia.",
+        },
+        safety: {
+          title: "Gestão de riscos de IA de alto desempenho",
+          desc: "Sistemas treinados com poder computacional de 10^26 FLOPs ou mais podem precisar de um plano de gestão de riscos e de medidas de proteção ao usuário, com resultados reportados ao MSIT.",
+        },
+      },
+      fines: {
+        title: "Multas sob a AI Basic Act",
+        text: "Multas administrativas de até 30 milhões de wones por não informar os usuários, não nomear um agente doméstico ou ignorar ordens de correção. As multas começam a ser aplicadas após um período de carência de um ano (a partir de janeiro de 2027) — corrija o básico agora.",
+      },
+      note: {
+        title: "Por que agir agora",
+        text: "A lei está em vigor desde 22.01.2026 e o decreto de execução detalha a lista de alto impacto e os limiares. Estar documentado e com autoavaliação feita é a proteção mais barata enquanto o MSIT e a PIPC publicam as diretrizes detalhadas.",
+      },
+      steps: [
+        "Liste todos os sistemas e serviços de IA que você fornece à Coreia ou que afetam usuários na Coreia, com um responsável interno.",
+        "Verifique cada caso de uso contra as áreas de alto impacto (saúde, energia, transporte, contratação, biometria) e registre a avaliação.",
+        "Adicione avisos prévios de uso de IA e rótulos de conteúdo de IA às funcionalidades generativas (art. 31).",
+        "Se você não tem escritório na Coreia e atende a Coreia em escala, verifique os limiares do agente doméstico e nomeie um, se necessário.",
+        "Monte uma rotina leve de acompanhamento das diretrizes do MSIT e das atualizações do decreto de execução.",
+      ],
+    },
+    jp: {
+      intro:
+        "Com base nas suas respostas, eis a sua posição indicativa sob a AI Promotion Act do Japão (Act No. 74 of 2025, em vigor desde 04.06.2025) e a APPI.",
+      verdicts: {
+        high: {
+          label: "Elevado — foco na APPI",
+          detail:
+            "Você trata dados pessoais no Japão e seus sistemas tomam decisões automatizadas significativas. A AI Promotion Act em si não tem sanções, mas a APPI se aplica integralmente: limites de finalidade, divulgação dos dados retidos e tratamento cuidadoso das decisões automatizadas. Documente as duas camadas.",
+        },
+        limited: {
+          label: "Risco limitado (transparência flexível)",
+          detail:
+            "Você usa IA generativa com usuários no Japão. A AI Promotion Act pede que as empresas cooperem com as medidas do governo; as AI Guidelines for Business estabelecem práticas flexíveis de transparência — informe os usuários sobre o uso de IA e rotule os conteúdos de IA quando viável.",
+        },
+        minimal: {
+          label: "Risco mínimo",
+          detail:
+            "Nas suas respostas não há gatilhos da APPI ou de transparência. Mantenha a higiene básica: um inventário de IA, orientação ao pessoal e acompanhamento do futuro Plano Básico de IA.",
+        },
+      },
+      obligations: {
+        act74: {
+          title: "Act No. 74 — dever de cooperar",
+          desc: "Espera-se que as empresas façam esforços razoáveis para cooperar com as medidas governamentais de IA. Não há sanções, mas a divulgação pública dos nomes é possível em caso de violações significativas de direitos — cooperação e documentação são proteção reputacional.",
+        },
+        guidelines: {
+          title: "AI Guidelines for Business (soft law)",
+          desc: "As diretrizes intersetoriais do governo definem práticas de governança: uma política de IA, revisão de casos de uso, avaliação de riscos e transparência. São voluntárias — mas são a referência que reguladores e tribunais consultam.",
+        },
+        appi: {
+          title: "APPI — dados pessoais em IA",
+          desc: "O tratamento de dados pessoais por meio de IA exige uma finalidade lícita, aviso, medidas de segurança, comunicação de incidentes à PPC e direitos de divulgação/correção. Para treinamento, prefira dados anonimizados ou tratados de forma pseudonimizada e documente a base.",
+        },
+        transparency: {
+          title: "Transparência flexível para conteúdos de IA",
+          desc: "Informe os usuários quando interagirem com IA e rotule os conteúdos gerados por IA quando prático — alinhado às AI Guidelines for Business.",
+        },
+      },
+      fines: {
+        title: "Exposição a sanções",
+        text: "A AI Promotion Act não tem multas. A APPI tem: ordens da PPC, sanções publicadas e responsabilidade criminal por roubo ou uso indevido de bancos de dados. A publicidade das infrações é, em si, um risco de negócio no Japão.",
+      },
+      note: {
+        title: "O que muda a seguir",
+        text: "O governo está finalizando o Plano Básico de IA e atualizando as AI Guidelines for Business. O Japão seguirá priorizando a inovação — construa uma camada leve de governança documentada e revise-a quando o Plano for publicado.",
+      },
+      steps: [
+        "Mantenha um inventário de sistemas e usos de IA, com responsáveis.",
+        "Atualize sua política de privacidade e avisos para cobrir o tratamento de dados pessoais por IA (APPI).",
+        "Adote a autoavaliação das AI Guidelines for Business e guarde o registro.",
+        "Adicione divulgações flexíveis de IA e rótulos de conteúdo para as funcionalidades generativas.",
+        "Acompanhe o Plano Básico de IA e as orientações da PPC; atualize sua política quando mudarem.",
+      ],
+    },
+    id: {
+      intro:
+        "Com base nas suas respostas, eis a sua posição indicativa sob a Lei PDP da Indonésia (Law 27/2022, em vigor desde 17.10.2024), o seu regulamento de implementação GR 33/2026 e as regras de registro como PSE.",
+      verdicts: {
+        high: {
+          label: "Risco elevado (PDP)",
+          detail:
+            "Você trata dados pessoais e realiza decisões automatizadas ou perfilamento com efeitos significativos. Os titulares de dados podem se opor a decisões exclusivamente automatizadas (art. 10), e o GR 33/2026 detalha DPIAs, DPOs e avaliações de impacto para novas tecnologias — a IA é explicitamente citada.",
+        },
+        limited: {
+          label: "Risco limitado",
+          detail:
+            "Você trata dados pessoais ou publica conteúdos gerados por IA. Os deveres da PDP se aplicam integralmente: bases legais, avisos, segurança, notificação de incidentes em até 72 horas — e registro como PSE se você opera um sistema eletrônico.",
+        },
+        minimal: {
+          label: "Risco mínimo",
+          detail:
+            "Nas suas respostas não há gatilhos de dados pessoais ou de transparência. Ainda assim, verifique o registro como PSE do seu site ou aplicativo e acompanhe o GR 33/2026 (em vigor desde 16.01.2027).",
+        },
+      },
+      obligations: {
+        pdp: {
+          title: "Deveres centrais da Lei PDP",
+          desc: "Em vigor desde 17.10.2024: bases legais de tratamento, avisos de privacidade, direitos dos titulares (acesso, correção, exclusão, oposição), medidas de segurança e prestação de contas. Extraterritorial — abrange tratamentos realizados fora da Indonésia com efeitos jurídicos na Indonésia.",
+        },
+        pse: {
+          title: "Registro como PSE",
+          desc: "Provedores de sistemas eletrônicos que atendem à Indonésia devem se registrar como PSE (marco do GR 71/2019). A falta de registro é punida com bloqueio — verifique primeiro seu status de registro.",
+        },
+        dpiadpo: {
+          title: "DPIA e DPO",
+          desc: "Para tratamentos em larga escala ou de alto risco (o GR 33/2026 cita IA e aprendizado de máquina como \"novas tecnologias\"), realize uma avaliação de impacto à proteção de dados (DPIA) e nomeie um DPO quando exigido.",
+        },
+        adm: {
+          title: "Direito de se opor a decisões automatizadas (art. 10)",
+          desc: "Os titulares de dados podem rejeitar decisões tomadas exclusivamente por meios automatizados, incluindo perfilamento com efeitos jurídicos ou significativos. Ofereça um caminho de revisão humana e documente-o.",
+        },
+        breach: {
+          title: "Notificação de incidentes em 72 horas",
+          desc: "Notifique as pessoas afetadas e a autoridade em até 72 horas após a violação ser constatada com certeza — mesmo uma única pessoa afetada deve ser notificada. Prepare o modelo agora.",
+        },
+        aiEthics: {
+          title: "Ética de IA (Circular SE 9/2023, voluntária)",
+          desc: "A Indonésia não tem lei vinculante de IA; a circular do Komdigi estabelece princípios de ética voluntários. Segui-los é uma proteção reputacional de baixo custo enquanto não existem regras vinculantes.",
+        },
+      },
+      fines: {
+        title: "Exposição a sanções",
+        text: "Multas administrativas de até 2% da receita anual (receita bruta segundo o GR 33/2026), além de advertências, suspensão e ordens de exclusão; responsabilidade criminal por divulgação ilícita e roubo de dados. A fiscalização está migrando para a nova autoridade supervisora.",
+      },
+      note: {
+        title: "Cronograma do GR 33/2026",
+        text: "O regulamento de implementação foi promulgado em 16.07.2026 e entra em vigor em 16.01.2027 — construa os modelos de DPIA, DPO e notificação de incidentes antes dessa data para evitar retrabalho.",
+      },
+      steps: [
+        "Mapeie o tratamento de dados pessoais indonésios e suas bases legais.",
+        "Verifique o registro como PSE de cada sistema eletrônico que atende à Indonésia.",
+        "Acrescente o caminho de oposição a decisões automatizadas (art. 10) aos seus processos.",
+        "Prepare o modelo de notificação de incidentes em 72 horas e a lista de contatos.",
+        "Elabore uma DPIA e nomeie ou revise o DPO antes que o GR 33/2026 entre em vigor.",
+      ],
+    },
+    br: {
+      intro:
+        "Com base nas suas respostas, eis a sua posição indicativa sob a LGPD do Brasil (Lei 13.709/2018) e o projeto de lei de IA PL 2338/2023, ainda pendente.",
+      verdicts: {
+        high: {
+          label: "Risco elevado (LGPD)",
+          detail:
+            "Você trata dados pessoais e toma decisões automatizadas que afetam pessoas. A LGPD garante o direito de pedir revisão de decisões tomadas exclusivamente com base em tratamento automatizado (art. 20) — e a ANPD já restringe o treinamento de IA com dados pessoais sem base legal válida.",
+        },
+        limited: {
+          label: "Risco limitado",
+          detail:
+            "Você trata dados pessoais, treina modelos com dados ou usa IA em áreas sensíveis. Os princípios e as bases legais da LGPD e a fiscalização da ANPD valem hoje; o PL 2338/2023 acrescentará uma camada de IA baseada em risco quando for sancionado.",
+        },
+        minimal: {
+          label: "Risco mínimo",
+          detail:
+            "Nas suas respostas não há gatilhos de dados pessoais. Mantenha um inventário de IA bem organizado e acompanhe a tramitação do PL 2338/2023 na Câmara dos Deputados.",
+        },
+      },
+      obligations: {
+        lgpd: {
+          title: "Deveres centrais da LGPD",
+          desc: "Bases legais para cada tratamento, avisos de privacidade, direitos dos titulares, medidas de segurança e de incidentes, encarregado (DPO) quando exigido. A ANPD aplica sanções desde 01.08.2021.",
+        },
+        review: {
+          title: "Art. 20 — revisão de decisões automatizadas",
+          desc: "As pessoas podem pedir revisão de decisões tomadas exclusivamente com base no tratamento automatizado dos seus dados (crédito, pontuação, acesso). Ofereça o caminho, os critérios e um revisor humano — e documente os resultados.",
+        },
+        train: {
+          title: "Base legal para treinamento de IA",
+          desc: "A ANPD já restringiu o treinamento de IA com dados pessoais de brasileiros sem base legal válida (caso Meta, 2024). Mapeie seus dados de treinamento, escolha a base e guarde os registros.",
+        },
+        pl2338: {
+          title: "Preparação para o PL 2338/2023",
+          desc: "O projeto de lei de IA (aprovado pelo Senado em 10.12.2024) está na Câmara dos Deputados. O texto do Senado segue a lógica de risco da UE: proibições, deveres para IA de alto risco, avaliações de impacto e um sistema nacional coordenado pela ANPD. Construa uma vez só — reaproveite o trabalho do EU AI Act para o Brasil.",
+        },
+        anpd: {
+          title: "Fiscalização pela ANPD",
+          desc: "Multas de até 2% da receita, com teto de R$ 50 milhões por infração, advertências públicas, bloqueio e suspensões parciais. As orientações da ANPD sobre IA apontam a direção a seguir.",
+        },
+      },
+      fines: {
+        title: "Exposição a sanções",
+        text: "As sanções da LGPD estão em vigor: até 2% da receita (teto de R$ 50 milhões) por violação. O projeto de lei de IA pendente replica essa escala para violações de IA. Documentação é sua principal defesa.",
+      },
+      note: {
+        title: "Acompanhe a votação na Câmara",
+        text: "No fim de 2026, o PL 2338/2023 aguarda o relatório do relator em uma comissão especial. Se você vende para o Brasil, alinhe agora seu trabalho com a LGPD às classes de risco do projeto — a sobreposição com o EU AI Act é grande.",
+      },
+      steps: [
+        "Mapeie as bases legais da LGPD para cada uso de IA, incluindo dados de treinamento.",
+        "Implemente o caminho de revisão de decisões automatizadas do art. 20 com um revisor humano designado.",
+        "Atualize os avisos de privacidade para cobrir funcionalidades de IA e perfilamento.",
+        "Registre ou confirme o encarregado (DPO) e os canais de contato com a ANPD.",
+        "Faça a classificação de risco dos seus usos de IA conforme o texto do Senado para se antecipar ao PL 2338/2023.",
+      ],
+    },
+    mx: {
+      intro:
+        "Com base nas suas respostas, eis a sua posição indicativa sob a nova LFPDPPP do México (publicada no DOF em 20.03.2025, em vigor desde 21.03.2025).",
+      verdicts: {
+        high: {
+          label: "Risco elevado (LFPDPPP)",
+          detail:
+            "Você trata dados pessoais e realiza tratamento automatizado com efeitos jurídicos ou significativos. Os titulares podem se opor a esse tratamento (art. 26) — ofereça uma alternativa humana e documente-a. O órgão fiscalizador é a Secretaría Anticorrupción y Buen Gobierno (o INAI foi extinto).",
+        },
+        limited: {
+          label: "Risco limitado",
+          detail:
+            "Você trata dados pessoais ou usa dados pessoais em IA. O novo regime se aplica: princípios, aviso de privacidade, direitos ARCO, medidas de segurança — e o treinamento de IA deve permanecer dentro das finalidades do aviso.",
+        },
+        minimal: {
+          label: "Risco mínimo",
+          detail:
+            "Nas suas respostas não há gatilhos de dados. Mantenha um inventário organizado e acompanhe as regras secundárias da nova LFPDPPP à medida que forem publicadas.",
+        },
+      },
+      obligations: {
+        lfpdppp: {
+          title: "Deveres da nova LFPDPPP",
+          desc: "Em vigor desde 21.03.2025: licitude, limitação de finalidade, consentimento, qualidade dos dados, medidas de segurança e prestação de contas. A lei de 2010 foi revogada — atualize seus documentos para a nova redação.",
+        },
+        adm: {
+          title: "Oposição ao tratamento automatizado (art. 26)",
+          desc: "As pessoas podem se opor a tratamento automatizado que produza efeitos jurídicos ou afete significativamente seus interesses, direitos ou liberdades. Ofereça uma alternativa manual e registre as oposições.",
+        },
+        ainotice: {
+          title: "Treinamento de IA dentro das finalidades do aviso",
+          desc: "Usar dados pessoais para treinamento ou implantação de IA deve se enquadrar nas finalidades declaradas no aviso de privacidade; uma finalidade diferente exige novo consentimento. Atualize os avisos para as funcionalidades de IA.",
+        },
+        arco: {
+          title: "Direitos ARCO + contato designado",
+          desc: "Pedidos de acesso, retificação, cancelamento e oposição devem ser respondidos dentro dos prazos legais; designe a pessoa ou o departamento responsável por eles.",
+        },
+        regime: {
+          title: "Sanções no novo regime",
+          desc: "A Secretaría Anticorrupción y Buen Gobierno fiscaliza: multas administrativas de até 320,000 UMA (cerca de MX$36 milhões), até o dobro para dados sensíveis, além de advertências públicas.",
+        },
+      },
+      fines: {
+        title: "Exposição a sanções",
+        text: "As multas são contadas em UMA (até 320,000 UMA; violações envolvendo dados sensíveis, até o dobro), com admoestações públicas. O México não tem lei específica de IA — as regras de dados são o caminho de fiscalização.",
+      },
+      note: {
+        title: "Sem lei de IA — por enquanto",
+        text: "O México não tem lei de IA; a LFPDPPP não define IA. Mas a oposição a decisões automatizadas e os limites de finalidade fazem da proteção de dados a camada prática de conformidade em IA. Acompanhe as disposições secundárias da lei e as diretrizes da Secretaria.",
+      },
+      steps: [
+        "Atualize o aviso de privacidad para cobrir o uso de IA e a nova redação da lei.",
+        "Acrescente o caminho de oposição do art. 26 para tratamento automatizado, com uma alternativa manual.",
+        "Mapeie os dados de treinamento de IA nas finalidades do aviso; obtenha novo consentimento quando as finalidades diferirem.",
+        "Designe quem trata os pedidos ARCO e verifique os prazos legais de resposta.",
+        "Assine as atualizações sobre as diretrizes da Secretaría e as disposições secundárias.",
       ],
     },
   },

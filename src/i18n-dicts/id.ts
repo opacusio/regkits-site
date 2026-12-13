@@ -17,7 +17,7 @@ export const id: Dictionary = {
       badge: "Penilaian mandiri gratis",
       title: "Periksa kepatuhan AI Anda dalam 5 menit",
       subtitle:
-        "Jawablah kuesioner singkat dan dapatkan peta indikatif kewajiban Anda berdasarkan EU AI Act, AI Law dan PDPL Vietnam, atau 243-FZ Rusia — dilengkapi penilaian risiko, tenggat waktu, dan langkah lanjutan yang direkomendasikan.",
+        "Jawablah kuesioner singkat dan dapatkan peta indikatif kewajiban Anda berdasarkan EU AI Act, AI Basic Act Korea, AI Promotion Act Jepang, AI Law dan PDPL Vietnam, PDP Law Indonesia, LGPD Brasil, LFPDPPP Meksiko, atau 243-FZ Rusia — dilengkapi penilaian risiko, tenggat waktu, dan langkah lanjutan yang direkomendasikan.",
       trust: "Tanpa perlu pendaftaran. Jawaban Anda tidak pernah meninggalkan peramban Anda.",
     },
     steps: {
@@ -44,6 +44,41 @@ export const id: Dictionary = {
         name: "Rusia 243-FZ",
         laws: "243-FZ · 152-FZ",
         desc: "Untuk perusahaan yang bekerja dengan AI di Rusia: penandaan konten AI mulai 01.03.2027, rezim hukum eksperimental, dan kewajiban data berdasarkan 152-FZ.",
+        start: "Mulai",
+        more: "Selengkapnya",
+      },
+      kr: {
+        name: "Korea AI Basic Act",
+        laws: "Framework Act on AI (Law No. 20676) · PIPA",
+        desc: "Untuk penyedia dan pengguna AI yang berdampak pada pengguna di Korea: kewajiban AI berdampak tinggi, transparansi dan pelabelan, aturan agen domestik — berlaku sejak 22.01.2026.",
+        start: "Mulai",
+        more: "Selengkapnya",
+      },
+      jp: {
+        name: "Jepang AI + APPI",
+        laws: "AI Promotion Act (Act No. 74 of 2025) · APPI",
+        desc: "Untuk tim yang membangun atau menggunakan AI untuk Jepang: AI Promotion Act yang berorientasi inovasi, pedoman bisnis, dan kewajiban APPI untuk data AI.",
+        start: "Mulai",
+        more: "Selengkapnya",
+      },
+      id: {
+        name: "UU PDP Indonesia",
+        laws: "Law 27/2022 · GR 33/2026",
+        desc: "Untuk penyedia yang memproses data pribadi di Indonesia: kewajiban PDP berlaku sejak 17.10.2024, GR 33/2026 mulai 16.01.2027, registrasi PSE, dan aturan etika AI.",
+        start: "Mulai",
+        more: "Selengkapnya",
+      },
+      br: {
+        name: "Brasil LGPD + RUU AI",
+        laws: "LGPD (Lei 13.709/2018) · PL 2338/2023",
+        desc: "Untuk perusahaan yang melayani Brasil: kewajiban LGPD yang ditegakkan ANPD, peninjauan keputusan otomatis, dan kesiapan menghadapi RUU AI PL 2338/2023.",
+        start: "Mulai",
+        more: "Selengkapnya",
+      },
+      mx: {
+        name: "Meksiko Data + AI",
+        laws: "LFPDPPP 2025 (DOF 20.03.2025)",
+        desc: "Untuk bisnis yang memproses data pribadi di Meksiko: rezim LFPDPPP baru yang berlaku sejak 21.03.2025, hak ARCO, dan penolakan keputusan otomatis.",
         start: "Mulai",
         more: "Selengkapnya",
       },
@@ -191,6 +226,180 @@ export const id: Dictionary = {
         epr: {
           text: "Apakah Anda mengetahui sistem mana yang mungkin termasuk dalam rezim hukum eksperimental (EPR)?",
           options: { yes: ID_OPTS.yes, no: ID_OPTS.no, unknown: ID_OPTS.unknown },
+        },
+      },
+    },
+    kr: {
+      questions: {
+        role: {
+          text: "Apakah organisasi Anda membangun/mengembangkan sistem AI, atau terutama membeli dan menggunakan/menerapkannya?",
+          options: {
+            build: "Kami membangun / menyediakan sistem AI",
+            deploy: "Kami membeli dan menggunakan / menerapkannya",
+            both: "Keduanya",
+            unsure: ID_OPTS.unsure,
+          },
+        },
+        krUsers: {
+          text: "Apakah pengguna atau pelanggan di Korea Selatan berinteraksi dengan produk atau layanan AI Anda?",
+          options: ID_OPTS,
+        },
+        highImpactArea: {
+          text: "Apakah AI Anda digunakan dalam area yang oleh AI Basic Act dianggap berdampak tinggi: layanan kesehatan, energi, transportasi, rekrutmen/ketenagakerjaan, analisis biometrik, atau area lain yang disebutkan dalam peraturan pelaksana?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        genContent: {
+          text: "Apakah Anda menghasilkan atau menerbitkan gambar, video, audio, atau teks buatan AI (termasuk konten yang sulit dibedakan dari buatan manusia)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        chatbots: {
+          text: "Apakah Anda mengoperasikan AI generatif atau chatbot untuk pengguna di Korea?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        noKrOffice: {
+          text: "Apakah perusahaan Anda beroperasi di luar Korea Selatan tanpa kantor di Korea?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        bigModel: {
+          text: "Apakah Anda melatih model AI dengan komputasi 10^26 FLOPs atau lebih, atau mengoperasikan layanan AI skala besar?",
+          options: ID_OPTS,
+        },
+      },
+    },
+    jp: {
+      questions: {
+        role: {
+          text: "Apakah organisasi Anda membangun/mengembangkan sistem AI, atau terutama membeli dan menggunakan/menerapkannya?",
+          options: {
+            build: "Kami membangun / menyediakan sistem AI",
+            deploy: "Kami membeli dan menggunakan / menerapkannya",
+            both: "Keduanya",
+            unsure: ID_OPTS.unsure,
+          },
+        },
+        jpUsers: {
+          text: "Apakah pengguna atau pelanggan di Jepang berinteraksi dengan produk atau layanan AI Anda?",
+          options: ID_OPTS,
+        },
+        pdata: {
+          text: "Apakah Anda memproses data pribadi orang-orang di Jepang (pelanggan, pengunjung situs web, pengguna aplikasi) — termasuk melalui AI?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        genContent: {
+          text: "Apakah Anda menghasilkan atau menerbitkan gambar, video, audio, atau teks buatan AI?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        chatbots: {
+          text: "Apakah Anda mengoperasikan chatbot atau layanan AI generatif?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Apakah sistem Anda membuat keputusan otomatis dengan dampak signifikan bagi orang (skoring, penetapan harga, rekrutmen, pemblokiran, rekomendasi penentu akses)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+      },
+    },
+    id: {
+      questions: {
+        role: {
+          text: "Apakah organisasi Anda membangun/mengembangkan sistem AI, atau terutama membeli dan menggunakan/menerapkannya?",
+          options: {
+            build: "Kami membangun / menyediakan sistem AI",
+            deploy: "Kami membeli dan menggunakan / menerapkannya",
+            both: "Keduanya",
+            unsure: ID_OPTS.unsure,
+          },
+        },
+        idUsers: {
+          text: "Apakah pengguna atau pelanggan di Indonesia berinteraksi dengan produk atau layanan AI Anda?",
+          options: ID_OPTS,
+        },
+        pdata: {
+          text: "Apakah Anda memproses data pribadi orang-orang di Indonesia (pelanggan, pengunjung situs web, pengguna aplikasi)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        pse: {
+          text: "Apakah Anda mengoperasikan sistem elektronik untuk pasar Indonesia (situs web, aplikasi, API)? Jika ya — apakah sudah terdaftar sebagai PSE?",
+          options: {
+            yes: "Ya, terdaftar sebagai PSE",
+            plan: "Beroperasi, belum terdaftar",
+            no: "Tidak ada sistem elektronik",
+            unknown: "Tidak yakin",
+          },
+        },
+        autoDecisions: {
+          text: "Apakah sistem Anda membuat keputusan otomatis atau profiling dengan dampak signifikan (skoring, penetapan harga, akses, moderasi)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        aicontent: {
+          text: "Apakah Anda menghasilkan atau menerbitkan konten buatan AI untuk publik?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+      },
+    },
+    br: {
+      questions: {
+        role: {
+          text: "Apakah organisasi Anda membangun/mengembangkan sistem AI, atau terutama membeli dan menggunakan/menerapkannya?",
+          options: {
+            build: "Kami membangun / menyediakan sistem AI",
+            deploy: "Kami membeli dan menggunakan / menerapkannya",
+            both: "Keduanya",
+            unsure: ID_OPTS.unsure,
+          },
+        },
+        brUsers: {
+          text: "Apakah pengguna atau pelanggan di Brasil berinteraksi dengan produk atau layanan AI Anda?",
+          options: ID_OPTS,
+        },
+        pdata: {
+          text: "Apakah Anda memproses data pribadi orang-orang di Brasil (pelanggan, pengunjung situs web, pengguna aplikasi)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Apakah sistem Anda mengambil keputusan otomatis yang memengaruhi orang (kredit, skoring, penetapan harga, rekrutmen, akses, moderasi)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        aitrain: {
+          text: "Apakah Anda melatih atau melakukan fine-tune model AI dengan data pribadi (milik Anda atau pelanggan Anda)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        aiRiskyArea: {
+          text: "Apakah AI digunakan dalam area yang oleh RUU AI dianggap berisiko tinggi: ketenagakerjaan, kredit, pendidikan, kesehatan, layanan esensial, keselamatan?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+      },
+    },
+    mx: {
+      questions: {
+        role: {
+          text: "Apakah organisasi Anda membangun/mengembangkan sistem AI, atau terutama membeli dan menggunakan/menerapkannya?",
+          options: {
+            build: "Kami membangun / menyediakan sistem AI",
+            deploy: "Kami membeli dan menggunakan / menerapkannya",
+            both: "Keduanya",
+            unsure: ID_OPTS.unsure,
+          },
+        },
+        mxUsers: {
+          text: "Apakah pengguna atau pelanggan di Meksiko berinteraksi dengan produk atau layanan AI Anda?",
+          options: ID_OPTS,
+        },
+        pdata: {
+          text: "Apakah Anda memproses data pribadi orang-orang di Meksiko (pelanggan, pengunjung situs web, pengguna aplikasi)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Apakah sistem Anda menjalankan pemrosesan otomatis yang menimbulkan efek hukum atau berdampak signifikan bagi orang (skoring, penetapan harga, akses, pemblokiran)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        aitrain: {
+          text: "Apakah Anda menggunakan data pribadi untuk melatih atau menjalankan model AI?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        notice: {
+          text: "Apakah Anda memiliki pemberitahuan privasi (aviso de privacidad) yang sudah diperbarui untuk penggunaan AI?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
         },
       },
     },
@@ -365,6 +574,296 @@ export const id: Dictionary = {
         "Siapkan mekanisme penandaan konten AI sebelum 01.03.2027 (Pasal 9 dari 243-FZ).",
         "Perbarui kebijakan pemrosesan data pribadi, formulir persetujuan, dan pemberitahuan kepada Roskomnadzor.",
         "Luncurkan pelatihan AI untuk staf dan catat penyelesaiannya.",
+      ],
+    },
+    kr: {
+      intro:
+        "Berdasarkan jawaban Anda, berikut adalah posisi indikatif Anda berdasarkan AI Basic Act Korea (Framework Act on the Development of AI and Establishment of a Trust Base, Law No. 20676 — berlaku sejak 22.01.2026).",
+      verdicts: {
+        high: {
+          label: "Kemungkinan AI Berdampak Tinggi",
+          detail:
+            "AI Anda digunakan dalam area yang oleh undang-undang dianggap berdampak tinggi (layanan kesehatan, energi, transportasi, rekrutmen, biometrik, dan lainnya yang disebutkan dalam peraturan pelaksana). Sejak penerapan, Anda wajib menjalankan langkah keamanan dan keandalan: penjelasan hasil yang bermakna, rencana perlindungan pengguna, pengawasan manusia, dokumentasi, dan penilaian dampak hak fundamental.",
+        },
+        limited: {
+          label: "Risiko Terbatas (Transparansi & Pelabelan)",
+          detail:
+            "Anda berinteraksi dengan pengguna melalui AI generatif atau menerbitkan konten buatan AI. Undang-undang mewajibkan pemberitahuan di muka bahwa AI digunakan, serta identifikasi yang jelas atas konten buatan AI — termasuk konten yang sulit dibedakan dari buatan manusia.",
+        },
+        minimal: {
+          label: "Risiko Minimal",
+          detail:
+            "Tidak ada pemicu berdampak tinggi atau transparansi dalam jawaban Anda. Kewajiban dasar tetap berlaku: inventaris AI yang mutakhir, kerja sama dengan langkah-langkah pemerintah, dan pemantauan peraturan pelaksana serta pedoman MSIT.",
+        },
+      },
+      obligations: {
+        notice: {
+          title: "Pemberitahuan di muka tentang penggunaan AI (Art. 31)",
+          desc: "Penyedia AI generatif dan berdampak tinggi harus memberi tahu pengguna di muka bahwa produk atau layanan menggunakan AI. Pemberitahuan harus jelas dan ditempatkan di tempat yang benar-benar dilihat pengguna.",
+        },
+        labeling: {
+          title: "Pelabelan konten buatan AI",
+          desc: "Ketika suara, gambar, atau video buatan AI sulit dibedakan dari konten buatan manusia, Anda wajib memberi tahu pengguna dengan jelas — dan, bila diwajibkan, menerapkan penandaan yang dapat dibaca mesin pada keluaran AI generatif.",
+        },
+        highImpact: {
+          title: "Penilaian AI berdampak tinggi & langkah keselamatan",
+          desc: "Sebelum menerapkan AI di area berdampak tinggi, lakukan penilaian mandiri atas dampaknya (Anda dapat meminta MSIT untuk menilai). Kemudian pertahankan: penjelasan hasil dan kriteria yang bermakna, ringkasan data pelatihan, rencana perlindungan pengguna, pengawasan manusia, dan dokumentasi.",
+        },
+        agent: {
+          title: "Agen domestik (국내대리인)",
+          desc: "Bisnis asing tanpa kantor di Korea wajib menunjuk perwakilan domestik jika melampaui ambang batas: total pendapatan di atas KRW 1 triliun, pendapatan layanan AI di atas KRW 10 miliar, atau lebih dari 1 juta pengguna harian rata-rata di Korea.",
+        },
+        safety: {
+          title: "Manajemen risiko AI berkinerja tinggi",
+          desc: "Sistem yang dilatih dengan komputasi 10^26 FLOPs atau lebih mungkin memerlukan rencana manajemen risiko dan langkah perlindungan pengguna, dengan hasil yang dilaporkan kepada MSIT.",
+        },
+      },
+      fines: {
+        title: "Denda berdasarkan AI Basic Act",
+        text: "Denda administratif hingga KRW 30 juta karena gagal memberi tahu pengguna, tidak menunjuk agen domestik, atau mengabaikan perintah koreksi. Denda diberlakukan setelah masa tenggang satu tahun (mulai Januari 2027) — perbaiki dasar-dasarnya sekarang.",
+      },
+      note: {
+        title: "Mengapa harus bertindak sekarang",
+        text: "Undang-undang ini berlaku sejak 22.01.2026 dan peraturan pelaksana melengkapi daftar berdampak tinggi serta ambang batasnya. Memiliki dokumentasi dan penilaian mandiri adalah perlindungan termurah selagi MSIT dan PIPC menerbitkan pedoman rinci.",
+      },
+      steps: [
+        "Daftarkan setiap sistem dan layanan AI yang Anda sediakan untuk atau berdampak pada pengguna di Korea, beserta penanggung jawab internal.",
+        "Periksa setiap kasus penggunaan terhadap area berdampak tinggi (layanan kesehatan, energi, transportasi, rekrutmen, biometrik) dan catat hasil penilaiannya.",
+        "Tambahkan pemberitahuan penggunaan AI di muka dan label konten AI pada fitur generatif (Art. 31).",
+        "Jika Anda tidak memiliki kantor di Korea dan melayani Korea secara luas, periksa ambang batas agen domestik dan tunjuk satu bila diperlukan.",
+        "Bangun rutinitas pemantauan ringan untuk pedoman MSIT dan pembaruan peraturan pelaksana.",
+      ],
+    },
+    jp: {
+      intro:
+        "Berdasarkan jawaban Anda, berikut adalah posisi indikatif Anda berdasarkan AI Promotion Act Jepang (Act No. 74 of 2025, berlaku efektif 04.06.2025) dan APPI.",
+      verdicts: {
+        high: {
+          label: "Tingkat tinggi — fokus APPI",
+          detail:
+            "Anda memproses data pribadi di Jepang dan sistem Anda membuat keputusan otomatis yang signifikan. AI Promotion Act sendiri tidak mengatur sanksi, tetapi APPI berlaku sepenuhnya: batasan tujuan, pengungkapan data yang disimpan, dan penanganan keputusan otomatis dengan cermat. Dokumentasikan kedua lapisan tersebut.",
+        },
+        limited: {
+          label: "Risiko Terbatas (Transparansi Lunak)",
+          detail:
+            "Anda menggunakan AI generatif dengan pengguna di Jepang. AI Promotion Act meminta bisnis bekerja sama dengan langkah-langkah pemerintah; AI Guidelines for Business menetapkan praktik transparansi lunak — beri tahu pengguna tentang penggunaan AI dan beri label konten AI bila memungkinkan.",
+        },
+        minimal: {
+          label: "Risiko Minimal",
+          detail:
+            "Tidak ada pemicu APPI atau transparansi dalam jawaban Anda. Pertahankan kebersihan dasar: inventaris AI, panduan staf, dan pemantauan Basic AI Plan yang akan datang.",
+        },
+      },
+      obligations: {
+        act74: {
+          title: "Act No. 74 — kewajiban bekerja sama",
+          desc: "Bisnis diharapkan melakukan upaya wajar untuk bekerja sama dengan langkah-langkah pemerintah terkait AI. Tidak ada sanksi, tetapi penamaan publik dimungkinkan untuk pelanggaran hak yang signifikan — kerja sama dan dokumentasi adalah perlindungan reputasi.",
+        },
+        guidelines: {
+          title: "AI Guidelines for Business (soft law)",
+          desc: "Pedoman lintas sektor pemerintah menetapkan praktik tata kelola: kebijakan AI, tinjauan kasus penggunaan, penilaian risiko, dan transparansi. Sifatnya sukarela — tetapi inilah acuan yang dilihat regulator dan pengadilan.",
+        },
+        appi: {
+          title: "APPI — data pribadi dalam AI",
+          desc: "Pemrosesan data pribadi melalui AI memerlukan tujuan yang sah, pemberitahuan, langkah keamanan, pelaporan pelanggaran kepada PPC, serta hak pengungkapan/koreksi. Untuk pelatihan, utamakan data yang dianonimkan atau diproses secara pseudonim dan dokumentasikan dasarnya.",
+        },
+        transparency: {
+          title: "Transparansi lunak untuk konten AI",
+          desc: "Beri tahu pengguna ketika mereka berinteraksi dengan AI dan beri label pada konten buatan AI bila praktis — sejalan dengan AI Guidelines for Business.",
+        },
+      },
+      fines: {
+        title: "Paparan penegakan hukum",
+        text: "AI Promotion Act tidak mengatur denda. APPI mengaturnya: perintah PPC, penegakan yang dipublikasikan, dan tanggung jawab pidana untuk pencurian atau penyalahgunaan basis data. Publisitas pelanggaran sendiri merupakan risiko bisnis di Jepang.",
+      },
+      note: {
+        title: "Apa yang berubah selanjutnya",
+        text: "Pemerintah sedang memfinalisasi Basic AI Plan dan memperbarui AI Guidelines for Business. Jepang akan tetap berorientasi inovasi — bangun lapisan tata kelola yang terdokumentasi dan ringan, lalu tinjau kembali saat Plan tersebut terbit.",
+      },
+      steps: [
+        "Simpan inventaris sistem dan penggunaan AI, beserta penanggung jawabnya.",
+        "Perbarui kebijakan privasi dan pemberitahuan Anda untuk mencakup pemrosesan data pribadi oleh AI (APPI).",
+        "Terapkan penilaian mandiri AI Guidelines for Business dan simpan catatannya.",
+        "Tambahkan pengungkapan AI yang lunak dan label konten untuk fitur generatif.",
+        "Pantau Basic AI Plan dan panduan PPC; segarkan kebijakan Anda saat keduanya berubah.",
+      ],
+    },
+    id: {
+      intro:
+        "Berdasarkan jawaban Anda, berikut adalah posisi indikatif Anda berdasarkan UU PDP Indonesia (Law 27/2022, berlaku sejak 17.10.2024), peraturan pelaksananya GR 33/2026, dan aturan registrasi PSE.",
+      verdicts: {
+        high: {
+          label: "Berisiko Tinggi (PDP)",
+          detail:
+            "Anda memproses data pribadi dan menjalankan keputusan otomatis atau profiling dengan dampak signifikan. Subjek data dapat menolak keputusan yang sepenuhnya otomatis (Art. 10), dan GR 33/2026 menambahkan rincian tentang DPIA, DPO, dan penilaian dampak untuk teknologi baru — AI disebutkan secara eksplisit.",
+        },
+        limited: {
+          label: "Risiko Terbatas",
+          detail:
+            "Anda memproses data pribadi atau menerbitkan konten buatan AI. Kewajiban PDP berlaku sepenuhnya: dasar hukum, pemberitahuan, keamanan, notifikasi pelanggaran dalam 72 jam — serta registrasi PSE jika Anda mengoperasikan sistem elektronik.",
+        },
+        minimal: {
+          label: "Risiko Minimal",
+          detail:
+            "Tidak ditemukan pemicu data pribadi atau transparansi. Tetap periksa registrasi PSE untuk situs atau aplikasi Anda, dan pantau GR 33/2026 (berlaku efektif 16.01.2027).",
+        },
+      },
+      obligations: {
+        pdp: {
+          title: "Kewajiban inti UU PDP",
+          desc: "Berlaku sejak 17.10.2024: dasar hukum pemrosesan, pemberitahuan privasi, hak subjek data (akses, koreksi, penghapusan, penolakan), langkah keamanan, dan akuntabilitas. Berlaku ekstrateritorial — mencakup pemrosesan di luar Indonesia dengan akibat hukum di Indonesia.",
+        },
+        pse: {
+          title: "Registrasi PSE",
+          desc: "Penyedia sistem elektronik yang melayani Indonesia wajib mendaftar sebagai PSE (kerangka GR 71/2019). Ketidakpatuhan ditegakkan dengan pemblokiran — periksa status registrasi Anda terlebih dahulu.",
+        },
+        dpiadpo: {
+          title: "DPIA & DPO",
+          desc: "Untuk pemrosesan skala besar atau berisiko tinggi (GR 33/2026 menyebut AI dan machine learning sebagai \"teknologi baru\"), jalankan penilaian dampak perlindungan data dan tunjuk DPO bila diwajibkan.",
+        },
+        adm: {
+          title: "Hak menolak keputusan otomatis (Art. 10)",
+          desc: "Subjek data dapat menolak keputusan yang dibuat sepenuhnya secara otomatis, termasuk profiling dengan efek hukum atau dampak signifikan. Sediakan jalur peninjauan manusia dan dokumentasikan.",
+        },
+        breach: {
+          title: "Notifikasi pelanggaran 72 jam",
+          desc: "Beri tahu orang yang terdampak dan otoritas dalam 72 jam sejak pelanggaran dipastikan terjadi — bahkan satu orang terdampak pun wajib diberi tahu. Siapkan templatnya sekarang.",
+        },
+        aiEthics: {
+          title: "Etika AI (Surat Edaran SE 9/2023, sukarela)",
+          desc: "Indonesia belum memiliki undang-undang AI yang mengikat; surat edaran Komdigi menetapkan prinsip etika yang bersifat sukarela. Mengikutinya adalah perlindungan reputasi yang murah selagi aturan mengikat belum ada.",
+        },
+      },
+      fines: {
+        title: "Paparan penegakan hukum",
+        text: "Denda administratif hingga 2% dari pendapatan tahunan (gross receipts menurut GR 33/2026), ditambah teguran, penghentian sementara, dan perintah penghapusan; tanggung jawab pidana untuk pengungkapan melawan hukum dan pencurian data. Penegakan beralih ke otoritas pengawas yang baru.",
+      },
+      note: {
+        title: "Lini masa GR 33/2026",
+        text: "Peraturan pelaksana diundangkan pada 16.07.2026 dan berlaku efektif pada 16.01.2027 — bangun templat DPIA, DPO, dan notifikasi pelanggaran sebelum tanggal tersebut agar tidak perlu mengulang pekerjaan.",
+      },
+      steps: [
+        "Petakan pemrosesan data pribadi warga Indonesia dan dasar hukum Anda.",
+        "Verifikasi registrasi PSE untuk setiap sistem elektronik yang melayani Indonesia.",
+        "Tambahkan jalur penolakan keputusan otomatis (Art. 10) ke dalam proses Anda.",
+        "Siapkan templat notifikasi pelanggaran 72 jam dan daftar kontak.",
+        "Susun draf DPIA dan tunjuk atau tinjau DPO sebelum GR 33/2026 berlaku.",
+      ],
+    },
+    br: {
+      intro:
+        "Berdasarkan jawaban Anda, berikut adalah posisi indikatif Anda berdasarkan LGPD Brasil (Lei 13.709/2018) dan RUU AI PL 2338/2023 yang masih dibahas.",
+      verdicts: {
+        high: {
+          label: "Berisiko Tinggi (LGPD)",
+          detail:
+            "Anda memproses data pribadi dan membuat keputusan otomatis yang memengaruhi orang. LGPD memberi hak untuk meminta peninjauan atas keputusan yang diambil sepenuhnya berdasarkan pemrosesan otomatis (Art. 20) — dan ANPD sudah membatasi pelatihan AI dengan data pribadi tanpa dasar hukum yang sah.",
+        },
+        limited: {
+          label: "Risiko Terbatas",
+          detail:
+            "Anda memproses data pribadi, melatih model dengan data, atau menggunakan AI di area sensitif. Prinsip LGPD, dasar hukum, dan penegakan ANPD berlaku hari ini; PL 2338/2023 akan menambahkan lapisan AI berbasis risiko saat diundangkan.",
+        },
+        minimal: {
+          label: "Risiko Minimal",
+          detail:
+            "Tidak ada pemicu data pribadi dalam jawaban Anda. Pertahankan inventaris AI yang rapi dan pantau kemajuan PL 2338/2023 di Chamber of Deputies.",
+        },
+      },
+      obligations: {
+        lgpd: {
+          title: "Kewajiban inti LGPD",
+          desc: "Dasar hukum untuk setiap pemrosesan, pemberitahuan privasi, hak subjek data, langkah keamanan dan insiden, DPO (encarregado) bila diwajibkan. ANPD menegakkan dengan sanksi sejak 01.08.2021.",
+        },
+        review: {
+          title: "Art. 20 — peninjauan keputusan otomatis",
+          desc: "Orang dapat meminta peninjauan atas keputusan yang diambil sepenuhnya berdasarkan pemrosesan otomatis data mereka (kredit, skoring, akses). Sediakan jalur, kriteria, dan peninjau manusia — serta dokumentasikan hasilnya.",
+        },
+        train: {
+          title: "Dasar hukum untuk pelatihan AI",
+          desc: "ANPD sudah membatasi pelatihan AI dengan data pribadi warga Brasil tanpa dasar hukum yang sah (kasus Meta, 2024). Petakan data pelatihan Anda, pilih dasarnya, dan simpan catatan.",
+        },
+        pl2338: {
+          title: "Kesiapan PL 2338/2023",
+          desc: "RUU AI (disetujui Senat 10.12.2024) sedang berada di Chamber of Deputies. Teks versi Senat mengikuti logika risiko EU: larangan, kewajiban risiko tinggi, penilaian dampak, dan sistem nasional yang dikoordinasikan ANPD. Bangun sekali — petakan pekerjaan EU AI Act Anda ke Brasil.",
+        },
+        anpd: {
+          title: "Penegakan ANPD",
+          desc: "Denda hingga 2% dari pendapatan dengan batas BRL 50 juta per pelanggaran, teguran publik, pemblokiran, dan larangan parsial. Panduan ANPD tentang AI adalah arah kebijakannya.",
+        },
+      },
+      fines: {
+        title: "Paparan penegakan hukum",
+        text: "Sanksi LGPD sudah berlaku: hingga 2% dari pendapatan (batas BRL 50 juta) per pelanggaran. RUU AI yang masih dibahas meniru skala tersebut untuk pelanggaran AI. Dokumentasi adalah pertahanan utama Anda.",
+      },
+      note: {
+        title: "Pantau pemungutan suara di Chamber of Deputies",
+        text: "Per akhir 2026, PL 2338/2023 menunggu laporan pembahas (rapporteur) di komite khusus. Jika Anda menjual ke Brasil, selaraskan pekerjaan LGPD Anda dengan kelas risiko RUU tersebut sekarang — tumpang tindihnya dengan EU AI Act sangat besar.",
+      },
+      steps: [
+        "Petakan dasar hukum LGPD untuk setiap penggunaan AI, termasuk data pelatihan.",
+        "Terapkan jalur peninjauan keputusan otomatis Art. 20 dengan peninjau manusia yang ditunjuk.",
+        "Segarkan pemberitahuan privasi untuk mencakup fitur AI dan profiling.",
+        "Daftarkan atau konfirmasi encarregado (DPO) dan kanal kontak ANPD.",
+        "Jalankan klasifikasi risiko versi teks Senat untuk penggunaan AI Anda sebagai persiapan menghadapi PL 2338/2023.",
+      ],
+    },
+    mx: {
+      intro:
+        "Berdasarkan jawaban Anda, berikut adalah posisi indikatif Anda berdasarkan LFPDPPP baru Meksiko (diterbitkan di DOF pada 20.03.2025, berlaku sejak 21.03.2025).",
+      verdicts: {
+        high: {
+          label: "Berisiko Tinggi (LFPDPPP)",
+          detail:
+            "Anda memproses data pribadi dan menjalankan pemrosesan otomatis dengan efek hukum atau dampak signifikan. Subjek data dapat menolak pemrosesan semacam itu (Art. 26) — sediakan alternatif manusia dan dokumentasikan. Pengawasnya adalah Secretaría Anticorrupción y Buen Gobierno (INAI dibubarkan).",
+        },
+        limited: {
+          label: "Risiko Terbatas",
+          detail:
+            "Anda memproses data pribadi atau menggunakan data pribadi dalam AI. Rezim baru berlaku: prinsip, pemberitahuan privasi, hak ARCO, langkah keamanan — dan pelatihan AI harus tetap dalam tujuan pemberitahuan tersebut.",
+        },
+        minimal: {
+          label: "Risiko Minimal",
+          detail:
+            "Tidak ada pemicu data dalam jawaban Anda. Pertahankan inventaris yang rapi dan periksa aturan sekunder LFPDPPP baru seiring penerbitannya.",
+        },
+      },
+      obligations: {
+        lfpdppp: {
+          title: "Kewajiban LFPDPPP baru",
+          desc: "Berlaku sejak 21.03.2025: keabsahan, pembatasan tujuan, persetujuan, kualitas data, langkah keamanan, dan akuntabilitas. Undang-undang 2010 dicabut — perbarui dokumen Anda dengan rumusan baru.",
+        },
+        adm: {
+          title: "Penolakan terhadap pemrosesan otomatis (Art. 26)",
+          desc: "Orang dapat menolak pemrosesan otomatis yang menimbulkan efek hukum atau berdampak signifikan pada kepentingan, hak, atau kebebasan mereka. Tawarkan alternatif manual dan catat penolakan tersebut.",
+        },
+        ainotice: {
+          title: "Pelatihan AI dalam batas tujuan pemberitahuan",
+          desc: "Menggunakan data pribadi untuk pelatihan atau penerapan AI harus sesuai tujuan yang tercantum dalam pemberitahuan privasi; tujuan yang berbeda memerlukan persetujuan baru. Perbarui pemberitahuan untuk fitur AI.",
+        },
+        arco: {
+          title: "Hak ARCO + kontak yang ditunjuk",
+          desc: "Permintaan akses, rectifikasi, pembatalan, dan penolakan harus dijawab dalam tenggat yang ditetapkan undang-undang; tunjuk orang atau departemen yang menanganinya.",
+        },
+        regime: {
+          title: "Sanksi di bawah rezim baru",
+          desc: "Secretaría Anticorrupción y Buen Gobierno menegakkan: denda administratif hingga 320.000 UMA (sekitar MX$36 juta), hingga dua kali lipat untuk data sensitif, ditambah teguran publik.",
+        },
+      },
+      fines: {
+        title: "Paparan penegakan hukum",
+        text: "Denda dihitung dalam UMA (hingga 320.000 UMA; pelanggaran data sensitif hingga dua kali lipat), disertai teguran publik. Meksiko belum memiliki undang-undang AI spesifik — aturan data adalah jalur penegakannya.",
+      },
+      note: {
+        title: "Belum ada undang-undang AI — untuk saat ini",
+        text: "Meksiko belum memiliki undang-undang AI; LFPDPPP tidak mendefinisikan AI. Tetapi penolakan keputusan otomatis dan batasan tujuan menjadikan perlindungan data sebagai lapisan kepatuhan AI yang praktis. Pantau ketentuan sekunder undang-undang dan panduan Secretaría.",
+      },
+      steps: [
+        "Segarkan aviso de privacidad untuk mencakup penggunaan AI dan rumusan undang-undang baru.",
+        "Tambahkan jalur penolakan Art. 26 untuk pemrosesan otomatis dengan alternatif manual.",
+        "Petakan data pelatihan AI ke tujuan pemberitahuan; minta persetujuan baru bila tujuannya berbeda.",
+        "Tunjuk penanggung jawab permintaan ARCO dan periksa tenggat jawaban menurut undang-undang.",
+        "Berlangganan pembaruan tentang panduan Secretaría dan ketentuan sekunder.",
       ],
     },
   },

@@ -1,18 +1,13 @@
 import { HREFLANG_PAY, SITE_NAME, SITE_URL } from "@/config";
 import type { Metadata } from "next";
-import {
-  PayGlobalSection,
-  PayShell,
-  PayCrossLinks,
-} from "@/components/pay/Sections";
+import { PayShell, PayMarketSection, PayCrossLinks } from "@/components/pay/Sections";
+import { PAY_MARKETS } from "@/components/pay/marketContent";
 
-const SEO_TITLE = "Pembayaran dan pengiriman — RegKit (Global: invoice e-mail)";
-const SEO_DESCRIPTION =
-  "Pembayaran kit RegKit: minta invoice via e-mail (pembayaran kartu Paddle sedang dihubungkan). File dikirim dalam satu hari kerja. Kode promo FIRST10 — diskon 20% untuk 10 pembeli pertama.";
+const c = PAY_MARKETS.id;
 
 export const metadata: Metadata = {
-  title: SEO_TITLE,
-  description: SEO_DESCRIPTION,
+  title: c.title,
+  description: c.description,
   alternates: {
     canonical: "/pay/id/",
     languages: HREFLANG_PAY,
@@ -20,8 +15,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: SEO_TITLE,
-    description: SEO_DESCRIPTION,
+    title: c.title,
+    description: c.description,
     url: `${SITE_URL}/pay/id/`,
     locale: "id_ID",
   },
@@ -30,20 +25,19 @@ export const metadata: Metadata = {
 export default function PayIdPage() {
   return (
     <PayShell
-      badge="Pembayaran — Global"
-      title="Pembayaran dan pengiriman RegKit"
-      contactLabel="Pertanyaan pembayaran:"
+      badge={c.badge}
+      title={c.heading}
+      contactLabel={c.contactLabel}
       homeHref="/id/"
       intro={
         <>
-          Anda membayar satu invoice — tanpa perantara, tanpa langganan, tanpa pemotongan
-          otomatis. File dikirim ke e-mail Anda dalam satu hari kerja. Kode promo{" "}
-          <span className="font-bold text-navy-900">FIRST10</span> — potongan 20% untuk
-          sepuluh pembeli pertama: cukup sebutkan di e-mail pesanan Anda.
+          {c.introBefore}
+          <span className="font-bold text-navy-900">FIRST10</span>
+          {c.introAfter}
         </>
       }
     >
-      <PayGlobalSection lang="id" />
+      <PayMarketSection lang="id" />
       <PayCrossLinks current="id" />
     </PayShell>
   );

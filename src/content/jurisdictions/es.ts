@@ -1,6 +1,6 @@
 /**
- * ES content for all three jurisdiction detail pages. Facts mirror the source
- * pages exactly: same dates, article numbers, fines and prices.
+ * ES content for all eight jurisdiction detail pages. Facts mirror the EN
+ * source pages exactly: same dates, article numbers, fines and prices.
  */
 import type { JurisdictionPageFull, JurisdictionSlug } from "../jurisdiction-urls";
 import { siblingJurisdictionLinks } from "../jurisdiction-urls";
@@ -263,6 +263,436 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
       title: "Ley de IA de Vietnam 134/2025 y PDPL 91/2025: plazos y checklist",
       description:
         "Vietnam: Ley de IA 134/2025/QH15 (en vigor 01.03.2026), PDPL 91/2025/QH15 (01.01.2026), Decreto 142/2026/NĐ-CP (01.05.2026). Clasificación de riesgos, transparencia de chatbots, etiquetado de contenido de IA, consentimiento PDPL — checklist en español.",
+    },
+  },
+
+  "korea-ai-act": {
+    data: {
+      badge: "Actualizado: diciembre de 2026 · AI Basic Act (Law No. 20676) + PIPA",
+      title: "Ley Básica de IA de Corea: lo que proveedores y usuarios deben hacer desde el 22.01.2026",
+      subtitle:
+        "Un mapa en español del Framework Act on the Development of AI and the Establishment of a Trust Base de Corea — transparencia para la IA generativa, deberes de IA de alto impacto, la regla del representante nacional y multas de hasta 30 millones de wones — con plantillas listas que se rellenan en una tarde.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Fechas clave",
+          bullets: [
+            "21.01.2025 — se promulgó la AI Basic Act (Law No. 20676).",
+            "22.01.2026 — la ley está en vigor, junto con su decreto de aplicación: deberes de transparencia para la IA generativa y de alto impacto, autoevaluación de alto impacto, umbrales del representante nacional.",
+            "31.12.2025 — se adoptó el decreto de aplicación, que completa la lista de áreas de alto impacto y los umbrales.",
+            "Enero de 2027 — termina el período de gracia de un año: empiezan a imponerse las multas administrativas (de hasta 30 millones de wones).",
+          ],
+        },
+        {
+          h2: "Qué hacer ahora mismo",
+          bullets: [
+            "Elabore una lista de los sistemas y servicios de IA que proporciona a usuarios en Corea o que los afectan — la ley se aplica extraterritorialmente a la IA utilizada desde fuera de Corea.",
+            "Compruebe cada caso de uso frente a las áreas de alto impacto (salud, energía, transporte, contratación, análisis biométrico y otras mencionadas en el decreto) y conserve el registro de la autoevaluación.",
+            "Añada avisos previos de uso de IA y etiquetas de contenido generado por IA a sus funciones generativas (art. 31).",
+            "Si no tiene oficina en Corea, revise los umbrales del representante nacional: ingresos superiores a 1 billón de wones, ingresos por servicios de IA superiores a 10 mil millones de wones o más de 1 millón de usuarios diarios de promedio en Corea.",
+            "Si entrena modelos con 10^26 FLOPs o más, prepare el plan de gestión de riesgos que el MSIT puede exigir.",
+          ],
+        },
+        {
+          h2: "Responsabilidad",
+          paragraphs: [
+            "Las multas administrativas alcanzan los 30 millones de wones por no avisar a los usuarios del uso de IA, no designar un representante nacional, ignorar órdenes correctivas o negarse a las inspecciones. Las multas se imponen tras un período de gracia de un año — a partir de enero de 2027. No hay multas sobre la facturación a escala de la UE, pero la fiscalización pública contra un servicio extranjero es exactamente el escenario reputacional que conviene evitar.",
+          ],
+        },
+        {
+          h2: "Cómo ayuda RegKit",
+          paragraphs: [
+            "El Korea AI Kit Core (₩199,000) es un paquete de documentos de autoservicio: hoja de trabajo de autoevaluación de alto impacto, pack de aviso previo de uso de IA, guía de etiquetado de contenido de IA, lista de verificación y registro del representante nacional, además del mapeo de la PIPA para las funciones de IA. Word/PDF + Excel, 2–4 horas para completar, licencia para una empresa.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "¿Se aplica la AI Basic Act a empresas fuera de Corea?",
+          a: "Sí. Cubre a los operadores de negocios de IA cuyos sistemas afectan a usuarios o mercados en Corea, incluso operando desde el extranjero. Las empresas extranjeras que superen los umbrales de ingresos o de usuarios deben designar un representante nacional en Corea.",
+        },
+        {
+          q: "¿Qué cuenta como IA de alto impacto?",
+          a: "La IA que afecta significativamente la vida, la seguridad o los derechos fundamentales de las personas — el decreto de aplicación menciona áreas como salud, energía, transporte, contratación y análisis biométrico. Usted se autoevalúa antes del despliegue y puede solicitar al MSIT que evalúe.",
+        },
+        {
+          q: "¿Tengo que etiquetar el contenido generado por IA?",
+          a: "Los operadores de IA generativa deben identificar el contenido generado por IA, y se exige un aviso claro cuando un sonido, una imagen o un vídeo generado por IA sea difícil de distinguir del creado por humanos. Es paralelo a los deberes de transparencia del art. 50 del EU AI Act.",
+        },
+        {
+          q: "¿Cuáles son las multas?",
+          a: "Hasta 30 millones de wones por infracción por avisos de usuario ausentes, falta de representante nacional, órdenes correctivas ignoradas o inspecciones rechazadas — se imponen tras el período de gracia de un año (a partir de enero de 2027).",
+        },
+        {
+          q: "¿Necesito un abogado?",
+          a: "Para funciones generativas típicas — no: los deberes son aviso, etiquetado y autoevaluación, todos realizables con plantillas. Un abogado tiene sentido para despliegues de alto impacto (contratación, salud, finanzas) y para revisar el nombramiento del representante nacional.",
+        },
+      ],
+      cta: {
+        title: "Deje listo Corea en una tarde",
+        text: "Primero pase la comprobación gratuita — verá sus obligaciones conforme a la AI Basic Act mapeadas a fechas. Después tome el kit: rellene las plantillas siguiendo las instrucciones.",
+        primaryLabel: "Korea AI Kit Core — ₩199,000",
+        primaryHref: "/pay/ko/",
+        checkerLabel: "Comprobación gratuita",
+        telegramNote: "Seguimos los cambios de la normativa de IA a diario —",
+        telegramLabel: "Resumen de Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("korea-ai-act", "es"),
+        { href: "/tools/ai-label", label: "Generador de etiquetas de contenido de IA" },
+        { href: "/tools/chatbot-disclosure", label: "Generador de aviso para chatbot" },
+      ],
+      disclaimer:
+        "Esta página ofrece información general, no asesoramiento jurídico. Fechas y requisitos a diciembre de 2026; verifique la redacción vigente de la ley, del decreto de aplicación y de las directrices del MSIT antes de decidir.",
+    },
+    meta: {
+      title: "Ley Básica de IA de Corea: deberes desde el 22.01.2026 — checklist para proveedores",
+      description:
+        "La AI Basic Act de Corea (Law No. 20676) en vigor desde el 22.01.2026: transparencia para la IA generativa, autoevaluación de alto impacto, umbrales del representante nacional, multas de hasta 30 millones de wones. Plantillas y checklist en español.",
+    },
+  },
+
+  "japan-ai-act": {
+    data: {
+      badge: "Actualizado: diciembre de 2026 · AI Promotion Act (Act No. 74 of 2025) + APPI",
+      title: "AI Promotion Act y APPI de Japón: un mapa ligero para su producto",
+      subtitle:
+        "Japón regula la IA con un enfoque ligero: la AI Promotion Act (Act No. 74 of 2025, en vigor desde el 04.06.2025) no tiene multas y pide a las empresas cooperar con las medidas del gobierno — mientras el APPI gobierna los datos personales en la IA. Esto es lo que hay que documentar y lo que hay que vigilar.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Fechas clave",
+          bullets: [
+            "28.05.2025 — la AI Promotion Act (Act No. 74 of 2025) fue aprobada por la Dieta.",
+            "04.06.2025 — entraron en vigor la mayoría de las disposiciones: la Sede Estratégica de IA en el Gabinete y el deber de las empresas de cooperar con las medidas del gobierno.",
+            "2025–2026 — las AI Guidelines for Business son la referencia intersectorial de gobernanza del gobierno; el Basic AI Plan está en fase de finalización.",
+            "Siempre — el APPI se aplica íntegramente al tratamiento de datos personales mediante IA: límites de finalidad, notificación de brechas a la PPC, derechos de divulgación.",
+          ],
+        },
+        {
+          h2: "Qué hacer ahora mismo",
+          bullets: [
+            "Mantenga un inventario de IA con responsables — la capa base para cualquier marco japonés.",
+            "Actualice su política de privacidad y sus avisos para cubrir el tratamiento de datos personales mediante IA (APPI): finalidad, transferencias a terceros, derechos de divulgación/corrección.",
+            "Adopte la autoevaluación de las AI Guidelines for Business y conserve el registro — es la referencia que reguladores y tribunales consultan.",
+            "Añada divulgaciones flexibles de IA y etiquetas de contenido para las funciones generativas.",
+            "Vigile el Basic AI Plan y las directrices de la PPC; actualice su política cuando cambien.",
+          ],
+        },
+        {
+          h2: "Responsabilidad",
+          paragraphs: [
+            "La AI Promotion Act no impone sanciones; la fiscalización es cooperativa — pero la publicación de casos es posible ante infracciones significativas de derechos, y en Japón la publicidad es en sí misma un riesgo de negocio. El APPI sí tiene dientes: órdenes de la PPC, fiscalización publicada y responsabilidad penal por robo o uso indebido de bases de datos. La capa práctica de cumplimiento para la IA en Japón es la protección de datos más una gobernanza documentada de soft law.",
+          ],
+        },
+        {
+          h2: "Cómo ayuda RegKit",
+          paragraphs: [
+            "El Japan AI Kit Core (¥23,000) es un paquete de documentos de autoservicio: política de uso de IA alineada con las AI Guidelines for Business, plantillas de aviso y divulgación del APPI para funciones de IA, una lista de verificación de decisiones automatizadas y un seguimiento del Basic AI Plan. Word/PDF + Excel, 2–4 horas para completar, licencia para una empresa.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "¿La AI Promotion Act impone obligaciones a mi empresa?",
+          a: "No hay obligaciones estrictas: se pide a las empresas hacer esfuerzos razonables para cooperar con las medidas del gobierno. No hay sanciones — pero el gobierno puede investigar infracciones significativas de derechos y responder, incluida la publicación de casos.",
+        },
+        {
+          q: "¿Entonces Japón es un mercado seguro para productos de IA?",
+          a: "Japón prioriza la innovación, pero el APPI se aplica íntegramente a la IA: finalidades lícitas, avisos, notificación de brechas a la PPC, derechos de divulgación y corrección, y manejo cuidadoso de las decisiones automatizadas. La mayoría del riesgo de fiscalización en Japón es riesgo de protección de datos.",
+        },
+        {
+          q: "¿Qué son las AI Guidelines for Business?",
+          a: "Las directrices intersectoriales de soft law del gobierno para desarrollar y usar IA: gobernanza, evaluación de riesgos y prácticas de transparencia. Son voluntarias — pero son la referencia que todo el mundo en Japón consulta, y adoptarlas es documentación barata.",
+        },
+        {
+          q: "¿Tengo que etiquetar el contenido generado por IA en Japón?",
+          a: "No por ley hoy. Las AI Guidelines for Business recomiendan transparencia sobre el uso de IA y etiquetado cuando sea viable — recomendamos seguirlos para usuarios en Japón; son la base de una futura fiscalización flexible.",
+        },
+        {
+          q: "¿Qué debo vigilar?",
+          a: "El Basic AI Plan, las actualizaciones de las AI Guidelines for Business y las directrices de la PPC sobre LLM y servicios de IA. RegKit Monitor sigue las tres por usted.",
+        },
+      ],
+      cta: {
+        title: "Construya su capa de gobernanza para Japón esta misma noche",
+        text: "Primero pase la comprobación gratuita — verá dónde tocan el APPI y el marco flexible a su producto. Después tome el kit: rellene las plantillas siguiendo las instrucciones.",
+        primaryLabel: "Japan AI Kit Core — ¥23,000",
+        primaryHref: "/pay/ja/",
+        checkerLabel: "Comprobación gratuita",
+        telegramNote: "Seguimos los cambios de la normativa de IA a diario —",
+        telegramLabel: "Resumen de Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("japan-ai-act", "es"),
+        { href: "/tools/chatbot-disclosure", label: "Generador de aviso para chatbot" },
+        { href: "/tools/deadline-calculator", label: "Calculadora de plazos" },
+      ],
+      disclaimer:
+        "Esta página ofrece información general, no asesoramiento jurídico. Fechas y requisitos a diciembre de 2026; verifique el texto vigente del Act No. 74 of 2025, del APPI y de las directrices antes de decidir.",
+    },
+    meta: {
+      title: "AI Promotion Act de Japón (Act No. 74 of 2025) + APPI: qué documentar",
+      description:
+        "La AI Promotion Act de Japón (en vigor desde el 04.06.2025) no tiene sanciones — cooperación primero. El APPI se aplica a los datos personales en la IA. AI Guidelines for Business, Basic AI Plan, directrices de la PPC: checklist y plantillas en español.",
+    },
+  },
+
+  "uu-pdp": {
+    data: {
+      badge: "Actualizado: diciembre de 2026 · Ley PDP 27/2022 + GR 33/2026",
+      title: "Ley PDP de Indonesia y GR 33/2026: lo que los proveedores deben hacer ahora",
+      subtitle:
+        "Un mapa en español de los deberes de protección de datos de Indonesia — en vigor desde el 17.10.2024, detallados por el Reglamento Gubernamental 33/2026 desde el 16.01.2027 — más el registro PSE y las reglas voluntarias de ética de la IA. Fechas, multas y plantillas listas.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Fechas clave",
+          bullets: [
+            "17.10.2024 — la Ley PDP (Law 27/2022) está plenamente en vigor tras la transición de dos años: bases lícitas, avisos, derechos, seguridad, notificación de brechas.",
+            "16.07.2026 — se promulgó el Reglamento Gubernamental n.º 33 de 2026 (la norma de desarrollo).",
+            "16.01.2027 — la GR 33/2026 entra en vigor: reglas detalladas sobre bases lícitas, EIPD/DPIA, DPO, transferencias y sanciones (multas de hasta el 2 % de los ingresos anuales, calculados sobre los ingresos brutos).",
+            "Siempre — el deber de notificación de brechas en 72 horas corre desde el momento en que la brecha se establece con certeza, incluso para una sola persona afectada.",
+          ],
+        },
+        {
+          h2: "Qué hacer ahora mismo",
+          bullets: [
+            "Mapee los datos personales que trata sobre personas en Indonesia y sus bases lícitas — la Ley PDP se aplica extraterritorialmente a tratamientos con efectos jurídicos en Indonesia.",
+            "Verifique el registro PSE de cada sistema electrónico que sirva a Indonesia (sitio web, aplicación, API) — la falta de registro se sanciona con el bloqueo.",
+            "Añada la vía de oposición a decisiones automatizadas: los interesados pueden rechazar decisiones tomadas exclusivamente por medios automatizados, incluido el perfilado (art. 10).",
+            "Prepare la plantilla de notificación de brechas en 72 horas y la lista de contactos antes de necesitarla.",
+            "Redacte una EIPD/DPIA y designe o revise el DPO — la GR 33/2026 menciona explícitamente la IA y el aprendizaje automático como «nuevas tecnologías» para las evaluaciones de impacto.",
+          ],
+        },
+        {
+          h2: "Responsabilidad",
+          paragraphs: [
+            "Las multas administrativas alcanzan el 2 % de los ingresos anuales, además de advertencias, suspensión y órdenes de borrado; existe responsabilidad penal por la divulgación ilícita y el robo de datos. Indonesia aún no tiene una ley vinculante de IA — la Circular SE 9/2023 de Komdigi establece principios voluntarios de ética de la IA. Pero la fiscalización de la PDP pasa a la nueva autoridad supervisora, y el mayor riesgo para un producto pequeño es una solicitud de derechos mal gestionada o un aviso de brecha tardío.",
+          ],
+        },
+        {
+          h2: "Cómo ayuda RegKit",
+          paragraphs: [
+            "El Indonesia PDP Kit ($99) es un paquete de documentos de autoservicio: registro de cumplimiento PDP, plantillas de aviso de privacidad y de base lícita, proceso de oposición a decisiones automatizadas del art. 10, pack de notificación de brechas en 72 horas, hojas de trabajo de EIPD/DPIA y DPO, y una lista de verificación del registro PSE. Word/PDF + Excel, 2–4 horas para completar, licencia para una empresa.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "¿Se aplica la Ley PDP a empresas fuera de Indonesia?",
+          a: "Sí — tiene efecto extraterritorial: cubre tratamientos fuera de Indonesia con consecuencias jurídicas en Indonesia. La GR 33/2026 confirma el mismo alcance.",
+        },
+        {
+          q: "¿Qué es el registro PSE y por qué importa?",
+          a: "Los proveedores de sistemas electrónicos que sirven a Indonesia deben registrarse como PSE conforme al marco del GR 71/2019. Indonesia lo sanciona bloqueando los servicios no registrados — verifique su estado antes que nada.",
+        },
+        {
+          q: "¿Qué cambia con la GR 33/2026?",
+          a: "La norma de desarrollo (promulgada el 16.07.2026, en vigor desde el 16.01.2027) detalla las bases lícitas, los deberes de EIPD/DPIA y DPO, los mecanismos de transferencia, la regla de brechas de 72 horas y el cálculo de las multas — ingresos significa ingresos brutos, y el tope sigue siendo el 2 % anual.",
+        },
+        {
+          q: "¿Puedo usar IA con datos personales en Indonesia?",
+          a: "Sí, conforme a las reglas de la Ley PDP: una base lícita, transparencia y el derecho del interesado a oponerse a decisiones exclusivamente automatizadas con efectos significativos (art. 10). La GR 33/2026 trata la IA como una «nueva tecnología» relevante para las evaluaciones de impacto. La circular de ética SE 9/2023 es voluntaria.",
+        },
+        {
+          q: "¿Cuáles son las multas?",
+          a: "Multas administrativas de hasta el 2 % de los ingresos anuales, además de advertencias, suspensión y órdenes de borrado; responsabilidad penal por la divulgación ilícita y el robo de datos. La fiscalización pasa a la nueva autoridad supervisora.",
+        },
+      ],
+      cta: {
+        title: "Deje lista la PDP antes de la GR 33/2026",
+        text: "Primero pase la comprobación gratuita — verá sus obligaciones de la PDP mapeadas a fechas. Después tome el kit: rellene las plantillas siguiendo las instrucciones.",
+        primaryLabel: "Indonesia PDP Kit — $99",
+        primaryHref: "/pay/id/",
+        checkerLabel: "Comprobación gratuita",
+        telegramNote: "Seguimos los cambios de la normativa de IA a diario —",
+        telegramLabel: "Resumen de Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("uu-pdp", "es"),
+        { href: "/tools/ai-label", label: "Generador de etiquetas de contenido de IA" },
+        { href: "/tools/deadline-calculator", label: "Calculadora de plazos" },
+      ],
+      disclaimer:
+        "Esta página ofrece información general, no asesoramiento jurídico. Fechas y requisitos a diciembre de 2026; verifique la redacción vigente de la Law 27/2022 y de la GR 33/2026 antes de decidir.",
+    },
+    meta: {
+      title: "Ley PDP de Indonesia 27/2022 y GR 33/2026: deberes, registro PSE, multas",
+      description:
+        "Ley PDP de Indonesia en vigor desde el 17.10.2024; GR 33/2026 en vigor desde el 16.01.2027 (EIPD/DPIA, DPO, transferencias, multas del 2 %); registro PSE; oposición a decisiones automatizadas del art. 10; aviso de brechas en 72 horas. Checklist en español.",
+    },
+  },
+
+  "lgpd-brasil": {
+    data: {
+      badge: "Actualizado: diciembre de 2026 · LGPD (Lei 13.709/2018) + PL 2338/2023",
+      title: "Brasil para productos de IA: deberes de la LGPD hoy, PL 2338/2023 mañana",
+      subtitle:
+        "Un mapa en español de Brasil: la LGPD la fiscaliza la ANPD con multas de hasta el 2 % de los ingresos (tope de 50 millones de reales) — incluido el entrenamiento de IA con datos personales — y el proyecto de ley de IA PL 2338/2023 añade una capa basada en riesgo. Construya una vez, cubra ambos.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Fechas clave",
+          bullets: [
+            "01.08.2021 — las sanciones de la ANPD bajo la LGPD están en vigor: multas de hasta el 2 % de los ingresos con tope de 50 millones de reales por infracción.",
+            "10.12.2024 — el Senado aprobó el proyecto de ley de IA PL 2338/2023 (basado en riesgo, con un SIA coordinado por la ANPD).",
+            "2026 — el PL 2338/2023 está en la Cámara de Diputados: a noviembre de 2026 aguarda el informe del ponente en una comisión especial. Aún no es ley.",
+            "2024 — la ANPD ya restringió el entrenamiento de IA de Meta con datos personales de brasileños: las reglas de datos aplican a la IA hoy.",
+          ],
+        },
+        {
+          h2: "Qué hacer ahora mismo",
+          bullets: [
+            "Mapee las bases jurídicas de la LGPD para cada uso de IA, incluidos los datos de entrenamiento — la documentación es su principal defensa.",
+            "Implante la vía del art. 20: las personas pueden solicitar la revisión de decisiones tomadas exclusivamente sobre la base del tratamiento automatizado (crédito, scoring, acceso). Proporcione criterios y un revisor humano.",
+            "Actualice los avisos de privacidad para cubrir las funciones de IA y el perfilado.",
+            "Registre o confirme al encarregado (DPO) y los canales de contacto con la ANPD.",
+            "Ejecute la clasificación de riesgo del texto del Senado para sus usos de IA y prepárese para el PL 2338/2023 — su lógica refleja la del EU AI Act, así que un solo programa puede cubrir ambos.",
+          ],
+        },
+        {
+          h2: "Responsabilidad",
+          paragraphs: [
+            "Las sanciones de la LGPD están en vigor: multas de hasta el 2 % de los ingresos (tope de 50 millones de reales) por infracción, advertencias públicas, bloqueo y prohibiciones parciales. El proyecto de ley de IA pendiente replica esa escala para las infracciones de IA. La fiscalización tiene ejemplos reales: la orden preventiva de la ANPD de 2024 contra el entrenamiento de IA de Meta mostró que trata el entrenamiento de IA como tratamiento de datos personales.",
+          ],
+        },
+        {
+          h2: "Cómo ayuda RegKit",
+          paragraphs: [
+            "El Brazil LGPD+AI Kit (R$549) es un paquete de documentos de autoservicio: mapa de bases jurídicas de la LGPD para la IA, proceso de revisión de decisiones automatizadas del art. 20, plantillas de aviso de privacidad y de encarregado, una hoja de trabajo de base jurídica para los datos de entrenamiento y una lista de verificación de preparación para el PL 2338/2023 mapeada al texto del Senado. Word/PDF + Excel, 2–4 horas para completar, licencia para una empresa.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "¿Tiene Brasil una ley de IA?",
+          a: "Todavía no. El PL 2338/2023 fue aprobado por el Senado el 10.12.2024 y sigue en la Cámara de Diputados — a noviembre de 2026, aguardando el informe del ponente. Hasta su promulgación, la LGPD es la capa vinculante para la IA que trata datos personales.",
+        },
+        {
+          q: "¿Qué exige la LGPD para la IA hoy?",
+          a: "Una base jurídica para cada tratamiento (incluidos los datos de entrenamiento), transparencia, derechos de los titulares y el derecho del art. 20 a solicitar la revisión de decisiones exclusivamente automatizadas. La ANPD fiscaliza con multas de hasta el 2 % de los ingresos (tope de 50 millones de reales).",
+        },
+        {
+          q: "¿Puedo entrenar modelos con datos personales de brasileños?",
+          a: "Solo con una base jurídica válida y un cumplimiento documentado. En 2024 la ANPD restringió el uso que hacía Meta de los datos de brasileños para el entrenamiento de IA precisamente por estos motivos. Mapee sus datos, elija la base, conserve los registros.",
+        },
+        {
+          q: "¿Qué cambiará el PL 2338/2023?",
+          a: "El texto del Senado prohíbe los usos de riesgo excesivo, añade deberes para la IA de alto riesgo (evaluaciones de impacto, gobernanza, supervisión humana), crea un sistema nacional (SIA) coordinado por la ANPD y fija sanciones de hasta 50 millones de reales / el 2 % de la facturación. La lógica de riesgo sigue de cerca al EU AI Act.",
+        },
+        {
+          q: "¿Necesito un abogado?",
+          a: "Para un SaaS típico — no: los deberes de la LGPD son procesos y documentos, realizables con plantillas. Un abogado tiene sentido para el scoring de crédito/empleo, los datos sensibles y cuando se promulgue el PL 2338/2023.",
+        },
+      ],
+      cta: {
+        title: "Cubra Brasil en una tarde",
+        text: "Primero pase la comprobación gratuita — verá sus obligaciones de la LGPD y la exposición al PL 2338/2023. Después tome el kit: rellene las plantillas siguiendo las instrucciones.",
+        primaryLabel: "Brazil LGPD+AI Kit — R$549",
+        primaryHref: "/pay/pt/",
+        checkerLabel: "Comprobación gratuita",
+        telegramNote: "Seguimos los cambios de la normativa de IA a diario —",
+        telegramLabel: "Resumen de Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("lgpd-brasil", "es"),
+        { href: "/tools/deadline-calculator", label: "Calculadora de plazos" },
+        { href: "/tools/chatbot-disclosure", label: "Generador de aviso para chatbot" },
+      ],
+      disclaimer:
+        "Esta página ofrece información general, no asesoramiento jurídico. Fechas y requisitos a diciembre de 2026; verifique la redacción vigente de la LGPD y el estado del PL 2338/2023 antes de decidir.",
+    },
+    meta: {
+      title: "LGPD de Brasil para IA y estado del PL 2338/2023: checklist para proveedores",
+      description:
+        "Brasil: LGPD fiscalizada por la ANPD (multas de hasta el 2 %, tope de 50 millones de reales), revisión de decisiones automatizadas del art. 20, bases jurídicas para el entrenamiento de IA; PL 2338/2023 en la Cámara. Checklist y plantillas en español.",
+    },
+  },
+
+  "mexico-datos": {
+    data: {
+      badge: "Actualizado: diciembre de 2026 · nueva LFPDPPP (DOF 20.03.2025)",
+      title: "El nuevo régimen mexicano de protección de datos: lo que deben hacer los productos de IA",
+      subtitle:
+        "Un mapa en español de la nueva LFPDPPP de México — en vigor desde el 21.03.2025, con la supervisión trasladada del disuelto INAI a la Secretaría Anticorrupción y Buen Gobierno y multas de hasta 320,000 UMA — y lo que significa para el entrenamiento de IA y las decisiones automatizadas.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Fechas clave",
+          bullets: [
+            "20.03.2025 — se publicó en el DOF la nueva Ley Federal de Protección de Datos Personales en Posesión de Sujetos Privados (LFPDPPP).",
+            "21.03.2025 — el nuevo régimen está en vigor y sustituye a la ley de 2010; el INAI queda disuelto y la supervisión pasa a la Secretaría Anticorrupción y Buen Gobierno.",
+            "Siempre — derechos ARCO (acceso, rectificación, cancelación, oposición) y el derecho a oponerse al tratamiento automatizado con efectos jurídicos o significativos (art. 26).",
+            "Aún sin ley de IA — México no tiene una ley específica de IA; la LFPDPPP no define la IA. Las normas de datos son la capa práctica de cumplimiento de IA.",
+          ],
+        },
+        {
+          h2: "Qué hacer ahora mismo",
+          bullets: [
+            "Actualice su aviso de privacidad a la nueva redacción de la ley y cubra el uso de datos personales en IA.",
+            "Añada la vía de oposición del art. 26: las personas pueden oponerse al tratamiento automatizado que produzca efectos jurídicos o las afecte significativamente — ofrezca una alternativa manual.",
+            "Mantenga el entrenamiento de IA dentro de las finalidades del aviso de privacidad; una finalidad distinta requiere consentimiento nuevo.",
+            "Designe a la persona o al departamento encargado de atender las solicitudes ARCO y verifique los plazos legales de respuesta.",
+            "Mapee las medidas de seguridad y los registros de rendición de cuentas — el nuevo régimen conserva los principios (licitud, limitación de finalidades, lealtad, calidad, proporcionalidad) y añade dientes.",
+          ],
+        },
+        {
+          h2: "Responsabilidad",
+          paragraphs: [
+            "Las multas administrativas alcanzan las 320,000 UMA (aprox. 36 millones de pesos mexicanos) y hasta el doble por infracciones con datos sensibles, además de amonestaciones públicas. México no tiene una ley específica de IA — pero la oposición a decisiones automatizadas y los límites de finalidad convierten la protección de datos en la vía de fiscalización para los productos de IA.",
+          ],
+        },
+        {
+          h2: "Cómo ayuda RegKit",
+          paragraphs: [
+            "El Mexico Data+AI Kit (MX$2,490) es un paquete de documentos de autoservicio: plantilla de aviso de privacidad alineada con la nueva LFPDPPP, proceso de oposición al tratamiento automatizado del art. 26, anexo de consentimiento para finalidades de IA, plantillas de solicitudes ARCO y una lista de verificación de medidas de seguridad. Word/PDF + Excel, 2–4 horas para completar, licencia para una empresa.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "¿Qué cambió en México en 2025?",
+          a: "La nueva LFPDPPP (DOF 20.03.2025, en vigor desde el 21.03.2025) sustituyó a la ley de 2010, el INAI fue disuelto (reforma constitucional de diciembre de 2024) y la supervisión pasó a la Secretaría Anticorrupción y Buen Gobierno. Las sanciones se calculan en UMA en lugar del salario mínimo.",
+        },
+        {
+          q: "¿Regula México la IA?",
+          a: "No mediante una ley dedicada — no hay ley de IA y la LFPDPPP no define la IA. Pero el art. 26 de la nueva ley (oposición al tratamiento automatizado con efectos jurídicos o significativos) y los límites de finalidad cubren en la práctica a los productos de IA.",
+        },
+        {
+          q: "¿Puedo entrenar IA con datos personales en México?",
+          a: "Sí, si el uso se ajusta a las finalidades del aviso de privacidad; una finalidad distinta requiere consentimiento nuevo, salvo que aplique una excepción legal. Documente la base y mantenga el aviso actualizado.",
+        },
+        {
+          q: "¿Cuáles son las multas?",
+          a: "Hasta 320,000 UMA (aprox. 36 millones de pesos mexicanos), hasta el doble por infracciones con datos sensibles, más advertencias públicas — fiscalizadas por la Secretaría Anticorrupción y Buen Gobierno.",
+        },
+        {
+          q: "¿Necesito un abogado?",
+          a: "Para productos típicos — no: los deberes son aviso, procesos y registros, realizables con plantillas. Un abogado tiene sentido para datos sensibles a gran escala y para reglas sectoriales (finanzas, salud).",
+        },
+      ],
+      cta: {
+        title: "Deje listo México en una tarde",
+        text: "Primero pase la comprobación gratuita — verá sus obligaciones de la LFPDPPP mapeadas a sus respuestas. Después tome el kit: rellene las plantillas siguiendo las instrucciones.",
+        primaryLabel: "Mexico Data+AI Kit — MX$2,490",
+        primaryHref: "/pay/es/",
+        checkerLabel: "Comprobación gratuita",
+        telegramNote: "Seguimos los cambios de la normativa de IA a diario —",
+        telegramLabel: "Resumen de Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("mexico-datos", "es"),
+        { href: "/tools/chatbot-disclosure", label: "Generador de aviso para chatbot" },
+        { href: "/tools/deadline-calculator", label: "Calculadora de plazos" },
+      ],
+      disclaimer:
+        "Esta página ofrece información general, no asesoramiento jurídico. Fechas y requisitos a diciembre de 2026; verifique la redacción vigente de la nueva LFPDPPP antes de decidir.",
+    },
+    meta: {
+      title: "LFPDPPP 2025 de México: nuevo régimen de datos — deberes de IA, ARCO, multas",
+      description:
+        "La nueva LFPDPPP de México en vigor desde el 21.03.2025: INAI disuelto, fiscaliza la Secretaría Anticorrupción, multas de hasta 320,000 UMA, oposición al tratamiento automatizado del art. 26, entrenamiento de IA dentro de las finalidades del aviso. Checklist en español.",
     },
   },
 };

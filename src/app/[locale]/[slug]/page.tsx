@@ -34,7 +34,16 @@ const MODULES: Record<Lang, Partial<Record<JurisdictionSlug, JurisdictionPageFul
 };
 
 const LANG_SET = new Set<string>(Object.keys(MODULES));
-const SLUG_SET = new Set<string>(["eu-ai-act", "243-fz", "luat-ai-vn"]);
+const SLUG_SET = new Set<string>([
+  "eu-ai-act",
+  "243-fz",
+  "luat-ai-vn",
+  "korea-ai-act",
+  "japan-ai-act",
+  "uu-pdp",
+  "lgpd-brasil",
+  "mexico-datos",
+]);
 
 export function generateStaticParams(): { locale: string; slug: string }[] {
   return LOCALIZED_SLUG_PAIRS.map(({ lang, slug }) => ({ locale: lang, slug }));

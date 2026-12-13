@@ -10,6 +10,8 @@ import { ja } from "@/i18n-dicts/ja";
 import { id } from "@/i18n-dicts/id";
 import { es } from "@/i18n-dicts/es";
 import { pt } from "@/i18n-dicts/pt";
+import { ru } from "@/i18n-dicts/ru";
+import { vi } from "@/i18n-dicts/vi";
 
 // ---------------------------------------------------------------------------
 // Shared option labels, reused across questions of one language.
@@ -51,7 +53,7 @@ const en: Dictionary = {
       badge: "Free self-assessment",
       title: "Check your AI compliance in 5 minutes",
       subtitle:
-        "Answer a short questionnaire and get an indicative map of your obligations under the EU AI Act, Vietnam's AI Law and PDPL, or Russia's 243-FZ — with a risk verdict, deadlines and recommended next steps.",
+        "Answer a short questionnaire and get an indicative map of your obligations under the EU AI Act, Korea's AI Basic Act, Japan's AI Promotion Act, Vietnam's AI Law and PDPL, Indonesia's PDP Law, Brazil's LGPD, Mexico's LFPDPPP or Russia's 243-FZ — with a risk verdict, deadlines and recommended next steps.",
       trust: "No sign-up required. Your answers never leave your browser.",
     },
     steps: {
@@ -78,6 +80,41 @@ const en: Dictionary = {
         name: "Russia 243-FZ",
         laws: "243-FZ · 152-FZ",
         desc: "For companies working with AI in Russia: AI content marking from 01.03.2027, experimental legal regimes and 152-FZ data duties.",
+        start: "Start",
+        more: "Learn more",
+      },
+      kr: {
+        name: "Korea AI Basic Act",
+        laws: "Framework Act on AI (Law No. 20676) · PIPA",
+        desc: "For providers and users of AI affecting users in Korea: high-impact AI duties, transparency and labeling, domestic agent rules — in force since 22.01.2026.",
+        start: "Start",
+        more: "Learn more",
+      },
+      jp: {
+        name: "Japan AI + APPI",
+        laws: "AI Promotion Act (Act No. 74 of 2025) · APPI",
+        desc: "For teams building or using AI for Japan: the innovation-first AI Promotion Act, business guidelines and APPI duties for AI data.",
+        start: "Start",
+        more: "Learn more",
+      },
+      id: {
+        name: "Indonesia PDP Law",
+        laws: "Law 27/2022 · GR 33/2026",
+        desc: "For providers processing personal data in Indonesia: PDP duties in force since 17.10.2024, GR 33/2026 from 16.01.2027, PSE registration and AI ethics rules.",
+        start: "Start",
+        more: "Learn more",
+      },
+      br: {
+        name: "Brazil LGPD + AI bill",
+        laws: "LGPD (Lei 13.709/2018) · PL 2338/2023",
+        desc: "For companies serving Brazil: LGPD obligations enforced by the ANPD, automated-decision review and readiness for the AI bill PL 2338/2023.",
+        start: "Start",
+        more: "Learn more",
+      },
+      mx: {
+        name: "Mexico Data + AI",
+        laws: "LFPDPPP 2025 (DOF 20.03.2025)",
+        desc: "For businesses processing personal data in Mexico: the new LFPDPPP regime in force from 21.03.2025, ARCO rights and automated-decision opposition.",
         start: "Start",
         more: "Learn more",
       },
@@ -225,6 +262,180 @@ const en: Dictionary = {
         epr: {
           text: "Do you know which of your systems may fall under an experimental legal regime (EPR)?",
           options: { yes: EN_OPTS.yes, no: EN_OPTS.no, unknown: EN_OPTS.unknown },
+        },
+      },
+    },
+    kr: {
+      questions: {
+        role: {
+          text: "Does your organisation build/develop AI systems, or mainly buy and use/deploy them?",
+          options: {
+            build: "We build / provide AI systems",
+            deploy: "We buy and use / deploy them",
+            both: "Both",
+            unsure: EN_OPTS.unsure,
+          },
+        },
+        krUsers: {
+          text: "Do users or customers in South Korea interact with your AI products or services?",
+          options: EN_OPTS,
+        },
+        highImpactArea: {
+          text: "Is your AI used in areas the AI Basic Act treats as high-impact: healthcare, energy, transportation, hiring/employment, biometric analysis, or other areas named in the enforcement decree?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        genContent: {
+          text: "Do you generate or publish AI-generated images, video, audio or text (including content that is hard to distinguish from human-made)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        chatbots: {
+          text: "Do you operate generative AI or chatbots for users in Korea?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        noKrOffice: {
+          text: "Does your company operate outside South Korea without a Korean office?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        bigModel: {
+          text: "Do you train AI models with compute of 10^26 FLOPs or more, or operate large-scale AI services?",
+          options: EN_OPTS,
+        },
+      },
+    },
+    jp: {
+      questions: {
+        role: {
+          text: "Does your organisation build/develop AI systems, or mainly buy and use/deploy them?",
+          options: {
+            build: "We build / provide AI systems",
+            deploy: "We buy and use / deploy them",
+            both: "Both",
+            unsure: EN_OPTS.unsure,
+          },
+        },
+        jpUsers: {
+          text: "Do users or customers in Japan interact with your AI products or services?",
+          options: EN_OPTS,
+        },
+        pdata: {
+          text: "Do you process personal data of people in Japan (customers, website visitors, app users) — including via AI?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        genContent: {
+          text: "Do you generate or publish AI-generated images, video, audio or text?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        chatbots: {
+          text: "Do you operate chatbots or generative AI services?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Do your systems make automated decisions with significant effects on people (scoring, pricing, hiring, blocking, access-determining recommendations)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+      },
+    },
+    id: {
+      questions: {
+        role: {
+          text: "Does your organisation build/develop AI systems, or mainly buy and use/deploy them?",
+          options: {
+            build: "We build / provide AI systems",
+            deploy: "We buy and use / deploy them",
+            both: "Both",
+            unsure: EN_OPTS.unsure,
+          },
+        },
+        idUsers: {
+          text: "Do users or customers in Indonesia interact with your AI products or services?",
+          options: EN_OPTS,
+        },
+        pdata: {
+          text: "Do you process personal data of people in Indonesia (customers, website visitors, app users)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        pse: {
+          text: "Do you operate an electronic system for the Indonesian market (website, app, API)? If yes — is it registered as a PSE?",
+          options: {
+            yes: "Yes, registered as PSE",
+            plan: "Operating, not registered yet",
+            no: "No electronic system",
+            unknown: "Not sure",
+          },
+        },
+        autoDecisions: {
+          text: "Do your systems make automated decisions or profiling with significant effects (scoring, pricing, access, moderation)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        aicontent: {
+          text: "Do you generate or publish AI-generated content for the public?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+      },
+    },
+    br: {
+      questions: {
+        role: {
+          text: "Does your organisation build/develop AI systems, or mainly buy and use/deploy them?",
+          options: {
+            build: "We build / provide AI systems",
+            deploy: "We buy and use / deploy them",
+            both: "Both",
+            unsure: EN_OPTS.unsure,
+          },
+        },
+        brUsers: {
+          text: "Do users or customers in Brazil interact with your AI products or services?",
+          options: EN_OPTS,
+        },
+        pdata: {
+          text: "Do you process personal data of people in Brazil (customers, website visitors, app users)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Do your systems take automated decisions affecting people (credit, scoring, pricing, hiring, access, moderation)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        aitrain: {
+          text: "Do you train or fine-tune AI models on personal data (yours or customers')?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        aiRiskyArea: {
+          text: "Is AI used in areas the AI bill treats as high-risk: employment, credit, education, health, essential services, safety?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+      },
+    },
+    mx: {
+      questions: {
+        role: {
+          text: "Does your organisation build/develop AI systems, or mainly buy and use/deploy them?",
+          options: {
+            build: "We build / provide AI systems",
+            deploy: "We buy and use / deploy them",
+            both: "Both",
+            unsure: EN_OPTS.unsure,
+          },
+        },
+        mxUsers: {
+          text: "Do users or customers in Mexico interact with your AI products or services?",
+          options: EN_OPTS,
+        },
+        pdata: {
+          text: "Do you process personal data of people in Mexico (customers, website visitors, app users)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        autoDecisions: {
+          text: "Do your systems carry out automated processing that produces legal effects or significantly affects people (scoring, pricing, access, blocking)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        aitrain: {
+          text: "Do you use personal data to train or run AI models?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        notice: {
+          text: "Do you have a privacy notice (aviso de privacidad) updated for AI use?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
         },
       },
     },
@@ -401,734 +612,294 @@ const en: Dictionary = {
         "Launch staff AI training and record completion.",
       ],
     },
-  },
-};
-
-// ---------------------------------------------------------------------------
-// Tiếng Việt
-// ---------------------------------------------------------------------------
-
-const vi: Dictionary = {
-  ui: {
-    langLabel: "Ngôn ngữ",
-    free: "Miễn phí",
-    hero: {
-      badge: "Tự đánh giá miễn phí",
-      title: "Kiểm tra tuân thủ AI của bạn trong 5 phút",
-      subtitle:
-        "Trả lời một bảng câu hỏi ngắn và nhận bản đồ sơ bộ về nghĩa vụ của bạn theo EU AI Act, Luật AI và PDPL của Việt Nam, hoặc Luật 243-FZ của Nga — kèm đánh giá rủi ro, thời hạn và các bước tiếp theo nên làm.",
-      trust: "Không cần đăng ký. Câu trả lời của bạn không rời khỏi trình duyệt.",
-    },
-    steps: {
-      jurisdiction: "Pháp lý",
-      quiz: "Câu hỏi",
-      result: "Kết quả",
-    },
-    jurisdictionCards: {
-      eu: {
-        name: "EU AI Act",
-        laws: "Quy định (EU) 2024/1689",
-        desc: "Dành cho tổ chức xây dựng hoặc sử dụng AI tại EU: phân loại rủi ro, nghĩa vụ minh bạch và mức phạt lên đến 7% doanh thu toàn cầu.",
-        start: "Bắt đầu",
-        more: "Tìm hiểu thêm",
-      },
-      vn: {
-        name: "Luật AI Việt Nam + PDPL",
-        laws: "Luật 134/2025/QH15 · PDPL 91/2025/QH15",
-        desc: "Dành cho nhà cung cấp và bên triển khai hệ thống AI tại Việt Nam: phân loại rủi ro trước khi ra mắt và quy tắc dữ liệu cá nhân dựa trên đồng ý.",
-        start: "Bắt đầu",
-        more: "Tìm hiểu thêm",
-      },
-      ru: {
-        name: "Nga 243-FZ",
-        laws: "243-FZ · 152-FZ",
-        desc: "Dành cho doanh nghiệp làm việc với AI tại Nga: gắn nhãn nội dung AI từ 01.03.2027, chế độ pháp lý thử nghiệm và nghĩa vụ dữ liệu theo 152-FZ.",
-        start: "Bắt đầu",
-        more: "Tìm hiểu thêm",
-      },
-    },
-    quiz: {
-      progressOf: "Câu hỏi {n}/{total}",
-      back: "Quay lại",
-      next: "Tiếp theo",
-      seeResults: "Xem kết quả",
-      selectHint: "Chọn một phương án để tiếp tục.",
-    },
-    result: {
-      title: "Bức tranh tuân thủ của bạn",
-      riskLevelLabel: "Đánh giá rủi ro",
-      meter: { minimal: "Tối thiểu", limited: "Giới hạn", high: "Cao" },
-      obligationsTitle: "Nghĩa vụ áp dụng",
-      stepsTitle: "Các bước tiếp theo nên làm",
-      chipNow: "Áp dụng ngay",
-      chipFrom: "Từ",
-      priorityBadge: "Ưu tiên",
-      ctaTitle: "Sẵn sàng đi sâu hơn?",
-      ctaPrimary: "Nhận bộ tài liệu tuân thủ — {price}",
-      ctaSecondary: "Liên hệ với chúng tôi",
-      restart: "Làm lại từ đầu",
-      print: "In / Lưu PDF",
-      tripwire: {
-        badge: "Tiện ích trả phí",
-        title: "Báo cáo cá nhân đầy đủ (PDF)",
-        text:
-          "PDF cá nhân dựa trên câu trả lời của bạn: bản đồ nghĩa vụ đầy đủ, lịch thời hạn gắn với ngày ra mắt sản phẩm và kế hoạch hành động sẵn cho nhóm. Báo cáo kèm mã giảm giá cho bộ kit — về cơ bản tự hoàn vốn.",
-        btn: "Đặt báo cáo — {price}",
-      },
-      email: {
-        title: "Nhận kết quả này dạng PDF kèm lịch thời hạn?",
-        placeholder: "ban@congty.vn",
-        button: "Gửi tôi báo cáo + lịch",
-        note:
-          "Chỉ khi bạn đồng ý: câu trả lời không rời khỏi trình duyệt — chúng tôi chỉ nhận email và mức rủi ro.",
-        success: "Xong — báo cáo sẽ tới hộp thư trong khoảng 1 ngày làm việc.",
-        fallback: "Muốn viết trực tiếp? Liên hệ chúng tôi",
-      },
-      telegram: "Chúng tôi theo dõi thay đổi luật AI hằng ngày — bản tin ngắn, không spam:",
-    },
-    telegramLabel: "Bản tin Telegram",
-    footer:
-      "Công cụ này cung cấp thông tin chung, không phải tư vấn pháp lý. © 2026 AI Compliance Checker.",
-  },
-
-  quiz: {
-    eu: {
-      questions: {
-        role: {
-          text: "Tổ chức của bạn tự xây dựng/phát triển hệ thống AI, hay chủ yếu mua và sử dụng/triển khai chúng?",
-          options: {
-            build: "Chúng tôi xây dựng / cung cấp hệ thống AI",
-            deploy: "Chúng tôi mua và sử dụng / triển khai chúng",
-            both: "Cả hai",
-            unsure: VI_OPTS.unsure,
-          },
-        },
-        ml: {
-          text: "Hệ thống AI của bạn có sử dụng máy học hoặc tạo nội dung dựa trên LLM không (ví dụ: chatbot, công cụ tạo nội dung, tạo hình ảnh, mô hình phân tích/ML)?",
-          options: VI_OPTS,
-        },
-        euUsers: {
-          text: "Có người dùng hoặc khách hàng tại EU tương tác với hệ thống AI của bạn không?",
-          options: VI_OPTS,
-        },
-        highRiskArea: {
-          text: "Có trường hợp sử dụng AI nào thuộc các lĩnh vực sau không: việc làm (sàng lọc CV, quyết định thăng chức), giáo dục (chấm điểm, tuyển sinh), chấm điểm tín dụng hoặc định giá bảo hiểm, hạ tầng thiết yếu, nhận diện sinh trắc học, hỗ trợ thực thi pháp luật, nhập cư/tỵ nạn?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        chatbots: {
-          text: "Bạn có vận hành chatbot trên website, ứng dụng hoặc kênh nhắn tin không?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        content: {
-          text: "Bạn có công bố hình ảnh, video, âm thanh hoặc văn bản do AI tạo ra cho công chúng (marketing, mạng xã hội) không?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        staffUse: {
-          text: "Nhân viên của bạn có sử dụng công cụ AI (ChatGPT, Copilot, v.v.) trong công việc không?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        gpai: {
-          text: "Bạn có tích hợp các mô hình AI đa năng (GPAI) của bên thứ ba (OpenAI, Google, Anthropic, v.v.) không?",
-          options: VI_OPTS,
-        },
-      },
-    },
-    vn: {
-      questions: {
-        role: {
-          text: "Bạn có cung cấp hệ thống AI ra thị trường hoặc triển khai hệ thống AI tại Việt Nam không (của riêng bạn hoặc của bên thứ ba)?",
-          options: {
-            provide: "Chúng tôi cung cấp hệ thống AI ra thị trường",
-            deploy: "Chúng tôi triển khai hệ thống AI (của mình hoặc của bên thứ ba)",
-            both: "Cả hai",
-            no: "Không / chưa",
-          },
-        },
-        timing: {
-          text: "Hệ thống AI của bạn đã vận hành trước ngày 01.03.2026, hay ra mắt sau ngày này?",
-          options: {
-            before: "Đã vận hành trước 01.03.2026",
-            after: "Ra mắt sau 01.03.2026",
-          },
-        },
-        content: {
-          text: "Hệ thống của bạn có bao gồm chatbot, nội dung do AI tạo, deepfake hoặc hệ thống gợi ý (recommendation) không?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        sensitiveArea: {
-          text: "Hệ thống có thể được sử dụng trong các lĩnh vực như tín dụng, việc làm, giáo dục, y tế hoặc dịch vụ công không?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        pdata: {
-          text: "Bạn có thu thập dữ liệu cá nhân của người tại Việt Nam không (khách hàng, người truy cập website, người dùng ứng dụng)?",
-          options: VI_OPTS,
-        },
-        sensitive: {
-          text: "Bạn có xử lý dữ liệu nhạy cảm không (sức khỏe, sinh trắc học, vị trí, tài chính, dữ liệu hành vi trực tuyến)?",
-          options: VI_OPTS,
-        },
-      },
-    },
-    ru: {
-      questions: {
-        use: {
-          text: "Công ty của bạn có sử dụng hệ thống AI không (chatbot, tạo nội dung, phân tích ML)?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no, plan: VI_OPTS.plan },
-        },
-        aicontent: {
-          text: "Bạn có tạo nội dung bằng AI cho ấn phẩm, quảng cáo hoặc tài liệu không?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        pdata: {
-          text: "Bạn có xử lý dữ liệu cá nhân của khách hàng hoặc nhân viên không (bao gồm website có biểu mẫu)?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        deploy: {
-          text: "Bạn có kế hoạch đưa AI vào sản phẩm hoặc dịch vụ dành cho khách hàng không?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
-        },
-        epr: {
-          text: "Bạn có biết những hệ thống nào của mình có thể thuộc chế độ pháp lý thử nghiệm (EPR) không?",
-          options: { yes: VI_OPTS.yes, no: VI_OPTS.no, unknown: VI_OPTS.unknown },
-        },
-      },
-    },
-  },
-
-  results: {
-    eu: {
+    kr: {
       intro:
-        "Dựa trên câu trả lời của bạn, đây là định vị sơ bộ của bạn theo Quy định (EU) 2024/1689 (EU AI Act).",
+        "Based on your answers, here is your indicative position under Korea's AI Basic Act (Framework Act on the Development of AI and Establishment of a Trust Base, Law No. 20676 — in force since 22.01.2026).",
       verdicts: {
         high: {
-          label: "Có khả năng rủi ro cao (Phụ lục III)",
+          label: "Likely High-Impact AI",
           detail:
-            "Trường hợp sử dụng AI của bạn thuộc các lĩnh vực rủi ro cao Phụ lục III (việc làm, giáo dục, tín dụng/bảo hiểm, hạ tầng thiết yếu, sinh trắc học, thực thi pháp luật, nhập cư). Theo AI Omnibus (Quy định 2026/1744), nghĩa vụ rủi ro cao áp dụng từ 02.12.2027 (hệ thống gắn trong Phụ lục I — từ 02.08.2028): yêu cầu quản trị rủi ro, quản trị dữ liệu, ghi nhật ký, giám sát của con người và đánh giá phù hợp.",
+            "Your AI is used in an area the Act treats as high-impact (healthcare, energy, transportation, hiring, biometrics and others named in the enforcement decree). From deployment you must run safety and reliability measures: meaningful explanation of results, a user-protection plan, human oversight, documentation and a fundamental-rights impact assessment.",
         },
         limited: {
-          label: "Rủi ro giới hạn (yêu cầu minh bạch)",
+          label: "Limited-Risk (Transparency & Labeling)",
           detail:
-            "Bạn tương tác với người dùng qua chatbot hoặc công bố nội dung do AI tạo. Nghĩa vụ minh bạch theo Điều 50 áp dụng: người dùng phải được thông báo rằng họ đang trò chuyện với AI, và nội dung do AI tạo phải được gắn nhãn.",
+            "You interact with users through generative AI or publish AI-generated content. The Act requires advance notice that AI is used, and clear identification of AI-generated content — including content that is hard to distinguish from human-made.",
         },
         minimal: {
-          label: "Rủi ro tối thiểu",
+          label: "Minimal Risk",
           detail:
-            "Không phát hiện yếu tố rủi ro cao hay nghĩa vụ minh bạch trong câu trả lời của bạn. Nghĩa vụ cơ bản vẫn áp dụng với mọi tổ chức: năng lực về AI (Điều 4) và lệnh cấm các thực hành bị cấm (Điều 5).",
+            "No high-impact or transparency triggers in your answers. Basic duties still apply: an up-to-date AI inventory, cooperation with government measures, and monitoring of the enforcement decree and MSIT guidelines.",
         },
       },
       obligations: {
-        literacy: {
-          title: "Điều 4 — Năng lực về AI: đào tạo nhân viên",
-          desc: "Đào tạo nhân viên về AI là bắt buộc và áp dụng từ 02.02.2025 — đảm bảo mọi người vận hành hoặc giám sát AI thay mặt bạn có đủ kỹ năng và hiểu biết cần thiết.",
+        notice: {
+          title: "Advance notice of AI use (Art. 31)",
+          desc: "Providers of generative and high-impact AI must tell users in advance that the product or service uses AI. The notification must be clear and placed where users actually see it.",
         },
-        prohibited: {
-          title: "Điều 5 — Rà soát các thực hành bị cấm",
-          desc: "Từ 02.02.2025, các hành vi sau bị cấm: chấm điểm xã hội, nhận diện cảm xúc tại nơi làm việc hoặc trong giáo dục, phòng ngừa tội phạm dự đoán, thu thập hình ảnh khuôn mặt hàng loạt không chọn lọc, và AI thao túng hoặc bóc lột. Rà soát từng trường hợp sử dụng theo danh sách này.",
+        labeling: {
+          title: "AI-generated content labeling",
+          desc: "When AI-generated sound, image or video is hard to distinguish from human-made content, you must clearly notify users — and, where required, apply machine-readable marking of generative AI output.",
+        },
+        highImpact: {
+          title: "High-impact AI assessment & safety measures",
+          desc: "Before deploying AI in a high-impact area, self-assess the impact (you may ask MSIT to assess). Then maintain: meaningful explanation of results and criteria, a training-data summary, a user-protection plan, human oversight and documentation.",
+        },
+        agent: {
+          title: "Domestic agent (국내대리인)",
+          desc: "Foreign businesses without a Korean office must appoint a domestic representative if they exceed thresholds: total revenue over KRW 1 trillion, AI service revenue over KRW 10 billion, or more than 1 million average daily users in Korea.",
+        },
+        safety: {
+          title: "High-performance AI risk management",
+          desc: "Systems trained with compute of 10^26 FLOPs or more may need a risk-management plan and user-protection measures, with results reported to MSIT.",
+        },
+      },
+      fines: {
+        title: "Fines under the AI Basic Act",
+        text: "Administrative fines of up to KRW 30 million for failing to notify users, not appointing a domestic agent, or ignoring corrective orders. Fines are imposed after a one-year grace period (from January 2027) — fix the basics now.",
+      },
+      note: {
+        title: "Why act now",
+        text: "The Act is in force since 22.01.2026 and the enforcement decree fills in the high-impact list and thresholds. Being documented and self-assessed is the cheapest protection while MSIT and PIPC publish the detailed guidelines.",
+      },
+      steps: [
+        "List every AI system and service you provide to or that affects users in Korea, with an internal owner.",
+        "Check each use case against the high-impact areas (healthcare, energy, transportation, hiring, biometrics) and record the assessment.",
+        "Add advance AI-use notices and AI-content labels to generative features (Art. 31).",
+        "If you have no Korean office and serve Korea at scale, check the domestic-agent thresholds and appoint one if needed.",
+        "Set up a light monitoring routine for MSIT guidelines and enforcement-decree updates.",
+      ],
+    },
+    jp: {
+      intro:
+        "Based on your answers, here is your indicative position under Japan's AI Promotion Act (Act No. 74 of 2025, effective 04.06.2025) and the APPI.",
+      verdicts: {
+        high: {
+          label: "Elevated — APPI focus",
+          detail:
+            "You process personal data in Japan and your systems make significant automated decisions. The AI Promotion Act itself has no penalties, but the APPI applies in full: purpose limits, disclosure of retained data and careful handling of automated decisions. Document both layers.",
+        },
+        limited: {
+          label: "Limited-Risk (Soft Transparency)",
+          detail:
+            "You use generative AI with users in Japan. The AI Promotion Act asks businesses to cooperate with government measures; the AI Guidelines for Business set soft transparency practices — tell users about AI use and label AI content where feasible.",
+        },
+        minimal: {
+          label: "Minimal Risk",
+          detail:
+            "No APPI or transparency triggers in your answers. Keep basic hygiene: an AI inventory, staff guidance and monitoring of the forthcoming Basic AI Plan.",
+        },
+      },
+      obligations: {
+        act74: {
+          title: "Act No. 74 — duty to cooperate",
+          desc: "Businesses are expected to make reasonable efforts to cooperate with government AI measures. There are no penalties, but public naming is possible for significant rights infringements — cooperation and documentation are reputational protection.",
+        },
+        guidelines: {
+          title: "AI Guidelines for Business (soft law)",
+          desc: "The government's cross-sector guidelines define governance practices: an AI policy, use-case review, risk assessment and transparency. They are voluntary — but they are the reference regulators and courts look at.",
+        },
+        appi: {
+          title: "APPI — personal data in AI",
+          desc: "Processing personal data via AI requires a lawful purpose, notice, security measures, breach reporting to the PPC, and disclosure/correction rights. For training, prefer anonymized or pseudonymously processed data and document the basis.",
         },
         transparency: {
-          title: "Điều 50 — Minh bạch cho chatbot và nội dung AI",
-          desc: "Từ 02.08.2026: chatbot phải thông báo cho người dùng rằng họ đang trò chuyện với AI; hình ảnh, video, âm thanh và văn bản do AI tạo phải được gắn nhãn; deepfake phải được đánh dấu.",
-        },
-        gpai: {
-          title: "Nghĩa vụ của nhà cung cấp GPAI",
-          desc: "Từ 02.08.2025, nhà cung cấp mô hình AI đa năng phải duy trì tài liệu kỹ thuật, chính sách liên quan đến bản quyền và tóm tắt dữ liệu huấn luyện, đồng thời phối hợp với bên triển khai phía sau.",
+          title: "Soft transparency for AI content",
+          desc: "Tell users when they interact with AI and label AI-generated content where practical — aligned with the AI Guidelines for Business.",
         },
       },
       fines: {
-        title: "Mức phạt theo EU AI Act",
-        text: "Lên đến 35 triệu euro hoặc 7% doanh thu toàn cầu đối với các thực hành bị cấm; lên đến 15 triệu euro hoặc 3% đối với hầu hết các vi phạm khác. Mức trần thấp hơn áp dụng cho doanh nghiệp vừa và nhỏ (SME) và nhà cung cấp nhỏ.",
+        title: "Enforcement exposure",
+        text: "The AI Promotion Act has no fines. The APPI does: PPC orders, published enforcement and criminal liability for database theft or misuse. Publicity of infringements is itself a business risk in Japan.",
       },
       note: {
-        title: "Cập nhật liên tục",
-        text: "AI Omnibus (Quy định 2026/1744) đã đẩy các thời hạn rủi ro cao sang 02.12.2027 (Phụ lục III) và 02.08.2028 (Phụ lục I), đồng thời bổ sung một thực hành bị cấm mới từ 02.12.2026. Đăng ký nhận cập nhật để theo dõi thay đổi trước khi hoàn thiện kế hoạch tuân thủ.",
+        title: "What changes next",
+        text: "The government is finalising the Basic AI Plan and updating the AI Guidelines for Business. Japan will stay innovation-first — build a light documented governance layer and review it as the Plan lands.",
       },
       steps: [
-        "Lập danh mục mọi hệ thống AI bạn xây dựng hoặc sử dụng, và chỉ định người phụ trách cho từng hệ thống.",
-        "Rà soát từng trường hợp sử dụng theo danh sách thực hành bị cấm tại Điều 5 và lưu hồ sơ kiểm tra.",
-        "Nếu bạn vận hành chatbot hoặc công bố nội dung do AI tạo, bổ sung thông báo AI và gắn nhãn nội dung (Điều 50).",
-        "Nếu áp dụng Phụ lục III, thực hiện đánh giá khoảng cách với các yêu cầu rủi ro cao (quản trị rủi ro, quản trị dữ liệu, ghi nhật ký, giám sát của con người, đánh giá phù hợp) trước 02.12.2027 — thời hạn đã được dời theo AI Omnibus.",
-        "Tổ chức đào tạo năng lực về AI (Điều 4) và lưu hồ sơ hoàn thành.",
+        "Keep an inventory of AI systems and uses, with owners.",
+        "Update your privacy policy and notices to cover AI processing of personal data (APPI).",
+        "Adopt the AI Guidelines for Business self-assessment and keep the record.",
+        "Add soft AI disclosures and content labels for generative features.",
+        "Track the Basic AI Plan and PPC guidance; refresh your policy when they change.",
       ],
     },
-    vn: {
+    id: {
       intro:
-        "Dựa trên câu trả lời của bạn, đây là định vị sơ bộ của bạn theo Luật AI 134/2025/QH15 của Việt Nam (hiệu lực từ 01.03.2026 — luật AI toàn diện đầu tiên tại Đông Nam Á), PDPL 91/2025/QH15 và Luật Công nghiệp công nghệ số 71/2025/QH15.",
+        "Based on your answers, here is your indicative position under Indonesia's PDP Law (Law 27/2022, in force since 17.10.2024), its implementing regulation GR 33/2026 and PSE registration rules.",
       verdicts: {
         high: {
-          label: "Có khả năng rủi ro cao",
+          label: "High-Risk (PDP)",
           detail:
-            "Hệ thống của bạn có thể được sử dụng trong tín dụng, việc làm, giáo dục, y tế hoặc dịch vụ công. Theo Luật AI, nhà cung cấp và bên triển khai phải phân loại hệ thống theo mức độ rủi ro, thông báo cho cơ quan quản lý đối với hệ thống rủi ro trung bình và cao, và đáp ứng yêu cầu phù hợp theo Luật Công nghiệp công nghệ số đối với AI rủi ro cao.",
+            "You process personal data and run automated decisions or profiling with significant effects. Data subjects may object to solely automated decisions (Art. 10), and GR 33/2026 adds detail on DPIAs, DPOs and impact assessments for new technologies — AI is explicitly named.",
         },
         limited: {
-          label: "Rủi ro giới hạn (yêu cầu minh bạch)",
+          label: "Limited-Risk",
           detail:
-            "Hệ thống của bạn có chatbot, nội dung do AI tạo, deepfake hoặc hệ thống gợi ý. Luật AI yêu cầu công khai chatbot và gắn nhãn deepfake/nội dung do AI tạo.",
+            "You process personal data or publish AI-generated content. The PDP duties apply in full: lawful bases, notices, security, breach notification within 72 hours — and PSE registration if you operate an electronic system.",
         },
         minimal: {
-          label: "Rủi ro tối thiểu",
+          label: "Minimal Risk",
           detail:
-            "Không phát hiện yếu tố rủi ro cao trong câu trả lời của bạn. Nghĩa vụ cơ bản theo Luật AI vẫn áp dụng: phân loại rủi ro trước khi ra mắt và minh bạch khi bổ sung chatbot hoặc nội dung AI sau này.",
+            "No personal-data or transparency triggers found. Still check PSE registration for your site or app, and keep an eye on GR 33/2026 (effective 16.01.2027).",
         },
       },
       obligations: {
-        classifyNew: {
-          title: "Luật AI — phân loại theo mức rủi ro trước khi ra mắt",
-          desc: "Theo Luật AI 134/2025/QH15 (hiệu lực 01.03.2026), nhà cung cấp và bên triển khai phải phân loại hệ thống AI theo mức độ rủi ro trước khi ra mắt. Hệ thống rủi ro trung bình và cao phải được thông báo cho cơ quan quản lý.",
+        pdp: {
+          title: "PDP Law core duties",
+          desc: "In force since 17.10.2024: lawful processing bases, privacy notices, data-subject rights (access, correction, deletion, objection), security measures and accountability. Extraterritorial — it covers processing outside Indonesia with legal effects in Indonesia.",
         },
-        classifyExisting: {
-          title: "Luật AI — phân loại hệ thống đang vận hành trước 01.03.2027",
-          desc: "Hệ thống đã vận hành trước 01.03.2026 có thời gian chuyển tiếp: hoàn tất phân loại rủi ro và thông báo cho cơ quan quản lý trước 01.03.2027.",
+        pse: {
+          title: "PSE registration",
+          desc: "Electronic system providers serving Indonesia must register as PSE (GR 71/2019 framework). Non-registration is enforced by blocking — check your registration status first.",
         },
-        transparency: {
-          title: "Luật AI — công khai chatbot và gắn nhãn nội dung",
-          desc: "Chatbot phải thông báo rằng người dùng đang trò chuyện với AI; deepfake và nội dung do AI tạo phải được gắn nhãn. Áp dụng ngay.",
+        dpiadpo: {
+          title: "DPIA & DPO",
+          desc: "For large-scale or high-risk processing (GR 33/2026 names AI and machine learning as 'new technologies') run a data protection impact assessment and appoint a DPO where required.",
         },
-        dti: {
-          title: "Luật Công nghiệp công nghệ số 71/2025/QH15 — phù hợp cho AI rủi ro cao",
-          desc: "Từ 01.01.2026, hệ thống AI rủi ro cao phải đáp ứng yêu cầu phù hợp theo Luật Công nghiệp công nghệ số.",
+        adm: {
+          title: "Right to object to automated decisions (Art. 10)",
+          desc: "Data subjects can reject decisions made solely by automated means, including profiling with legal or significant effects. Provide a human-review route and document it.",
         },
-        pdpl: {
-          title: "PDPL 91/2025/QH15 — đồng ý, đánh giá tác động và quyền của chủ thể dữ liệu",
-          desc: "Hiệu lực 01.01.2026: đồng ý là căn cứ pháp lý chính (không có căn cứ lợi ích hợp pháp rộng). Yêu cầu đánh giá tác động. Chủ thể dữ liệu có 11 quyền — xác nhận yêu cầu trong 2 ngày làm việc và phản hồi nội dung trong 7-10 ngày làm việc. Cơ quan thực thi: Bộ Công an (A05). Tổ chức nước ngoài xử lý dữ liệu của người tại Việt Nam với khối lượng lớn phải bổ nhiệm đầu mối liên hệ tại Việt Nam.",
+        breach: {
+          title: "72-hour breach notification",
+          desc: "Notify affected people and the authority within 72 hours of a breach being established with certainty — even one affected person must be notified. Prepare the template now.",
         },
-        sensitive: {
-          title: "PDPL — đồng ý rõ ràng cho dữ liệu nhạy cảm",
-          desc: "Dữ liệu nhạy cảm (sức khỏe, sinh trắc học, vị trí, tài chính, hành vi trực tuyến) yêu cầu đồng ý rõ ràng. Nghị định 356/2025/NĐ-CP bổ sung dữ liệu hành vi trực tuyến, hình ảnh giấy tờ tùy thân và thông tin đăng nhập vào nhóm dữ liệu nhạy cảm.",
+        aiEthics: {
+          title: "AI ethics (Circular SE 9/2023, voluntary)",
+          desc: "Indonesia has no binding AI law; the Komdigi circular sets voluntary ethics principles. Following them is cheap reputation protection while binding rules are absent.",
         },
       },
       fines: {
-        title: "Rủi ro bị xử phạt",
-        text: "Vi phạm Luật AI và PDPL có thể dẫn đến xử phạt hành chính, bao gồm tiền phạt, tạm ngừng hệ thống hoặc dịch vụ và các biện pháp chế tài khác. Bộ Công an (A05) chủ trì thực thi cùng các cơ quan quản lý ngành.",
+        title: "Enforcement exposure",
+        text: "Administrative fines up to 2% of annual revenue (gross receipts under GR 33/2026), plus warnings, suspension and deletion orders; criminal liability for unlawful disclosure and data theft. Enforcement is moving to the new supervisory authority.",
       },
       note: {
-        title: "Văn bản hướng dẫn",
-        text: "Nghị định 142/2026/NĐ-CP đã được ban hành ngày 30/4/2026 (hiệu lực từ 01/5/2026). Theo dõi các hướng dẫn tiếp theo khi được công bố — biểu mẫu phân loại và thông báo có thể được cập nhật. Đăng ký nhận cập nhật.",
+        title: "GR 33/2026 timeline",
+        text: "The implementing regulation was promulgated on 16.07.2026 and takes effect on 16.01.2027 — build DPIA, DPO and breach templates before that date to avoid rework.",
       },
       steps: [
-        "Phân loại mọi hệ thống AI theo mức độ rủi ro — trước khi ra mắt với hệ thống mới, trước 01.03.2027 với hệ thống đang vận hành.",
-        "Thông báo cho cơ quan quản lý về hệ thống rủi ro trung bình và cao, lưu hồ sơ phân loại.",
-        "Cập nhật thông báo quyền riêng tư và luồng đồng ý để đồng ý là căn cứ pháp lý chính theo PDPL.",
-        "Chuẩn bị đánh giá tác động và quy trình xử lý quyền chủ thể dữ liệu: xác nhận trong 2 ngày làm việc, phản hồi trong 7-10 ngày làm việc.",
-        "Nếu xử lý dữ liệu nhạy cảm, triển khai đồng ý rõ ràng — bao gồm dữ liệu hành vi trực tuyến, hình ảnh giấy tờ tùy thân và thông tin đăng nhập.",
+        "Map processing of Indonesian personal data and your lawful bases.",
+        "Verify PSE registration for every electronic system serving Indonesia.",
+        "Add the automated-decision objection route (Art. 10) to your processes.",
+        "Prepare the 72-hour breach notification template and contact list.",
+        "Draft a DPIA and appoint or review the DPO before GR 33/2026 applies.",
       ],
     },
-    ru: {
+    br: {
       intro:
-        "Dựa trên câu trả lời của bạn, đây là định vị sơ bộ của bạn theo Luật liên bang số 243-FZ về trí tuệ nhân tạo (thông qua 26.07.2026) và Luật liên bang số 152-FZ về dữ liệu cá nhân.",
+        "Based on your answers, here is your indicative position under Brazil's LGPD (Lei 13.709/2018) and the pending AI bill PL 2338/2023.",
       verdicts: {
         high: {
-          label: "Có khả năng rủi ro cao",
+          label: "High-Risk (LGPD)",
           detail:
-            "Đưa AI vào sản phẩm hoặc dịch vụ cho khách hàng kết hợp với xử lý dữ liệu cá nhân đồng nghĩa với áp dụng toàn bộ yêu cầu của 152-FZ, cần kiểm tra khả năng áp dụng chế độ pháp lý thử nghiệm (EPR) và chuẩn bị gắn nhãn nội dung AI trước 01.03.2027.",
+            "You process personal data and make automated decisions affecting people. The LGPD gives the right to request review of decisions taken solely on automated processing (Art. 20) — and the ANPD already restricts AI training on personal data without a valid legal basis.",
         },
         limited: {
-          label: "Rủi ro giới hạn (yêu cầu minh bạch)",
+          label: "Limited-Risk",
           detail:
-            "Bạn tạo nội dung AI hoặc dự kiến sản phẩm AI cho khách hàng. Quy định gắn nhãn nội dung AI (Điều 9, luật 243-FZ) có hiệu lực từ 01.03.2027 — trước ngày này, gắn nhãn là quyền của người dùng chứ không phải nghĩa vụ.",
+            "You process personal data, train on data or use AI in sensitive areas. LGPD principles, legal bases and ANPD enforcement apply today; PL 2338/2023 will add a risk-based AI layer when enacted.",
         },
         minimal: {
-          label: "Rủi ro tối thiểu",
+          label: "Minimal Risk",
           detail:
-            "Không phát hiện yếu tố yêu cầu nâng cao trong câu trả lời của bạn. Nghĩa vụ chính liên quan đến 152-FZ khi xử lý dữ liệu cá nhân; đào tạo nhân viên về AI là thực hành được khuyến nghị.",
+            "No personal-data triggers in your answers. Keep a clean AI inventory and monitor PL 2338/2023 progress in the Chamber of Deputies.",
         },
       },
       obligations: {
-        fz152: {
-          title: "152-FZ — dữ liệu cá nhân",
-          desc: "Luật áp dụng đầy đủ: sự đồng ý của chủ thể dữ liệu, thông báo cho Roskomnadzor (đưa vào sổ đăng ký bên xử lý), nội địa hóa cơ sở dữ liệu của công dân Nga và chính sách xử lý dữ liệu cá nhân cập nhật.",
+        lgpd: {
+          title: "LGPD core duties",
+          desc: "Legal bases for every processing, privacy notices, data-subject rights, security and incident measures, DPO (encarregado) where required. The ANPD enforces with sanctions since 01.08.2021.",
         },
-        marking: {
-          title: "243-FZ Điều 9 — gắn nhãn nội dung AI",
-          desc: "Quy định gắn nhãn nội dung AI có hiệu lực từ 01.03.2027 — trước ngày này, gắn nhãn là quyền của người dùng chứ không phải nghĩa vụ. Dự án sửa đổi đang được thảo luận — hãy chuẩn bị sẵn cơ chế gắn nhãn.",
+        review: {
+          title: "Art. 20 — review of automated decisions",
+          desc: "People may request review of decisions taken solely on automated processing of their data (credit, scoring, access). Provide the route, criteria and a human reviewer — and document the outcomes.",
         },
-        epr: {
-          title: "EPR — chế độ pháp lý thử nghiệm",
-          desc: "Chế độ thử nghiệm (EPR) cho AI được thiết lập bằng văn bản của Chính phủ. Kiểm tra xem sản phẩm của bạn có thuộc EPR hiện hành nào không và theo dõi các chế độ mới.",
+        train: {
+          title: "Legal basis for AI training",
+          desc: "The ANPD has already restricted AI training on Brazilians' personal data without a valid legal basis (Meta case, 2024). Map your training data, choose the basis and keep records.",
         },
-        training: {
-          title: "Đào tạo nhân viên về làm việc với AI",
-          desc: "Đào tạo nhân viên làm việc với AI là thực hành được khuyến nghị: giảm rủi ro sai sót và rò rỉ, đồng thời giúp đội ngũ sẵn sàng cho việc gắn nhãn nội dung AI.",
+        pl2338: {
+          title: "PL 2338/2023 readiness",
+          desc: "The AI bill (approved by the Senate 10.12.2024) is in the Chamber of Deputies. Its Senate text follows the EU risk logic: bans, high-risk duties, impact assessments and a national system coordinated by the ANPD. Build once — map your EU AI Act work to Brazil.",
+        },
+        anpd: {
+          title: "ANPD enforcement",
+          desc: "Fines up to 2% of revenue capped at BRL 50M per infraction, public warnings, blocking and partial bans. ANPD guidance on AI is the direction of travel.",
         },
       },
       fines: {
-        title: "Rủi ro bị xử phạt",
-        text: "Vi phạm yêu cầu của 152-FZ làm phát sinh trách nhiệm hành chính: phạt vì thiếu sự đồng ý, chính sách không đầy đủ hoặc không thông báo cho Roskomnadzor. Từ 01.03.2027, gắn nhãn nội dung AI trở thành bắt buộc — xây dựng cơ chế gắn nhãn sớm giúp giảm rủi ro bị xử lý.",
+        title: "Enforcement exposure",
+        text: "LGPD sanctions are live: up to 2% of revenue (BRL 50M cap) per violation. The pending AI bill mirrors that scale for AI violations. Documentation is your main defense.",
       },
       note: {
-        title: "Điểm cộng đáng chú ý",
-        text: "Chuẩn bị kỹ cho việc gắn nhãn tạo lợi thế uy tín: minh bạch về việc sử dụng AI làm tăng niềm tin của khách hàng và đối tác.",
+        title: "Watch the Chamber vote",
+        text: "As of late 2026 PL 2338/2023 awaits the rapporteur's report in a special committee. If you sell to Brazil, align your LGPD work with the bill's risk classes now — the overlap with the EU AI Act is large.",
       },
       steps: [
-        "Lập danh mục các hệ thống AI và quy trình xử lý dữ liệu cá nhân.",
-        "Kiểm tra các chế độ pháp lý thử nghiệm (EPR) hiện hành và đánh giá khả năng áp dụng với sản phẩm của bạn.",
-        "Chuẩn bị cơ chế gắn nhãn nội dung AI trước 01.03.2027 (Điều 9, luật 243-FZ).",
-        "Cập nhật chính sách xử lý dữ liệu cá nhân, biểu mẫu đồng ý và thông báo cho Roskomnadzor.",
-        "Triển khai đào tạo nhân viên về làm việc với AI và lưu kết quả.",
+        "Map LGPD legal bases for every AI use, including training data.",
+        "Implement the Art. 20 automated-decision review route with a named human reviewer.",
+        "Refresh privacy notices to cover AI features and profiling.",
+        "Register or confirm the encarregado (DPO) and ANPD contact channels.",
+        "Run the Senate-text risk classification of your AI uses to pre-position for PL 2338/2023.",
       ],
     },
-  },
-};
-
-// ---------------------------------------------------------------------------
-// Русский
-// ---------------------------------------------------------------------------
-
-const ru: Dictionary = {
-  ui: {
-    langLabel: "Язык",
-    free: "Бесплатно",
-    hero: {
-      badge: "Бесплатная самопроверка",
-      title: "Проверьте соответствие требованиям к ИИ за 5 минут",
-      subtitle:
-        "Ответьте на короткую анкету и получите ориентировочную карту ваших обязанностей по EU AI Act, закону Вьетнама об ИИ и PDPL или закону 243-ФЗ — с оценкой риска, сроками и рекомендуемыми шагами.",
-      trust: "Без регистрации. Ваши ответы не покидают браузер.",
-    },
-    steps: {
-      jurisdiction: "Юрисдикция",
-      quiz: "Анкета",
-      result: "Результат",
-    },
-    jurisdictionCards: {
-      eu: {
-        name: "EU AI Act",
-        laws: "Регламент (ЕС) 2024/1689",
-        desc: "Для организаций, которые создают или используют ИИ в ЕС: классы риска, требования прозрачности и штрафы до 7% мирового оборота.",
-        start: "Начать",
-        more: "Подробнее",
-      },
-      vn: {
-        name: "Закон Вьетнама об ИИ + PDPL",
-        laws: "Закон 134/2025/QH15 · PDPL 91/2025/QH15",
-        desc: "Для поставщиков и пользователей ИИ-систем во Вьетнаме: классификация рисков до запуска и правила работы с персональными данными на основе согласия.",
-        start: "Начать",
-        more: "Подробнее",
-      },
-      ru: {
-        name: "Россия, 243-ФЗ",
-        laws: "243-ФЗ · 152-ФЗ",
-        desc: "Для компаний, работающих с ИИ в России: маркировка ИИ-контента с 01.03.2027, экспериментальные правовые режимы и требования 152-ФЗ.",
-        start: "Начать",
-        more: "Подробнее",
-      },
-    },
-    quiz: {
-      progressOf: "Вопрос {n} из {total}",
-      back: "Назад",
-      next: "Далее",
-      seeResults: "Показать результат",
-      selectHint: "Выберите один вариант, чтобы продолжить.",
-    },
-    result: {
-      title: "Ваш профиль соответствия",
-      riskLevelLabel: "Оценка риска",
-      meter: { minimal: "Минимальный", limited: "Ограниченный", high: "Высокий" },
-      obligationsTitle: "Применимые требования",
-      stepsTitle: "Рекомендуемые следующие шаги",
-      chipNow: "Действует сейчас",
-      chipFrom: "С",
-      priorityBadge: "Приоритет",
-      ctaTitle: "Готовы двигаться дальше?",
-      ctaPrimary: "Получить комплект документов — {price}",
-      ctaSecondary: "Обсудить с нами",
-      restart: "Пройти заново",
-      print: "Печать / Сохранить в PDF",
-      tripwire: {
-        badge: "Платное дополнение",
-        title: "Полный персональный отчёт (PDF)",
-        text:
-          "Персональный PDF по вашим ответам: полная карта обязанностей, календарь дедлайнов, привязанный к дате запуска, и готовый план действий для команды. Внутри — купон на полный кит: отчёт фактически окупается.",
-        btn: "Заказать отчёт — {price}",
-      },
-      email: {
-        title: "Прислать этот результат PDF-ом с календарём дедлайнов?",
-        placeholder: "you@company.ru",
-        button: "Отправить мне отчёт + календарь",
-        note:
-          "Только с вашего согласия: ответы остаются в браузере — нам уходит лишь e-mail и уровень риска.",
-        success: "Готово — отчёт придёт на почту в течение ~1 рабочего дня.",
-        fallback: "Удобнее написать напрямую? Пишите нам",
-      },
-      telegram: "Мы ежедневно отслеживаем изменения законов об ИИ — короткий дайджест, без спама:",
-    },
-    telegramLabel: "Telegram-дайджест",
-    footer:
-      "Этот инструмент предоставляет общую информацию и не является юридической консультацией. © 2026 AI Compliance Checker.",
-  },
-
-  quiz: {
-    eu: {
-      questions: {
-        role: {
-          text: "Ваша организация самостоятельно разрабатывает ИИ-системы или в основном покупает и использует/внедряет их?",
-          options: {
-            build: "Мы разрабатываем / предоставляем ИИ-системы",
-            deploy: "Мы покупаем и используем / внедряем их",
-            both: "И то и другое",
-            unsure: RU_OPTS.unsure,
-          },
-        },
-        ml: {
-          text: "Используют ли ваши ИИ-системы машинное обучение или генерацию на основе LLM (например, чат-боты, генераторы контента, генераторы изображений, аналитические/ML-модели)?",
-          options: RU_OPTS,
-        },
-        euUsers: {
-          text: "Взаимодействуют ли с вашими ИИ-системами пользователи или клиенты, находящиеся в ЕС?",
-          options: RU_OPTS,
-        },
-        highRiskArea: {
-          text: "Используется ли ИИ в следующих областях: занятость (скрининг резюме, решения о повышении), образование (оценка знаний, приём), кредитный скоринг или страховое ценообразование, критическая инфраструктура, биометрическая идентификация, поддержка правоохранительных органов, миграция/убежище?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        chatbots: {
-          text: "Работают ли на вашем сайте, в приложениях или мессенджерах чат-боты?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        content: {
-          text: "Публикуете ли вы созданные ИИ изображения, видео, аудио или тексты для публики (маркетинг, соцсети)?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        staffUse: {
-          text: "Используют ли ваши сотрудники ИИ-инструменты (ChatGPT, Copilot и т. п.) в работе?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        gpai: {
-          text: "Интегрируете ли вы сторонние ИИ-модели общего назначения (OpenAI, Google, Anthropic и т. п.)?",
-          options: RU_OPTS,
-        },
-      },
-    },
-    vn: {
-      questions: {
-        role: {
-          text: "Поставляете ли вы ИИ-системы на рынок или разворачиваете ИИ-системы во Вьетнаме (собственные или сторонние)?",
-          options: {
-            provide: "Мы поставляем ИИ-системы на рынок",
-            deploy: "Мы разворачиваем ИИ-системы (свои или сторонние)",
-            both: "И то и другое",
-            no: "Нет / пока нет",
-          },
-        },
-        timing: {
-          text: "Ваши ИИ-системы уже работают до 01.03.2026 или будут запущены после этой даты?",
-          options: {
-            before: "Уже работают до 01.03.2026",
-            after: "Запуск после 01.03.2026",
-          },
-        },
-        content: {
-          text: "Включают ли ваши системы чат-ботов, ИИ-контент, дипфейки или рекомендательные системы?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        sensitiveArea: {
-          text: "Может ли система использоваться в таких областях, как кредитование, занятость, образование, здравоохранение или государственные услуги?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        pdata: {
-          text: "Собираете ли вы персональные данные людей, находящихся во Вьетнаме (клиенты, посетители сайта, пользователи приложения)?",
-          options: RU_OPTS,
-        },
-        sensitive: {
-          text: "Обрабатываете ли вы чувствительные данные (здоровье, биометрия, геолокация, финансовые данные, данные о поведении в интернете)?",
-          options: RU_OPTS,
-        },
-      },
-    },
-    ru: {
-      questions: {
-        use: {
-          text: "Использует ли ваша компания ИИ-системы (чат-боты, генерация контента, ML-аналитика)?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no, plan: RU_OPTS.plan },
-        },
-        aicontent: {
-          text: "Создаёте ли вы ИИ-контент для публикаций, рекламы или документов?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        pdata: {
-          text: "Обрабатываете ли персональные данные клиентов или сотрудников (включая сайты с формами)?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        deploy: {
-          text: "Планируете ли внедрение ИИ в продуктах или сервисах для клиентов?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no },
-        },
-        epr: {
-          text: "Известно ли вам, какие из ваших систем могут попасть в экспериментальный правовой режим (ЭПР)?",
-          options: { yes: RU_OPTS.yes, no: RU_OPTS.no, unknown: RU_OPTS.unknown },
-        },
-      },
-    },
-  },
-
-  results: {
-    eu: {
+    mx: {
       intro:
-        "Исходя из ваших ответов, вот ориентировочная позиция вашей организации по Регламенту (ЕС) 2024/1689 (EU AI Act).",
+        "Based on your answers, here is your indicative position under Mexico's new LFPDPPP (published in the DOF on 20.03.2025, in force from 21.03.2025).",
       verdicts: {
         high: {
-          label: "Вероятно, высокий риск (Приложение III)",
+          label: "High-Risk (LFPDPPP)",
           detail:
-            "Ваше применение ИИ относится к областям высокого риска Приложения III (занятость, образование, кредитование/страхование, критическая инфраструктура, биометрия, правоохранительные органы, миграция). По AI Omnibus (Регламент 2026/1744) требования к системам высокого риска применяются с 02.12.2027 (встроенные системы Приложения I — с 02.08.2028): необходимы управление рисками, управление данными, логирование, человеческий контроль и оценка соответствия.",
+            "You process personal data and run automated processing with legal or significant effects. Data subjects may oppose such processing (Art. 26) — provide a human alternative and document it. The supervisor is the Secretaría Anticorrupción y Buen Gobierno (INAI is dissolved).",
         },
         limited: {
-          label: "Ограниченный риск (требуется прозрачность)",
+          label: "Limited-Risk",
           detail:
-            "Вы взаимодействуете с пользователями через чат-ботов или публикуете ИИ-контент. Применяются требования прозрачности по статье 50: пользователи должны быть уведомлены, что общаются с ИИ, а ИИ-контент должен маркироваться.",
+            "You process personal data or use personal data in AI. The new regime applies: principles, privacy notice, ARCO rights, security measures — and AI training must stay within the notice's purposes.",
         },
         minimal: {
-          label: "Минимальный риск",
+          label: "Minimal Risk",
           detail:
-            "В ваших ответах не выявлено триггеров высокого риска или требований прозрачности. Базовые обязательства всё равно действуют для всех: ИИ-грамотность (ст. 4) и запрет запрещённых практик (ст. 5).",
+            "No data triggers in your answers. Keep a clean inventory and check the new LFPDPPP's secondary rules as they roll out.",
         },
       },
       obligations: {
-        literacy: {
-          title: "Ст. 4 — ИИ-грамотность: обучение сотрудников",
-          desc: "Обучение сотрудников работе с ИИ обязательно и применяется с 02.02.2025 — убедитесь, что все, кто работает с ИИ или контролирует его от вашего имени, обладают необходимыми навыками и пониманием.",
+        lfpdppp: {
+          title: "New LFPDPPP duties",
+          desc: "In force from 21.03.2025: lawfulness, purpose limitation, consent, data quality, security measures and accountability. The 2010 law is abrogated — update your documents to the new wording.",
         },
-        prohibited: {
-          title: "Ст. 5 — Проверка запрещённых практик",
-          desc: "С 02.02.2025 запрещены: социальный скоринг, распознавание эмоций на рабочем месте и в образовании, предиктивная полиция, неселективный сбор изображений лиц, манипулятивный или эксплуатирующий ИИ. Проверьте каждый сценарий использования по этому списку.",
+        adm: {
+          title: "Opposition to automated processing (Art. 26)",
+          desc: "People may oppose automated processing that produces legal effects or significantly affects their interests, rights or freedoms. Offer a manual alternative and record objections.",
         },
-        transparency: {
-          title: "Ст. 50 — Прозрачность чат-ботов и ИИ-контента",
-          desc: "С 02.08.2026: чат-боты должны сообщать пользователям, что они общаются с ИИ; созданные ИИ изображения, видео, аудио и тексты должны маркироваться; дипфейки должны помечаться.",
+        ainotice: {
+          title: "AI training within notice purposes",
+          desc: "Using personal data for AI training or deployment must fit the purposes stated in the privacy notice; a different purpose requires fresh consent. Update notices for AI features.",
         },
-        gpai: {
-          title: "Обязанности провайдеров GPAI",
-          desc: "С 02.08.2025 провайдеры ИИ-моделей общего назначения обязаны вести техническую документацию, политики в сфере авторского права и сводки данных обучения, а также взаимодействовать с последующими пользователями (деплоерами).",
+        arco: {
+          title: "ARCO rights + designated contact",
+          desc: "Access, rectification, cancellation and opposition requests must be answered within the statutory deadlines; appoint the person or department that handles them.",
         },
-      },
-      fines: {
-        title: "Штрафы по EU AI Act",
-        text: "До 35 млн евро или 7% мирового оборота за запрещённые практики; до 15 млн евро или 3% за большинство других нарушений. Для МСП и небольших провайдеров действуют пониженные лимиты.",
-      },
-      note: {
-        title: "Следите за изменениями",
-        text: "AI Omnibus (Регламент 2026/1744) перенёс сроки по системам высокого риска на 02.12.2027 (Приложение III) и 02.08.2028 (Приложение I) и добавил новую запрещённую практику с 02.12.2026. Подпишитесь на обновления, чтобы отслеживать изменения до финализации плана соответствия.",
-      },
-      steps: [
-        "Составьте реестр всех ИИ-систем, которые вы создаёте или используете, и назначьте ответственного за каждую.",
-        "Проверьте каждый сценарий использования по списку запрещённых практик (ст. 5) и зафиксируйте результат проверки.",
-        "Если вы используете чат-ботов или публикуете ИИ-контент, добавьте уведомления об ИИ и маркировку контента (ст. 50).",
-        "Если применимо Приложение III, проведите оценку разрыва с требованиями к системам высокого риска (управление рисками, управление данными, логирование, человеческий контроль, оценка соответствия) до 02.12.2027 — срок перенесён AI Omnibus.",
-        "Проведите обучение сотрудников ИИ-грамотности (ст. 4) и сохраните записи о прохождении.",
-      ],
-    },
-    vn: {
-      intro:
-        "Исходя из ваших ответов, вот ориентировочная позиция по закону Вьетнама об ИИ 134/2025/QH15 (вступил в силу 01.03.2026 — первый комплексный закон об ИИ в Юго-Восточной Азии), PDPL 91/2025/QH15 и закону о цифровых технологиях 71/2025/QH15.",
-      verdicts: {
-        high: {
-          label: "Вероятно, высокий риск",
-          detail:
-            "Ваша система может использоваться в кредитовании, занятости, образовании, здравоохранении или государственных услугах. По закону об ИИ провайдеры и деплоеры обязаны классифицировать систему по уровню риска, уведомить регулятора для среднего и высокого риска и выполнить требования соответствия по закону о цифровых технологиях (DTI) для ИИ высокого риска.",
-        },
-        limited: {
-          label: "Ограниченный риск (требуется прозрачность)",
-          detail:
-            "Ваши системы включают чат-ботов, ИИ-контент, дипфейки или рекомендательные системы. Закон об ИИ требует раскрытия использования чат-ботов и маркировки дипфейков и ИИ-контента.",
-        },
-        minimal: {
-          label: "Минимальный риск",
-          detail:
-            "Триггеров повышенного риска в ваших ответах не выявлено. Базовые обязанности по закону об ИИ всё равно действуют: классификация перед запуском и прозрачность при добавлении чат-ботов или ИИ-контента.",
-        },
-      },
-      obligations: {
-        classifyNew: {
-          title: "Закон об ИИ — классификация по уровню риска до запуска",
-          desc: "По закону об ИИ 134/2025/QH15 (вступил в силу 01.03.2026) провайдеры и деплоеры обязаны классифицировать ИИ-системы по уровню риска до запуска. Системы среднего и высокого риска должны быть уведомлены регулятору.",
-        },
-        classifyExisting: {
-          title: "Закон об ИИ — классифицировать существующие системы до 01.03.2027",
-          desc: "Системы, уже работавшие до 01.03.2026, получают переходный период: завершите классификацию рисков и уведомление регулятора до 01.03.2027.",
-        },
-        transparency: {
-          title: "Закон об ИИ — раскрытие чат-ботов и маркировка контента",
-          desc: "Чат-боты должны сообщать, что пользователь общается с ИИ; дипфейки и ИИ-контент должны маркироваться. Действует сейчас.",
-        },
-        dti: {
-          title: "Закон о цифровых технологиях 71/2025/QH15 — соответствие для ИИ высокого риска",
-          desc: "С 01.01.2026 системы ИИ высокого риска должны соответствовать требованиям закона об индустрии цифровых технологий (DTI).",
-        },
-        pdpl: {
-          title: "PDPL 91/2025/QH15 — согласия, оценки и права субъектов данных",
-          desc: "С 01.01.2026: согласие — основное правовое основание (широкого основания «законный интерес» нет). Требуются оценки воздействия на защиту данных. Субъекты данных имеют 11 прав — подтверждение запроса в течение 2 рабочих дней, содержательный ответ в течение 7-10 рабочих дней. Контроль: Министерство общественной безопасности (A05). Иностранные организации, обрабатывающие данные жителей Вьетнама в значительном объёме, должны назначить локальный контакт.",
-        },
-        sensitive: {
-          title: "PDPL — явное согласие на чувствительные данные",
-          desc: "Чувствительные данные (здоровье, биометрия, геолокация, финансы, поведение в интернете) требуют явного согласия. Decree 356/2025/ND-CP добавляет данные о поведении в интернете, изображения документов, удостоверяющих личность, и учётные данные к чувствительным категориям.",
+        regime: {
+          title: "Sanctions under the new regime",
+          desc: "The Secretaría Anticorrupción y Buen Gobierno enforces: administrative fines up to 320,000 UMA (roughly MX$36M), up to double for sensitive data, plus public warnings.",
         },
       },
       fines: {
-        title: "Контроль и ответственность",
-        text: "За нарушения закона об ИИ и PDPL предусмотрены административные наказания, включая штрафы, приостановку работы систем или сервисов и иные меры. Контроль ведёт Министерство общественной безопасности (A05) совместно с отраслевыми регуляторами.",
+        title: "Enforcement exposure",
+        text: "Fines are counted in UMA (up to 320,000 UMA; sensitive-data violations up to double), with public reprimands. Mexico has no AI-specific law — data rules are the enforcement path.",
       },
       note: {
-        title: "Подзаконные акты",
-        text: "Реализующий декрет 142/2026/NĐ-CP издан 30.04.2026 (в силе с 01.05.2026). Отслеживайте дальнейшие руководства — шаблоны классификации и формы уведомлений могут обновляться. Подпишитесь на обновления.",
+        title: "No AI law — yet",
+        text: "Mexico has no AI statute; the LFPDPPP does not define AI. But automated-decision opposition and purpose limits make data protection the practical AI-compliance layer. Track the law's secondary provisions and the Secretariat's guidelines.",
       },
       steps: [
-        "Классифицируйте каждую ИИ-систему по уровню риска — до запуска для новых, до 01.03.2027 для уже работающих.",
-        "Уведомите регулятора о системах среднего и высокого риска и сохраните запись о классификации.",
-        "Обновите политики и формы согласий, чтобы согласие стало основным правовым основанием по PDPL.",
-        "Подготовьте оценки воздействия и процесс обработки прав субъектов: подтверждение за 2 рабочих дня, ответ за 7-10 рабочих дней.",
-        "При обработке чувствительных данных внедрите явное согласие — включая данные о поведении в интернете, изображения документов и учётные данные.",
-      ],
-    },
-    ru: {
-      intro:
-        "Исходя из ваших ответов, вот ориентировочная позиция вашей компании по Федеральному закону № 243-ФЗ об искусственном интеллекте (принят 26.07.2026) и Федеральному закону № 152-ФЗ о персональных данных.",
-      verdicts: {
-        high: {
-          label: "Вероятно, повышенный риск",
-          detail:
-            "Внедрение ИИ в продукты или сервисы для клиентов в сочетании с обработкой персональных данных означает полный объём требований 152-ФЗ, необходимость проверить применимость ЭПР и подготовить маркировку ИИ-контента к 01.03.2027.",
-        },
-        limited: {
-          label: "Ограниченный риск (требуется прозрачность)",
-          detail:
-            "Вы создаёте ИИ-контент или планируете клиентские ИИ-продукты. Нормы о маркировке ИИ-контента (ст. 9 243-ФЗ) вступают в силу 01.03.2027 — до этой даты маркировка является правом пользователя, а не обязанностью.",
-        },
-        minimal: {
-          label: "Минимальный риск",
-          detail:
-            "Триггеров повышенных требований в ваших ответах не выявлено. Ключевые обязанности связаны с 152-ФЗ при обработке персональных данных; обучение сотрудников работе с ИИ — рекомендуемая практика.",
-        },
-      },
-      obligations: {
-        fz152: {
-          title: "152-ФЗ — персональные данные",
-          desc: "Закон действует в полном объёме: согласия субъектов, уведомление Роскомнадзора (включение в реестр операторов), локализация баз данных граждан РФ, актуальная политика обработки персональных данных.",
-        },
-        marking: {
-          title: "243-ФЗ, ст. 9 — маркировка ИИ-контента",
-          desc: "Нормы о маркировке ИИ-контента вступают в силу 01.03.2027 — до этой даты маркировка является правом пользователя, а не обязанностью. Проект о внесении поправок уже обсуждается — подготовьте механику маркировки заранее.",
-        },
-        epr: {
-          title: "ЭПР — экспериментальные правовые режимы",
-          desc: "ЭПР для ИИ устанавливаются актами Правительства. Проверьте, не попадает ли ваш продукт в действующие ЭПР, и отслеживайте новые режимы.",
-        },
-        training: {
-          title: "Обучение сотрудников работе с ИИ",
-          desc: "Обучение сотрудников работе с ИИ — рекомендуемая практика: снижает риски ошибок и утечек и готовит команду к маркировке ИИ-контента.",
-        },
-      },
-      fines: {
-        title: "Ответственность",
-        text: "Нарушения требований 152-ФЗ влекут административную ответственность: штрафы за отсутствие согласий, дефекты политики и неуведомление Роскомнадзора. С 01.03.2027 маркировка ИИ-контента становится обязательной — заранее выстроенная механика маркировки снизит риск претензий.",
-      },
-      note: {
-        title: "Приятный бонус",
-        text: "Продуманная подготовка к маркировке даёт репутационное преимущество: прозрачность использования ИИ повышает доверие клиентов и партнёров.",
-      },
-      steps: [
-        "Составьте реестр ИИ-систем и процессов обработки персональных данных.",
-        "Проверьте действующие ЭПР и оцените применимость к вашему продукту.",
-        "Подготовьте механику маркировки ИИ-контента до 01.03.2027 (ст. 9 243-ФЗ).",
-        "Обновите политику обработки персональных данных, формы согласий и уведомление Роскомнадзора.",
-        "Запустите обучение сотрудников работе с ИИ и зафиксируйте результаты.",
+        "Refresh the aviso de privacidad to cover AI use and the new law's wording.",
+        "Add the Art. 26 opposition route for automated processing with a manual alternative.",
+        "Map AI training data to notice purposes; get fresh consent where purposes differ.",
+        "Designate the ARCO request handler and check statutory response deadlines.",
+        "Subscribe to updates on the Secretaría's guidelines and secondary provisions.",
       ],
     },
   },

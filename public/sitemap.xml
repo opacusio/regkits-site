@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://regkits.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://regkits.com/ru/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://regkits.com/ru/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://regkits.com/vi/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://regkits.com/ko/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://regkits.com/ja/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -9,7 +9,7 @@
   <url><loc>https://regkits.com/es/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://regkits.com/pt/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://regkits.com/landing/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://regkits.com/landing/ru/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://regkits.com/landing/ru/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://regkits.com/landing/en/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://regkits.com/landing/vi/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://regkits.com/eu-ai-act/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -36,7 +36,48 @@
   <url><loc>https://regkits.com/id/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/es/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/pt/luat-ai-vn/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-    <url><loc>https://regkits.com/pay/ru/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/korea-ai-act/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/en/korea-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ru/korea-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/vi/korea-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ja/korea-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/id/korea-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/es/korea-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/pt/korea-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/japan-ai-act/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/en/japan-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ru/japan-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/vi/japan-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ko/japan-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/id/japan-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/es/japan-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/pt/japan-ai-act/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/uu-pdp/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/en/uu-pdp/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ru/uu-pdp/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/vi/uu-pdp/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ko/uu-pdp/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ja/uu-pdp/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/es/uu-pdp/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/pt/uu-pdp/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/lgpd-brasil/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/en/lgpd-brasil/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ru/lgpd-brasil/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/vi/lgpd-brasil/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ko/lgpd-brasil/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ja/lgpd-brasil/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/id/lgpd-brasil/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/es/lgpd-brasil/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/mexico-datos/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://regkits.com/en/mexico-datos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ru/mexico-datos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/vi/mexico-datos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ko/mexico-datos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/ja/mexico-datos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/id/mexico-datos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/pt/mexico-datos/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://regkits.com/pay/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/pay/ru/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/vn/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/en/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/ko/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
@@ -44,7 +85,6 @@
   <url><loc>https://regkits.com/pay/id/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/es/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/pt/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://regkits.com/pay/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/legal/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://regkits.com/legal/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://regkits.com/legal/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
@@ -54,6 +94,21 @@
   <url><loc>https://regkits.com/legal/vi/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://regkits.com/legal/vi/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://regkits.com/legal/vi/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ko/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ko/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ko/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ja/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ja/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ja/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/id/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/id/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/id/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/es/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/es/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/es/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/pt/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/pt/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/pt/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://regkits.com/tools/policy-generator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/tools/chatbot-disclosure/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/tools/deadline-calculator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>

@@ -53,7 +53,19 @@ export const CONTACT_MAILTO = "mailto:hello@regkits.com";
 export const TELEGRAM_CHANNEL = "https://t.me/regkits";
 export const TELEGRAM_SUPPORT = "https://t.me/regkits";
 
-/** Primary kit checkout per jurisdiction. */
+/**
+ * Primary kit checkout per jurisdiction.
+ *
+ * Payment strategy for the new markets (December 2026):
+ * - Paddle is the merchant of record for every card market: it supports KRW
+ *   (plus Korean local methods KakaoPay / Naver Pay / Payco / Samsung Pay),
+ *   JPY, MXN, BRL (incl. Pix) and charges VAT/GST as MoR — no local entity
+ *   needed. While the Paddle checkout URL is "PENDING" the dedicated pay page
+ *   (mailto order) is used, exactly like the RU/VN pages.
+ * - Indonesia: Paddle has no IDR currency, so checkout stays USD; the pay page
+ *   shows the rupiah equivalent. Local QRIS (Midtrans/Xendit) needs an Indonesian
+ *   legal entity (PT) — a phase-2 option, noted on /pay/id/.
+ */
 export const CHECKOUT: Record<
   Jurisdiction,
   { url: string; price: string }
@@ -61,6 +73,11 @@ export const CHECKOUT: Record<
   eu: { url: "PENDING", price: "$149" }, // Paddle checkout (EU AI Act Kit Core) — while PENDING, mailto invoice (page: /pay/en/)
   vn: { url: "/pay/vn/", price: "₫1,9M" }, // VietQR BIDV (ИП) — dedicated VN payment page
   ru: { url: "/pay/ru/", price: "₽9 900" }, // СБП QR Сбер (ИП Копылов А.П.) — dedicated RU payment page
+  kr: { url: "/pay/ko/", price: "₩199,000" }, // Paddle (KRW + KakaoPay/Naver Pay/Payco) — page: /pay/ko/ while PENDING
+  jp: { url: "/pay/ja/", price: "¥23,000" }, // Paddle (JPY, cards incl. JCB + PayPal) — page: /pay/ja/ while PENDING
+  id: { url: "/pay/id/", price: "$99" }, // Paddle USD (no IDR at Paddle) — page: /pay/id/ while PENDING
+  br: { url: "/pay/pt/", price: "R$549" }, // Paddle (BRL + Pix) — page: /pay/pt/ while PENDING
+  mx: { url: "/pay/es/", price: "MX$2,490" }, // Paddle (MXN + PayPal) — page: /pay/es/ while PENDING
   // YooKassa: как только в личном кабинете ЮKassa появится «ссылка на оплату»
   // (yookassa.ru/...), вставьте её сюда вместо "/pay/ru/" — кнопка на экране
   // результата сама начнёт открывать быстрый чекаут (ссылки начинаются с http
@@ -72,6 +89,27 @@ export const TRIPWIRE: Record<Jurisdiction, { url: string; price: string }> = {
   eu: { url: "PENDING", price: "$24" }, // mailto invoice while Paddle is pending
   vn: { url: "/pay/vn/", price: "₫390K" }, // VietQR BIDV — dedicated VN payment page
   ru: { url: "/pay/ru/", price: "₽1 990" }, // СБП QR Сбер — dedicated RU payment page
+  kr: { url: "/pay/ko/", price: "₩29,000" }, // Paddle KRW — page: /pay/ko/ while PENDING
+  jp: { url: "/pay/ja/", price: "¥3,200" }, // Paddle JPY — page: /pay/ja/ while PENDING
+  id: { url: "/pay/id/", price: "$19" }, // Paddle USD — page: /pay/id/ while PENDING
+  br: { url: "/pay/pt/", price: "R$97" }, // Paddle BRL/Pix — page: /pay/pt/ while PENDING
+  mx: { url: "/pay/es/", price: "MX$390" }, // Paddle MXN — page: /pay/es/ while PENDING
+};
+
+/**
+ * Paddle checkout product map — paste the real checkout URLs here when the
+ * Paddle catalog is approved. Key = jurisdiction, value = checkout URL.
+ * While "PENDING" the per-market pay page (mailto order) is the funnel exit.
+ */
+export const PADDLE_CHECKOUT: Record<Jurisdiction, string> = {
+  eu: "PENDING",
+  vn: "PENDING",
+  ru: "PENDING",
+  kr: "PENDING", // KRW ₩199,000 — local methods: KakaoPay, Naver Pay, Payco, Samsung Pay, Korean cards
+  jp: "PENDING", // JPY ¥23,000 — cards incl. JCB + PayPal
+  id: "PENDING", // USD $99 — cards + PayPal (no IDR at Paddle)
+  br: "PENDING", // BRL R$549 — Pix + cards
+  mx: "PENDING", // MXN MX$2,490 — cards + PayPal
 };
 
 /** Manual-order mailto fallbacks (used while checkout URLs are "PENDING"). */
@@ -79,12 +117,22 @@ export const ORDER_MAILTO: Record<Jurisdiction, string> = {
   eu: "mailto:hello@regkits.com?subject=Order%3A%20EU%20AI%20Act%20Kit%20Core%20%28%24149%29",
   vn: "mailto:hello@regkits.com?subject=VN%20kit%20waitlist%20%28%E2%82%AB1%2C9M%29",
   ru: "mailto:hello@regkits.com?subject=%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%3A%20%D0%BA%D0%B8%D1%82%20%C2%AB243-%D0%A4%D0%97%20%D0%A1%D1%82%D0%B0%D1%80%D1%82%C2%BB%20%289%20900%20%D1%80%D1%83%D0%B1.%29",
+  kr: "mailto:hello@regkits.com?subject=Order%3A%20Korea%20AI%20Kit%20Core%20%28%EC%9B%A9199%2C000%29",
+  jp: "mailto:hello@regkits.com?subject=%E6%B3%A8%E6%96%87%3A%20Japan%20AI%20Kit%20Core%20%28%C2%A523%2C000%29",
+  id: "mailto:hello@regkits.com?subject=Order%3A%20Indonesia%20PDP%20Kit%20%28%2499%29",
+  br: "mailto:hello@regkits.com?subject=Pedido%3A%20Brazil%20LGPD%2BAI%20Kit%20%28R%24549%29",
+  mx: "mailto:hello@regkits.com?subject=Pedido%3A%20Mexico%20Data%2BAI%20Kit%20%28MX%242%2C490%29",
 };
 
 export const TRIPWIRE_MAILTO: Record<Jurisdiction, string> = {
   eu: "mailto:hello@regkits.com?subject=Personal%20report%20order%20%28%2424%29",
   vn: "mailto:hello@regkits.com?subject=B%C3%A1o%20c%C3%A1o%20c%C3%A1%20nh%C3%A2n%20%28390K%20%E2%82%AB%29",
   ru: "mailto:hello@regkits.com?subject=%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%3A%20%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BE%D1%82%D1%87%D1%91%D1%82%20%281%20990%20%D1%80%D1%83%D0%B1.%29",
+  kr: "mailto:hello@regkits.com?subject=%EA%B0%9C%EC%9D%B8%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%A3%BC%EB%AC%B8%20%28%E2%82%A929%2C000%29",
+  jp: "mailto:hello@regkits.com?subject=%E5%80%8B%E5%88%A5%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E6%B3%A8%E6%96%87%20%28%C2%A53%2C200%29",
+  id: "mailto:hello@regkits.com?subject=Personal%20report%20order%20%28%2419%29",
+  br: "mailto:hello@regkits.com?subject=Pedido%3A%20relat%C3%B3rio%20pessoal%20%28R%2497%29",
+  mx: "mailto:hello@regkits.com?subject=Pedido%3A%20reporte%20personal%20%28MX%24390%29",
 };
 
 /**

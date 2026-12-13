@@ -4,8 +4,8 @@ import { useEffect } from "react";
 
 /**
  * /pay/ language gate: send the visitor to the payment page in their language.
- * Landing-first locales (ko/ja/id/es/pt) have no dedicated payment page yet —
- * they land on the English one. The combined page stays reachable via
+ * Every locale now has a dedicated page (ru=СБП, vn=VietQR, ko=KRW via Paddle,
+ * ja=JPY, id=USD, es=MXN, pt=BRL+Pix); the combined page stays reachable via
  * /pay#ru / /pay#vn anchors (older links) — the gate is skipped whenever a
  * hash is present.
  */
@@ -29,9 +29,16 @@ export default function PayGate() {
     } catch {
       /* private mode etc. — stay on the combined page */
     }
-    if (lang === "ru") window.location.replace("/pay/ru/");
-    else if (lang === "vi") window.location.replace("/pay/vn/");
-    else window.location.replace("/pay/en/");
+    const routes: Record<string, string> = {
+      ru: "/pay/ru/",
+      vi: "/pay/vn/",
+      ko: "/pay/ko/",
+      ja: "/pay/ja/",
+      id: "/pay/id/",
+      es: "/pay/es/",
+      pt: "/pay/pt/",
+    };
+    window.location.replace(routes[lang] ?? "/pay/en/");
   }, []);
   return null;
 }

@@ -1,5 +1,5 @@
 /**
- * ID content for all three jurisdiction detail pages. Facts mirror the source
+ * ID content for all eight jurisdiction detail pages. Facts mirror the source
  * pages exactly: same dates, article numbers, fines and prices.
  */
 import type { JurisdictionPageFull, JurisdictionSlug } from "../jurisdiction-urls";
@@ -263,6 +263,436 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
       title: "UU AI Vietnam 134/2025 & PDPL 91/2025: tenggat dan checklist",
       description:
         "Vietnam: UU AI 134/2025/QH15 (berlaku 01.03.2026), PDPL 91/2025/QH15 (01.01.2026), Keputusan 142/2026/NĐ-CP (01.05.2026). Klasifikasi risiko, transparansi chatbot, pelabelan konten AI, persetujuan PDPL — checklist bahasa Indonesia.",
+    },
+  },
+
+  "korea-ai-act": {
+    data: {
+      badge: "Diperbarui: Desember 2026 · AI Basic Act (Law No. 20676) + PIPA",
+      title: "AI Basic Act Korea: yang harus dilakukan penyedia dan pengguna sejak 22.01.2026",
+      subtitle:
+        "Peta Framework Act on the Development of AI and the Establishment of a Trust Base Korea dalam bahasa Indonesia — transparansi untuk AI generatif, kewajiban berdampak tinggi, aturan agen domestik, dan denda hingga KRW 30 juta — dengan templat siap pakai yang bisa Anda isi dalam satu malam.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Tanggal kunci",
+          bullets: [
+            "21.01.2025 — AI Basic Act (Law No. 20676) diundangkan.",
+            "22.01.2026 — undang-undang berlaku, bersama Peraturan Pelaksanaannya: kewajiban transparansi untuk AI generatif dan berdampak tinggi, penilaian mandiri berdampak tinggi, ambang batas agen domestik.",
+            "31.12.2025 — Peraturan Pelaksana diadopsi, melengkapi daftar berdampak tinggi dan ambang batasnya.",
+            "Januari 2027 — masa tenggang satu tahun berakhir: denda administratif (hingga KRW 30 juta) mulai diberlakukan.",
+          ],
+        },
+        {
+          h2: "Yang harus dilakukan sekarang",
+          bullets: [
+            "Daftarkan sistem dan layanan AI yang Anda sediakan untuk atau berdampak pada pengguna di Korea — undang-undang ini berlaku ekstrateritorial untuk AI yang digunakan dari luar Korea.",
+            "Periksa setiap kasus penggunaan terhadap area berdampak tinggi (layanan kesehatan, energi, transportasi, rekrutmen, analisis biometrik, dan lainnya yang disebutkan dalam peraturan pelaksana) dan simpan catatan penilaian mandirinya.",
+            "Tambahkan pemberitahuan penggunaan AI di muka dan label konten buatan AI pada fitur generatif Anda (Art. 31).",
+            "Jika Anda tidak memiliki kantor di Korea, periksa ambang batas agen domestik: pendapatan di atas KRW 1 triliun, pendapatan layanan AI di atas KRW 10 miliar, atau lebih dari 1 juta pengguna harian rata-rata di Korea.",
+            "Jika Anda melatih model dengan 10^26 FLOPs atau lebih, siapkan rencana manajemen risiko yang mungkin diminta MSIT.",
+          ],
+        },
+        {
+          h2: "Tanggung jawab hukum",
+          paragraphs: [
+            "Denda administratif mencapai KRW 30 juta karena gagal memberi tahu pengguna tentang penggunaan AI, tidak menunjuk agen domestik, mengabaikan perintah koreksi, atau menolak pemeriksaan. Denda diberlakukan setelah masa tenggang satu tahun — mulai Januari 2027. Tidak ada denda berbasis omzet sebesar skala UE, tetapi penegakan publik terhadap layanan asing justru merupakan skenario reputasi yang harus dihindari.",
+          ],
+        },
+        {
+          h2: "Cara RegKit membantu",
+          paragraphs: [
+            "Korea AI Kit Core (₩199,000) adalah paket dokumen layanan mandiri: lembar kerja penilaian mandiri berdampak tinggi, paket pemberitahuan penggunaan AI di muka, panduan pelabelan konten AI, checklist dan register agen domestik, plus pemetaan PIPA untuk fitur AI. Word/PDF + Excel, penyelesaian 2–4 jam, lisensi satu perusahaan.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apakah AI Basic Act berlaku untuk perusahaan di luar Korea?",
+          a: "Ya. Undang-undang ini mencakup operator bisnis AI yang sistemnya memengaruhi pengguna atau pasar di Korea, bahkan ketika dioperasikan dari luar negeri. Bisnis asing yang melampaui ambang batas pendapatan/pengguna wajib menunjuk agen domestik Korea.",
+        },
+        {
+          q: "Apa saja yang termasuk AI berdampak tinggi?",
+          a: "AI yang secara signifikan memengaruhi kehidupan, keselamatan, atau hak fundamental manusia — peraturan pelaksana menyebutkan area seperti layanan kesehatan, energi, transportasi, rekrutmen, dan analisis biometrik. Anda melakukan penilaian mandiri sebelum penerapan dan dapat meminta MSIT untuk menilai.",
+        },
+        {
+          q: "Apakah saya wajib melabeli konten buatan AI?",
+          a: "Operator AI generatif wajib mengidentifikasi konten buatan AI, dan pemberitahuan yang jelas diperlukan ketika suara, gambar, atau video buatan AI sulit dibedakan dari buatan manusia. Ini sejajar dengan kewajiban transparansi EU AI Act Art. 50.",
+        },
+        {
+          q: "Berapa dendanya?",
+          a: "Hingga KRW 30 juta per pelanggaran untuk ketiadaan pemberitahuan pengguna, ketiadaan agen domestik, perintah koreksi yang diabaikan, atau pemeriksaan yang ditolak — diberlakukan setelah masa tenggang satu tahun (mulai Januari 2027).",
+        },
+        {
+          q: "Apakah saya butuh pengacara?",
+          a: "Untuk fitur generatif tipikal — tidak: kewajibannya adalah pemberitahuan, pelabelan, dan penilaian mandiri, semuanya dapat dikerjakan dengan templat. Pengacara masuk akal untuk penerapan berdampak tinggi (rekrutmen, layanan kesehatan, keuangan) dan untuk meninjau penunjukan agen domestik.",
+        },
+      ],
+      cta: {
+        title: "Siap untuk Korea dalam satu malam",
+        text: "Jalankan pemeriksa gratis lebih dulu — lihat kewajiban Anda berdasarkan AI Basic Act dipetakan ke tanggal. Lalu ambil kitnya: isi templat mengikuti instruksi.",
+        primaryLabel: "Korea AI Kit Core — ₩199,000",
+        primaryHref: "/pay/ko/",
+        checkerLabel: "Pemeriksaan gratis",
+        telegramNote: "Kami melacak perubahan hukum AI setiap hari —",
+        telegramLabel: "Sorotan Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("korea-ai-act", "id"),
+        { href: "/tools/ai-label", label: "Generator label konten AI" },
+        { href: "/tools/chatbot-disclosure", label: "Generator pengungkapan chatbot" },
+      ],
+      disclaimer:
+        "Halaman ini memberikan informasi umum, bukan nasihat hukum. Tanggal dan persyaratan berlaku per Desember 2026; verifikasi rumusan terkini undang-undang, Peraturan Pelaksana, dan pedoman MSIT sebelum mengambil keputusan.",
+    },
+    meta: {
+      title: "AI Basic Act Korea: kewajiban sejak 22.01.2026 — checklist untuk penyedia",
+      description:
+        "AI Basic Act Korea (Law No. 20676) berlaku sejak 22.01.2026: transparansi untuk AI generatif, penilaian mandiri berdampak tinggi, ambang batas agen domestik, denda hingga KRW 30 juta. Templat dan checklist bahasa Indonesia.",
+    },
+  },
+
+  "japan-ai-act": {
+    data: {
+      badge: "Diperbarui: Desember 2026 · AI Promotion Act (Act No. 74 of 2025) + APPI",
+      title: "AI Promotion Act dan APPI Jepang: peta ringan untuk produk Anda",
+      subtitle:
+        "Jepang mengatur AI dengan ringan: AI Promotion Act (Act No. 74 of 2025, berlaku efektif 04.06.2025) tidak mengatur denda dan meminta bisnis bekerja sama dengan langkah pemerintah — sementara APPI mengatur data pribadi dalam AI. Berikut yang perlu didokumentasikan dan dipantau.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Tanggal kunci",
+          bullets: [
+            "28.05.2025 — AI Promotion Act (Act No. 74 of 2025) disahkan Diet (parlemen Jepang).",
+            "04.06.2025 — sebagian besar ketentuan berlaku: AI Strategy Headquarters di Kabinet, kewajiban bisnis bekerja sama dengan langkah pemerintah.",
+            "2025–2026 — AI Guidelines for Business menjadi acuan tata kelola lintas sektor pemerintah; Basic AI Plan sedang difinalisasi.",
+            "Selalu — APPI berlaku sepenuhnya untuk pemrosesan data pribadi oleh AI: batasan tujuan, pelaporan pelanggaran kepada PPC, hak pengungkapan.",
+          ],
+        },
+        {
+          h2: "Yang harus dilakukan sekarang",
+          bullets: [
+            "Simpan inventaris AI beserta penanggung jawabnya — lapisan dasar untuk setiap kerangka kerja Jepang.",
+            "Perbarui kebijakan privasi dan pemberitahuan Anda untuk mencakup pemrosesan data pribadi oleh AI (APPI): tujuan, transfer ke pihak ketiga, hak pengungkapan/koreksi.",
+            "Terapkan penilaian mandiri AI Guidelines for Business dan simpan catatannya — inilah acuan yang dilihat regulator dan pengadilan.",
+            "Tambahkan pengungkapan AI yang lunak dan label konten untuk fitur generatif.",
+            "Pantau Basic AI Plan dan panduan PPC; segarkan kebijakan Anda saat keduanya berubah.",
+          ],
+        },
+        {
+          h2: "Tanggung jawab hukum",
+          paragraphs: [
+            "AI Promotion Act tidak membebankan sanksi; penegakannya bersifat kooperatif — tetapi penamaan publik dimungkinkan untuk pelanggaran hak yang signifikan, dan di Jepang publisitas sendiri merupakan risiko bisnis. APPI memiliki gigi yang nyata: perintah PPC, penegakan yang dipublikasikan, dan tanggung jawab pidana untuk pencurian atau penyalahgunaan basis data. Lapisan kepatuhan praktis untuk AI di Jepang adalah perlindungan data ditambah tata kelola soft law yang terdokumentasi.",
+          ],
+        },
+        {
+          h2: "Cara RegKit membantu",
+          paragraphs: [
+            "Japan AI Kit Core (¥23,000) adalah paket dokumen layanan mandiri: kebijakan penggunaan AI yang selaras dengan AI Guidelines for Business, templat pemberitahuan dan pengungkapan APPI untuk fitur AI, checklist keputusan otomatis, dan pelacak pemantauan untuk Basic AI Plan. Word/PDF + Excel, penyelesaian 2–4 jam, lisensi satu perusahaan.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apakah AI Promotion Act membebankan kewajiban pada bisnis saya?",
+          a: "Tidak ada kewajiban yang keras: bisnis diminta melakukan upaya wajar untuk bekerja sama dengan langkah-langkah pemerintah. Tidak ada sanksi — tetapi pemerintah dapat menyelidiki pelanggaran hak yang signifikan dan meresponsnya, termasuk dengan memublikasikan kasus.",
+        },
+        {
+          q: "Jadi, apakah Jepang aman untuk produk AI?",
+          a: "Jepang berorientasi inovasi, tetapi APPI berlaku sepenuhnya untuk AI: tujuan yang sah, pemberitahuan, pelaporan pelanggaran kepada PPC, hak pengungkapan dan koreksi, serta penanganan keputusan otomatis dengan cermat. Sebagian besar risiko penegakan di Jepang adalah risiko perlindungan data.",
+        },
+        {
+          q: "Apa itu AI Guidelines for Business?",
+          a: "Panduan soft law lintas sektor pemerintah untuk mengembangkan dan menggunakan AI: tata kelola, penilaian risiko, dan praktik transparansi. Bersifat sukarela — tetapi inilah acuan yang dilihat semua orang di Jepang, dan mengadopsinya adalah dokumentasi yang murah.",
+        },
+        {
+          q: "Apakah saya perlu melabeli konten buatan AI di Jepang?",
+          a: "Belum berdasarkan undang-undang saat ini. AI Guidelines for Business merekomendasikan transparansi tentang penggunaan AI dan pelabelan bila memungkinkan — kami merekomendasikan mengikuti keduanya untuk pengguna di Jepang; keduanya menjadi dasar penegakan lunak di masa depan.",
+        },
+        {
+          q: "Apa saja yang harus saya pantau?",
+          a: "Basic AI Plan, pembaruan AI Guidelines for Business, dan panduan PPC tentang layanan LLM dan AI. RegKit Monitor memantau ketiganya untuk Anda.",
+        },
+      ],
+      cta: {
+        title: "Bangun lapisan tata kelola Jepang Anda malam ini",
+        text: "Jalankan pemeriksa gratis lebih dulu — lihat di mana APPI dan kerangka lunak menyentuh produk Anda. Lalu ambil kitnya: isi templat mengikuti instruksi.",
+        primaryLabel: "Japan AI Kit Core — ¥23,000",
+        primaryHref: "/pay/ja/",
+        checkerLabel: "Pemeriksaan gratis",
+        telegramNote: "Kami melacak perubahan hukum AI setiap hari —",
+        telegramLabel: "Sorotan Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("japan-ai-act", "id"),
+        { href: "/tools/chatbot-disclosure", label: "Generator pengungkapan chatbot" },
+        { href: "/tools/deadline-calculator", label: "Kalkulator tenggat" },
+      ],
+      disclaimer:
+        "Halaman ini memberikan informasi umum, bukan nasihat hukum. Tanggal dan persyaratan berlaku per Desember 2026; verifikasi teks terkini Act No. 74 of 2025, APPI, dan pedoman sebelum mengambil keputusan.",
+    },
+    meta: {
+      title: "AI Promotion Act Jepang (Act No. 74 of 2025) + APPI: apa yang harus didokumentasikan",
+      description:
+        "AI Promotion Act Jepang (berlaku efektif 04.06.2025) tidak mengatur sanksi — kerja sama lebih dulu. APPI berlaku untuk data pribadi dalam AI. AI Guidelines for Business, Basic AI Plan, panduan PPC: checklist dan templat bahasa Indonesia.",
+    },
+  },
+
+  "uu-pdp": {
+    data: {
+      badge: "Diperbarui: Desember 2026 · PDP Law 27/2022 + GR 33/2026",
+      title: "UU PDP Indonesia dan GR 33/2026: yang harus dilakukan penyedia sekarang",
+      subtitle:
+        "Peta kewajiban perlindungan data pribadi Indonesia dalam bahasa Indonesia — berlaku sejak 17.10.2024, dirinci oleh GR 33/2026 mulai 16.01.2027 — ditambah registrasi PSE dan aturan etika AI yang bersifat sukarela. Tanggal, denda, dan templat siap pakai.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Tanggal kunci",
+          bullets: [
+            "17.10.2024 — UU PDP (Law 27/2022) berlaku sepenuhnya setelah transisi dua tahun: dasar hukum, pemberitahuan, hak, keamanan, notifikasi pelanggaran.",
+            "16.07.2026 — Peraturan Pemerintah No. 33 Tahun 2026 (peraturan pelaksana) diundangkan.",
+            "16.01.2027 — GR 33/2026 berlaku efektif: aturan rinci tentang dasar hukum, DPIA, DPO, transfer, dan sanksi (denda hingga 2% dari pendapatan tahunan, dihitung dari gross receipts).",
+            "Selalu — kewajiban notifikasi pelanggaran 72 jam berjalan sejak pelanggaran dipastikan terjadi, bahkan untuk satu orang terdampak.",
+          ],
+        },
+        {
+          h2: "Yang harus dilakukan sekarang",
+          bullets: [
+            "Petakan data pribadi yang Anda proses tentang orang-orang di Indonesia dan dasar hukum Anda — UU PDP berlaku ekstrateritorial untuk pemrosesan dengan akibat hukum di Indonesia.",
+            "Verifikasi registrasi PSE untuk setiap sistem elektronik yang melayani Indonesia (situs web, aplikasi, API) — ketidakpatuhan ditegakkan dengan pemblokiran.",
+            "Tambahkan jalur penolakan keputusan otomatis: subjek data dapat menolak keputusan yang dibuat sepenuhnya secara otomatis, termasuk profiling (Art. 10).",
+            "Siapkan templat notifikasi pelanggaran 72 jam dan daftar kontak sebelum Anda membutuhkannya.",
+            "Susun draf DPIA dan tunjuk atau tinjau DPO — GR 33/2026 secara eksplisit menyebut AI dan machine learning sebagai \"teknologi baru\" untuk penilaian dampak.",
+          ],
+        },
+        {
+          h2: "Tanggung jawab hukum",
+          paragraphs: [
+            "Denda administratif mencapai 2% dari pendapatan tahunan, ditambah teguran, penghentian sementara, dan perintah penghapusan; tanggung jawab pidana ada untuk pengungkapan melawan hukum dan pencurian data. Indonesia belum memiliki undang-undang AI yang mengikat — Surat Edaran Komdigi SE 9/2023 menetapkan prinsip etika AI yang bersifat sukarela. Tetapi penegakan PDP beralih ke otoritas pengawas yang baru, dan risiko terbesar bagi produk kecil adalah permintaan hak yang ditangani buruk atau notifikasi pelanggaran yang terlambat.",
+          ],
+        },
+        {
+          h2: "Cara RegKit membantu",
+          paragraphs: [
+            "Indonesia PDP Kit ($99) adalah paket dokumen layanan mandiri: register kepatuhan PDP, templat pemberitahuan privasi dan dasar hukum, proses penolakan keputusan otomatis Art. 10, paket notifikasi pelanggaran 72 jam, lembar kerja DPIA dan DPO, serta checklist registrasi PSE. Word/PDF + Excel, penyelesaian 2–4 jam, lisensi satu perusahaan.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apakah UU PDP berlaku untuk perusahaan di luar Indonesia?",
+          a: "Ya — berlaku ekstrateritorial: mencakup pemrosesan di luar Indonesia yang menimbulkan akibat hukum di Indonesia. GR 33/2026 mengonfirmasi lingkup yang sama.",
+        },
+        {
+          q: "Apa itu registrasi PSE dan mengapa penting?",
+          a: "Penyedia sistem elektronik yang melayani Indonesia wajib mendaftar sebagai PSE berdasarkan kerangka GR 71/2019. Indonesia menegakkannya dengan memblokir layanan yang tidak terdaftar — periksa status Anda sebelum hal lain.",
+        },
+        {
+          q: "Apa yang berubah dengan GR 33/2026?",
+          a: "Peraturan pelaksana (diundangkan 16.07.2026, berlaku efektif 16.01.2027) merinci dasar hukum, kewajiban DPIA dan DPO, mekanisme transfer, aturan pelanggaran 72 jam, dan perhitungan denda — pendapatan berarti gross receipts, dan batasnya tetap 2% per tahun.",
+        },
+        {
+          q: "Apakah saya boleh menggunakan AI pada data pribadi di Indonesia?",
+          a: "Ya, dengan aturan UU PDP: dasar hukum yang sah, transparansi, dan hak subjek data untuk menolak keputusan yang sepenuhnya otomatis dengan dampak signifikan (Art. 10). GR 33/2026 memperlakukan AI sebagai \"teknologi baru\" yang relevan untuk penilaian dampak. Surat edaran etika SE 9/2023 bersifat sukarela.",
+        },
+        {
+          q: "Berapa dendanya?",
+          a: "Denda administratif hingga 2% dari pendapatan tahunan, ditambah teguran, penghentian sementara, dan perintah penghapusan; tanggung jawab pidana untuk pengungkapan melawan hukum dan pencurian data. Penegakan beralih ke otoritas pengawas yang baru.",
+        },
+      ],
+      cta: {
+        title: "Siapkan kepatuhan PDP sebelum GR 33/2026",
+        text: "Jalankan pemeriksa gratis lebih dulu — lihat kewajiban PDP Anda dipetakan ke tanggal. Lalu ambil kitnya: isi templat mengikuti instruksi.",
+        primaryLabel: "Indonesia PDP Kit — $99",
+        primaryHref: "/pay/id/",
+        checkerLabel: "Pemeriksaan gratis",
+        telegramNote: "Kami melacak perubahan hukum AI setiap hari —",
+        telegramLabel: "Sorotan Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("uu-pdp", "id"),
+        { href: "/tools/ai-label", label: "Generator label konten AI" },
+        { href: "/tools/deadline-calculator", label: "Kalkulator tenggat" },
+      ],
+      disclaimer:
+        "Halaman ini memberikan informasi umum, bukan nasihat hukum. Tanggal dan persyaratan berlaku per Desember 2026; verifikasi rumusan terkini Law 27/2022 dan GR 33/2026 sebelum mengambil keputusan.",
+    },
+    meta: {
+      title: "UU PDP Indonesia 27/2022 & GR 33/2026: kewajiban, registrasi PSE, denda",
+      description:
+        "UU PDP berlaku sejak 17.10.2024; GR 33/2026 berlaku efektif 16.01.2027 (DPIA, DPO, transfer, denda 2%); registrasi PSE; penolakan keputusan otomatis Art. 10; notifikasi pelanggaran 72 jam. Checklist bahasa Indonesia.",
+    },
+  },
+
+  "lgpd-brasil": {
+    data: {
+      badge: "Diperbarui: Desember 2026 · LGPD (Lei 13.709/2018) + PL 2338/2023",
+      title: "Brasil untuk produk AI: kewajiban LGPD hari ini, PL 2338/2023 esok",
+      subtitle:
+        "Peta Brasil dalam bahasa Indonesia: LGPD ditegakkan oleh ANPD dengan denda hingga 2% dari pendapatan (batas BRL 50 juta) — termasuk pelatihan AI dengan data pribadi — dan RUU AI PL 2338/2023 menambahkan lapisan berbasis risiko. Bangun sekali, tutup keduanya.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Tanggal kunci",
+          bullets: [
+            "01.08.2021 — sanksi ANPD berdasarkan LGPD sudah berlaku: denda hingga 2% dari pendapatan dengan batas BRL 50 juta per pelanggaran.",
+            "10.12.2024 — Senat menyetujui RUU AI PL 2338/2023 (berbasis risiko, SIA dikoordinasikan ANPD).",
+            "2026 — PL 2338/2023 berada di Chamber of Deputies: per November 2026 menunggu laporan pembahas di komite khusus. Belum menjadi undang-undang.",
+            "2024 — ANPD sudah membatasi pelatihan AI Meta dengan data pribadi warga Brasil: aturan data berlaku untuk AI hari ini.",
+          ],
+        },
+        {
+          h2: "Yang harus dilakukan sekarang",
+          bullets: [
+            "Petakan dasar hukum LGPD untuk setiap penggunaan AI, termasuk data pelatihan — dokumentasi adalah pertahanan utama Anda.",
+            "Terapkan jalur Art. 20: orang dapat meminta peninjauan atas keputusan yang diambil sepenuhnya berdasarkan pemrosesan otomatis (kredit, skoring, akses). Sediakan kriteria dan peninjau manusia.",
+            "Segarkan pemberitahuan privasi untuk mencakup fitur AI dan profiling.",
+            "Daftarkan atau konfirmasi encarregado (DPO) dan kanal kontak ANPD.",
+            "Jalankan klasifikasi risiko versi teks Senat untuk penggunaan AI Anda sebagai persiapan menghadapi PL 2338/2023 — logikanya mencerminkan EU AI Act, sehingga satu program dapat menutup keduanya.",
+          ],
+        },
+        {
+          h2: "Tanggung jawab hukum",
+          paragraphs: [
+            "Sanksi LGPD sudah berlaku: denda hingga 2% dari pendapatan (batas BRL 50 juta) per pelanggaran, teguran publik, pemblokiran, dan larangan parsial. RUU AI yang masih dibahas meniru skala tersebut untuk pelanggaran AI. Penegakan punya contoh nyata: perintah preventif ANPD tahun 2024 terhadap pelatihan AI Meta menunjukkan bahwa pelatihan AI diperlakukan sebagai pemrosesan data pribadi.",
+          ],
+        },
+        {
+          h2: "Cara RegKit membantu",
+          paragraphs: [
+            "Brazil LGPD+AI Kit (R$549) adalah paket dokumen layanan mandiri: peta dasar hukum LGPD untuk AI, proses peninjauan keputusan otomatis Art. 20, templat pemberitahuan privasi dan encarregado, lembar kerja dasar hukum data pelatihan, dan checklist kesiapan PL 2338/2023 yang dipetakan ke teks Senat. Word/PDF + Excel, penyelesaian 2–4 jam, lisensi satu perusahaan.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apakah Brasil memiliki undang-undang AI?",
+          a: "Belum. PL 2338/2023 disetujui Senat pada 10.12.2024 dan masih berada di Chamber of Deputies — per November 2026 menunggu laporan pembahas. Sampai diundangkan, LGPD adalah lapisan yang mengikat untuk AI yang memproses data pribadi.",
+        },
+        {
+          q: "Apa yang disyaratkan LGPD untuk AI saat ini?",
+          a: "Dasar hukum untuk setiap pemrosesan (termasuk data pelatihan), transparansi, hak subjek data, dan hak Art. 20 untuk meminta peninjauan atas keputusan yang sepenuhnya otomatis. ANPD menegakkan dengan denda hingga 2% dari pendapatan (batas BRL 50 juta).",
+        },
+        {
+          q: "Apakah saya bisa melatih model dengan data pribadi warga Brasil?",
+          a: "Hanya dengan dasar hukum yang sah dan kepatuhan yang terdokumentasi. Pada 2024, ANPD membatasi penggunaan data warga Brasil oleh Meta untuk pelatihan AI dengan alasan persis ini. Petakan data Anda, pilih dasarnya, simpan catatan.",
+        },
+        {
+          q: "Apa yang akan diubah PL 2338/2023?",
+          a: "Teks Senat melarang penggunaan berisiko berlebihan, menambahkan kewajiban untuk AI berisiko tinggi (penilaian dampak, tata kelola, pengawasan manusia), menciptakan sistem nasional (SIA) yang dikoordinasikan ANPD, dan menetapkan sanksi hingga BRL 50 juta / 2% dari omzet. Logika risikonya sangat dekat dengan EU AI Act.",
+        },
+        {
+          q: "Apakah saya butuh pengacara?",
+          a: "Untuk SaaS tipikal — tidak: kewajiban LGPD adalah proses dan dokumen, dapat dikerjakan dengan templat. Pengacara masuk akal untuk skoring kredit/ketenagakerjaan, data sensitif, dan saat PL 2338/2023 diundangkan.",
+        },
+      ],
+      cta: {
+        title: "Tutup kepatuhan Brasil dalam satu malam",
+        text: "Jalankan pemeriksa gratis lebih dulu — lihat kewajiban LGPD Anda dan paparan PL 2338/2023. Lalu ambil kitnya: isi templat mengikuti instruksi.",
+        primaryLabel: "Brazil LGPD+AI Kit — R$549",
+        primaryHref: "/pay/pt/",
+        checkerLabel: "Pemeriksaan gratis",
+        telegramNote: "Kami melacak perubahan hukum AI setiap hari —",
+        telegramLabel: "Sorotan Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("lgpd-brasil", "id"),
+        { href: "/tools/deadline-calculator", label: "Kalkulator tenggat" },
+        { href: "/tools/chatbot-disclosure", label: "Generator pengungkapan chatbot" },
+      ],
+      disclaimer:
+        "Halaman ini memberikan informasi umum, bukan nasihat hukum. Tanggal dan persyaratan berlaku per Desember 2026; verifikasi rumusan LGPD terkini dan status PL 2338/2023 sebelum mengambil keputusan.",
+    },
+    meta: {
+      title: "LGPD Brasil untuk AI + status PL 2338/2023: checklist untuk penyedia",
+      description:
+        "Brasil: LGPD ditegakkan ANPD (denda hingga 2%, batas BRL 50 juta), peninjauan keputusan otomatis Art. 20, dasar hukum pelatihan AI; PL 2338/2023 di Chamber. Checklist dan templat bahasa Indonesia.",
+    },
+  },
+
+  "mexico-datos": {
+    data: {
+      badge: "Diperbarui: Desember 2026 · LFPDPPP baru (DOF 20.03.2025)",
+      title: "Rezim perlindungan data baru Meksiko: yang harus dilakukan produk AI",
+      subtitle:
+        "Peta LFPDPPP baru Meksiko dalam bahasa Indonesia — berlaku sejak 21.03.2025, dengan pengawasan yang berpindah dari INAI yang dibubarkan ke Secretaría Anticorrupción y Buen Gobierno dan denda hingga 320.000 UMA — ditambah artinya bagi pelatihan AI dan keputusan otomatis.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Tanggal kunci",
+          bullets: [
+            "20.03.2025 — Ley Federal de Protección de Datos Personales en Posesión de Sujetos Privados (LFPDPPP) baru diterbitkan di DOF.",
+            "21.03.2025 — rezim baru berlaku, menggantikan undang-undang 2010; INAI dibubarkan dan pengawasan berpindah ke Secretaría Anticorrupción y Buen Gobierno.",
+            "Selalu — hak ARCO (akses, rectifikasi, pembatalan, penolakan) dan hak untuk menolak pemrosesan otomatis dengan efek hukum atau dampak signifikan (Art. 26).",
+            "Belum ada undang-undang AI — Meksiko tidak memiliki undang-undang spesifik AI; LFPDPPP tidak mendefinisikan AI. Aturan data adalah lapisan kepatuhan AI yang praktis.",
+          ],
+        },
+        {
+          h2: "Yang harus dilakukan sekarang",
+          bullets: [
+            "Segarkan aviso de privacidad Anda dengan rumusan undang-undang baru dan cakupkan penggunaan data pribadi oleh AI.",
+            "Tambahkan jalur penolakan Art. 26: orang dapat menolak pemrosesan otomatis yang menimbulkan efek hukum atau berdampak signifikan bagi mereka — tawarkan alternatif manual.",
+            "Pertahankan pelatihan AI dalam tujuan yang tercantum di pemberitahuan privasi; tujuan yang berbeda memerlukan persetujuan baru.",
+            "Tunjuk orang atau departemen yang menangani permintaan ARCO dan periksa tenggat jawaban menurut undang-undang.",
+            "Petakan langkah keamanan dan catatan akuntabilitas — rezim baru mempertahankan prinsip-prinsip (keabsahan, pembatasan tujuan, loyalitas, kualitas, proporsionalitas) dan menambah ketegasan penegakan.",
+          ],
+        },
+        {
+          h2: "Tanggung jawab hukum",
+          paragraphs: [
+            "Denda administratif mencapai 320.000 UMA (sekitar MX$36 juta) dan hingga dua kali lipat untuk pelanggaran yang melibatkan data sensitif, ditambah teguran publik. Meksiko tidak memiliki undang-undang spesifik AI — tetapi penolakan keputusan otomatis dan batasan tujuan menjadikan perlindungan data sebagai jalur penegakan untuk produk AI.",
+          ],
+        },
+        {
+          h2: "Cara RegKit membantu",
+          paragraphs: [
+            "Mexico Data+AI Kit (MX$2,490) adalah paket dokumen layanan mandiri: templat pemberitahuan privasi yang selaras dengan LFPDPPP baru, proses penolakan pemrosesan otomatis Art. 26, addendum persetujuan tujuan AI, templat permintaan ARCO, dan checklist langkah keamanan. Word/PDF + Excel, penyelesaian 2–4 jam, lisensi satu perusahaan.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apa yang berubah di Meksiko pada 2025?",
+          a: "LFPDPPP baru (DOF 20.03.2025, berlaku sejak 21.03.2025) menggantikan undang-undang 2010, INAI dibubarkan (reformasi konstitusi Desember 2024), dan pengawasan berpindah ke Secretaría Anticorrupción y Buen Gobierno. Sanksi dihitung dalam UMA alih-alih upah minimum.",
+        },
+        {
+          q: "Apakah Meksiko mengatur AI?",
+          a: "Tidak melalui undang-undang khusus — tidak ada undang-undang AI dan LFPDPPP tidak mendefinisikan AI. Tetapi Art. 26 undang-undang baru (penolakan terhadap pemrosesan otomatis dengan efek hukum atau dampak signifikan) dan batasan tujuan mencakup produk AI dalam praktik.",
+        },
+        {
+          q: "Apakah saya bisa melatih AI dengan data pribadi di Meksiko?",
+          a: "Ya, jika penggunaannya sesuai tujuan yang tercantum di pemberitahuan privasi; tujuan yang berbeda memerlukan persetujuan baru kecuali ada pengecualian menurut undang-undang. Dokumentasikan dasarnya dan jaga pemberitahuan tetap mutakhir.",
+        },
+        {
+          q: "Berapa dendanya?",
+          a: "Hingga 320.000 UMA (sekitar MX$36 juta), hingga dua kali lipat untuk pelanggaran data sensitif, ditambah teguran publik — ditegakkan oleh Secretaría Anticorrupción y Buen Gobierno.",
+        },
+        {
+          q: "Apakah saya butuh pengacara?",
+          a: "Untuk produk tipikal — tidak: kewajibannya adalah pemberitahuan, proses, dan catatan, dapat dikerjakan dengan templat. Pengacara masuk akal untuk data sensitif dalam skala besar dan aturan sektoral (keuangan, kesehatan).",
+        },
+      ],
+      cta: {
+        title: "Siap untuk Meksiko dalam satu malam",
+        text: "Jalankan pemeriksa gratis lebih dulu — lihat kewajiban LFPDPPP Anda dipetakan ke jawaban Anda. Lalu ambil kitnya: isi templat mengikuti instruksi.",
+        primaryLabel: "Mexico Data+AI Kit — MX$2,490",
+        primaryHref: "/pay/es/",
+        checkerLabel: "Pemeriksaan gratis",
+        telegramNote: "Kami melacak perubahan hukum AI setiap hari —",
+        telegramLabel: "Sorotan Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("mexico-datos", "id"),
+        { href: "/tools/chatbot-disclosure", label: "Generator pengungkapan chatbot" },
+        { href: "/tools/deadline-calculator", label: "Kalkulator tenggat" },
+      ],
+      disclaimer:
+        "Halaman ini memberikan informasi umum, bukan nasihat hukum. Tanggal dan persyaratan berlaku per Desember 2026; verifikasi rumusan terkini LFPDPPP baru sebelum mengambil keputusan.",
+    },
+    meta: {
+      title: "LFPDPPP Meksiko 2025: rezim data baru — kewajiban AI, ARCO, denda",
+      description:
+        "LFPDPPP baru Meksiko berlaku sejak 21.03.2025: INAI dibubarkan, Secretaría Anticorrupción menegakkan, denda hingga 320.000 UMA, penolakan pemrosesan otomatis Art. 26, pelatihan AI dalam batas tujuan pemberitahuan. Checklist bahasa Indonesia.",
     },
   },
 };

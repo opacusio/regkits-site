@@ -8,8 +8,14 @@
  */
 
 import type { LegalDoc, LegalLang } from "./types";
+import { DOCS_KO } from "./docs/ko";
+import { DOCS_JA } from "./docs/ja";
+import { DOCS_ID } from "./docs/id";
+import { DOCS_ES } from "./docs/es";
+import { DOCS_PT } from "./docs/pt";
 
-export const PRIVACY: Record<LegalLang, LegalDoc> = {
+
+const PRIVACY_BASE: Record<"en" | "ru" | "vi", LegalDoc> = {
   en: {
     title: "Privacy policy",
     updated: "Draft v1.0 · December 2026",
@@ -59,7 +65,7 @@ export const PRIVACY: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "Русская версия: /legal/ru/privacy/ · Tiếng Việt: /legal/vi/privacy/ · Contact: hello@regkits.com.",
+    note: "English version: /legal/privacy/ · Русская версия: /legal/ru/privacy/ · Tiếng Việt: /legal/vi/privacy/ · 한국어: /legal/ko/privacy/ · 日本語: /legal/ja/privacy/ · Bahasa Indonesia: /legal/id/privacy/ · Español: /legal/es/privacy/ · Português: /legal/pt/privacy/ · Contact: hello@regkits.com.",
   },
   ru: {
     title: "Политика обработки персональных данных",
@@ -110,7 +116,7 @@ export const PRIVACY: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "English version: /legal/privacy/ · Tiếng Việt: /legal/vi/privacy/ · Контакт: hello@regkits.com.",
+    note: "English version: /legal/privacy/ · 한국어: /legal/ko/privacy/ · 日本語: /legal/ja/privacy/ · Bahasa Indonesia: /legal/id/privacy/ · Español: /legal/es/privacy/ · Português: /legal/pt/privacy/ · Tiếng Việt: /legal/vi/privacy/ · Контакт: hello@regkits.com.",
   },
   vi: {
     title: "Chính sách bảo vệ dữ liệu cá nhân",
@@ -161,6 +167,16 @@ export const PRIVACY: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "English version: /legal/privacy/ · Русская версия: /legal/ru/privacy/ · Liên hệ: hello@regkits.com.",
+    note: "English version: /legal/privacy/ · Русская версия: /legal/ru/privacy/ · Tiếng Việt: /legal/vi/privacy/ · 한국어: /legal/ko/privacy/ · 日本語: /legal/ja/privacy/ · Bahasa Indonesia: /legal/id/privacy/ · Español: /legal/es/privacy/ · Português: /legal/pt/privacy/ · Liên hệ: hello@regkits.com.",
   },
+};
+
+/** Full eight-language privacy record (en/ru/vi inline + translated bundles). */
+export const PRIVACY: Record<LegalLang, LegalDoc> = {
+  ...PRIVACY_BASE,
+  ko: DOCS_KO.privacy,
+  ja: DOCS_JA.privacy,
+  id: DOCS_ID.privacy,
+  es: DOCS_ES.privacy,
+  pt: DOCS_PT.privacy,
 };

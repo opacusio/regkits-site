@@ -3,6 +3,7 @@ import { Info, Mail, QrCode, Send, ShieldCheck } from "lucide-react";
 import type { ReactNode } from "react";
 import { CONTACT_MAILTO, TELEGRAM_CHANNEL } from "@/config";
 import { PAY_GLOBAL, type PayGlobalCopy } from "@/components/pay/globalContent";
+import { PAY_MARKETS } from "@/components/pay/marketContent";
 import type { Lang } from "@/types";
 
 export const MAIL = "hello@regkits.com";
@@ -314,17 +315,51 @@ export function PayGlobalSection({ lang }: { lang: Lang }) {
   );
 }
 
+/**
+ * Per-market payment section for the five NEW kit markets (ko/ja/id/es/pt):
+ * payment methods, how-to steps and prices. Copy comes from
+ * marketContent.ts (per-language files), rails from Paddle (merchant of
+ * record) while the direct checkout URL is PENDING.
+ */
+export function PayMarketSection({ lang }: { lang: "ko" | "ja" | "id" | "es" | "pt" }) {
+  const c = PAY_MARKETS[lang];
+  return (
+    <section id={lang} className="mt-10 scroll-mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-6 shadow-sm sm:p-8">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-xl font-bold text-navy-900 sm:text-2xl">{c.marketHeading}</h2>
+        <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
+          {c.marketChip}
+        </span>
+      </div>
+      <h3 className="mt-6 text-base font-bold text-navy-900">{c.methodsHeading}</h3>
+      <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+        {c.methods.map((m) => (
+          <li key={m.name} className="rounded-xl border border-slate-200 bg-white p-4">
+            <p className="text-sm font-semibold text-navy-900">{m.name}</p>
+            <p className="mt-1 text-xs leading-relaxed text-slate-500">{m.note}</p>
+          </li>
+        ))}
+      </ul>
+      <h3 className="mt-6 text-base font-bold text-navy-900">{c.stepsHeading}</h3>
+      <Steps items={c.steps} />
+      <h3 className="mt-6 text-base font-bold text-navy-900">{c.pricesHeading}</h3>
+      <PriceTable rows={c.prices} />
+      <p className="mt-4 text-xs leading-relaxed text-slate-500">{c.note}</p>
+    </section>
+  );
+}
+
 /** Small cross-links between the per-locale payment pages. */
 export function PayCrossLinks({ current }: { current: string }) {
   const links: Array<[string, string, boolean]> = [
     ["Россия (СБП)", "/pay/ru/", current === "ru"],
     ["Việt Nam (VietQR)", "/pay/vn/", current === "vn"],
     ["English", "/pay/en/", current === "en"],
-    ["한국어", "/pay/ko/", current === "ko"],
-    ["日本語", "/pay/ja/", current === "ja"],
+    ["한국어 (₩)", "/pay/ko/", current === "ko"],
+    ["日本語 (¥)", "/pay/ja/", current === "ja"],
     ["Bahasa Indonesia", "/pay/id/", current === "id"],
-    ["Español", "/pay/es/", current === "es"],
-    ["Português", "/pay/pt/", current === "pt"],
+    ["Español (MX$)", "/pay/es/", current === "es"],
+    ["Português (R$)", "/pay/pt/", current === "pt"],
     ["Все способы", "/pay/", current === "all"],
   ];
   return (

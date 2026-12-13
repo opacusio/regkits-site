@@ -6,8 +6,14 @@
  */
 
 import type { LegalDoc, LegalLang } from "./types";
+import { DOCS_KO } from "./docs/ko";
+import { DOCS_JA } from "./docs/ja";
+import { DOCS_ID } from "./docs/id";
+import { DOCS_ES } from "./docs/es";
+import { DOCS_PT } from "./docs/pt";
 
-export const REFUND: Record<LegalLang, LegalDoc> = {
+
+const REFUND_BASE: Record<"en" | "ru" | "vi", LegalDoc> = {
   en: {
     title: "Refund policy",
     updated: "Draft v1.0 · December 2026",
@@ -44,7 +50,7 @@ export const REFUND: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "Русская версия: /legal/ru/refund/ · Tiếng Việt: /legal/vi/refund/ · Contact: hello@regkits.com · Telegram @regkits.",
+    note: "English version: /legal/refund/ · Русская версия: /legal/ru/refund/ · Tiếng Việt: /legal/vi/refund/ · 한국어: /legal/ko/refund/ · 日本語: /legal/ja/refund/ · Bahasa Indonesia: /legal/id/refund/ · Español: /legal/es/refund/ · Português: /legal/pt/refund/ · Contact: hello@regkits.com · Telegram @regkits.",
   },
   ru: {
     title: "Политика возврата",
@@ -82,7 +88,7 @@ export const REFUND: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "English version: /legal/refund/ · Tiếng Việt: /legal/vi/refund/ · Контакты: hello@regkits.com · Telegram @regkits.",
+    note: "English version: /legal/refund/ · 한국어: /legal/ko/refund/ · 日本語: /legal/ja/refund/ · Bahasa Indonesia: /legal/id/refund/ · Español: /legal/es/refund/ · Português: /legal/pt/refund/ · Tiếng Việt: /legal/vi/refund/ · Контакты: hello@regkits.com · Telegram @regkits.",
   },
   vi: {
     title: "Chính sách hoàn tiền",
@@ -120,6 +126,16 @@ export const REFUND: Record<LegalLang, LegalDoc> = {
         ],
       },
     ],
-    note: "English version: /legal/refund/ · Русская версия: /legal/ru/refund/ · Liên hệ: hello@regkits.com · Telegram @regkits.",
+    note: "English version: /legal/refund/ · Русская версия: /legal/ru/refund/ · Tiếng Việt: /legal/vi/refund/ · 한국어: /legal/ko/refund/ · 日本語: /legal/ja/refund/ · Bahasa Indonesia: /legal/id/refund/ · Español: /legal/es/refund/ · Português: /legal/pt/refund/ · Liên hệ: hello@regkits.com · Telegram @regkits.",
   },
+};
+
+/** Full eight-language refund record (en/ru/vi inline + translated bundles). */
+export const REFUND: Record<LegalLang, LegalDoc> = {
+  ...REFUND_BASE,
+  ko: DOCS_KO.refund,
+  ja: DOCS_JA.refund,
+  id: DOCS_ID.refund,
+  es: DOCS_ES.refund,
+  pt: DOCS_PT.refund,
 };

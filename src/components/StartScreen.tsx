@@ -13,7 +13,16 @@ interface StartScreenProps {
   onStart: (jurisdiction: Jurisdiction) => void;
 }
 
-const JURISDICTIONS: Jurisdiction[] = ["eu", "vn", "ru"];
+const JURISDICTIONS: Jurisdiction[] = [
+  "eu",
+  "vn",
+  "ru",
+  "kr",
+  "jp",
+  "id",
+  "br",
+  "mx",
+];
 
 export default function StartScreen({ t, lang, onStart }: StartScreenProps) {
   return (
@@ -34,7 +43,7 @@ export default function StartScreen({ t, lang, onStart }: StartScreenProps) {
         </p>
       </div>
 
-      <div className="mt-10 grid gap-5 sm:mt-12 md:grid-cols-3 md:gap-6">
+      <div className="mt-10 grid gap-5 sm:mt-12 sm:grid-cols-2 md:grid-cols-4 md:gap-6">
         {JURISDICTIONS.map((j) => {
           const card = t.ui.jurisdictionCards[j];
           return (

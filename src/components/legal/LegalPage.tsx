@@ -18,11 +18,45 @@ const LEGAL_LINKS: Record<LegalLang, Array<["terms" | "privacy" | "refund", stri
     ["privacy", "Quyền riêng tư"],
     ["refund", "Hoàn tiền"],
   ],
+  ko: [
+    ["terms", "이용약관"],
+    ["privacy", "개인정보"],
+    ["refund", "환불"],
+  ],
+  ja: [
+    ["terms", "利用規約"],
+    ["privacy", "プライバシー"],
+    ["refund", "返金"],
+  ],
+  id: [
+    ["terms", "Ketentuan"],
+    ["privacy", "Privasi"],
+    ["refund", "Pengembalian"],
+  ],
+  es: [
+    ["terms", "Términos"],
+    ["privacy", "Privacidad"],
+    ["refund", "Reembolsos"],
+  ],
+  pt: [
+    ["terms", "Termos"],
+    ["privacy", "Privacidade"],
+    ["refund", "Reembolso"],
+  ],
 };
 
-const LANG_PREFIX: Record<LegalLang, string> = { en: "/legal", ru: "/legal/ru", vi: "/legal/vi" };
+const LANG_PREFIX: Record<LegalLang, string> = {
+  en: "/legal",
+  ru: "/legal/ru",
+  vi: "/legal/vi",
+  ko: "/legal/ko",
+  ja: "/legal/ja",
+  id: "/legal/id",
+  es: "/legal/es",
+  pt: "/legal/pt",
+};
 
-/** Shared chrome for the three legal documents in three languages. */
+/** Shared chrome for the three legal documents in eight languages. */
 export function LegalPage({
   doc,
   lang,

@@ -2,9 +2,10 @@ import type { Metadata, Viewport } from "next";
 import { ANALYTICS, SITE_NAME, SITE_URL, SITE_VERIFICATION } from "@/config";
 import "./globals.css";
 
-const SEO_TITLE = "AI Compliance Checker — EU AI Act, Vietnam AI Law & Russia 243-FZ";
+const SEO_TITLE =
+  "AI Compliance Checker — EU AI Act, Korea, Japan, Vietnam, Indonesia, Brazil, Mexico & Russia";
 const SEO_DESCRIPTION =
-  "Free trilingual self-check for AI compliance: answer a short questionnaire and get an indicative risk verdict, applicable obligations and deadlines under the EU AI Act, Vietnam's AI Law and PDPL, and Russia's 243-FZ.";
+  "Free multilingual self-check for AI compliance: answer a short questionnaire and get an indicative risk verdict, applicable obligations and deadlines under the EU AI Act, Korea's AI Basic Act, Japan's AI Promotion Act, Vietnam's AI Law and PDPL, Indonesia's PDP Law, Brazil's LGPD, Mexico's LFPDPPP or Russia's 243-FZ.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -15,9 +16,14 @@ export const metadata: Metadata = {
     "AI compliance checker",
     "EU AI Act",
     "Regulation (EU) 2024/1689",
+    "Korea AI Basic Act",
+    "Japan AI Promotion Act",
     "Vietnam AI Law",
     "Law 134/2025/QH15",
     "Vietnam PDPL",
+    "Indonesia PDP Law",
+    "Brazil LGPD",
+    "Mexico LFPDPPP",
     "Russia 243-FZ",
     "152-FZ",
     "AI compliance self-assessment",
@@ -32,7 +38,7 @@ export const metadata: Metadata = {
     description: SEO_DESCRIPTION,
     url: SITE_URL,
     locale: "en_GB",
-    alternateLocale: ["vi_VN", "ru_RU"],
+    alternateLocale: ["vi_VN", "ru_RU", "ko_KR", "ja_JP", "id_ID", "es_MX", "pt_BR"],
     images: [{ url: "/og/og-default.png", width: 1200, height: 630, alt: SITE_NAME }],
   },
   twitter: {

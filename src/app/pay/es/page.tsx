@@ -1,18 +1,13 @@
 import { HREFLANG_PAY, SITE_NAME, SITE_URL } from "@/config";
 import type { Metadata } from "next";
-import {
-  PayGlobalSection,
-  PayShell,
-  PayCrossLinks,
-} from "@/components/pay/Sections";
+import { PayShell, PayMarketSection, PayCrossLinks } from "@/components/pay/Sections";
+import { PAY_MARKETS } from "@/components/pay/marketContent";
 
-const SEO_TITLE = "Pago y entrega — RegKit (Global: factura por correo)";
-const SEO_DESCRIPTION =
-  "Pago de los kits RegKit: solicite la factura por correo electrónico (pago con tarjeta Paddle en conexión). Archivos entregados en un día laborable. Código promocional FIRST10 — 20% de descuento para los diez primeros compradores.";
+const c = PAY_MARKETS.es;
 
 export const metadata: Metadata = {
-  title: SEO_TITLE,
-  description: SEO_DESCRIPTION,
+  title: c.title,
+  description: c.description,
   alternates: {
     canonical: "/pay/es/",
     languages: HREFLANG_PAY,
@@ -20,31 +15,29 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: SEO_TITLE,
-    description: SEO_DESCRIPTION,
+    title: c.title,
+    description: c.description,
     url: `${SITE_URL}/pay/es/`,
-    locale: "es_ES",
+    locale: "es_MX",
   },
 };
 
 export default function PayEsPage() {
   return (
     <PayShell
-      badge="Pago — Global"
-      title="Pago y entrega — RegKit"
-      contactLabel="Dudas sobre el pago:"
+      badge={c.badge}
+      title={c.heading}
+      contactLabel={c.contactLabel}
       homeHref="/es/"
       intro={
         <>
-          Paga una única factura — sin intermediarios, sin suscripciones, sin cargos
-          automáticos. Los archivos llegan por correo electrónico en un día laborable. El
-          código promocional <span className="font-bold text-navy-900">FIRST10</span> aplica
-          un 20% de descuento a los diez primeros compradores: solo indíquelo en su correo
-          de pedido.
+          {c.introBefore}
+          <span className="font-bold text-navy-900">FIRST10</span>
+          {c.introAfter}
         </>
       }
     >
-      <PayGlobalSection lang="es" />
+      <PayMarketSection lang="es" />
       <PayCrossLinks current="es" />
     </PayShell>
   );
