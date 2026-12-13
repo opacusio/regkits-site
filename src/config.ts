@@ -30,11 +30,16 @@ export const HREFLANG_HOME = {
   "x-default": "/",
 } as const;
 
-/** hreflang cluster for the payment pages (three payment routes). */
+/** hreflang cluster for the payment pages (per-locale payment routes). */
 export const HREFLANG_PAY = {
   en: "/pay/en/",
   ru: "/pay/ru/",
   vi: "/pay/vn/",
+  ko: "/pay/ko/",
+  ja: "/pay/ja/",
+  id: "/pay/id/",
+  es: "/pay/es/",
+  pt: "/pay/pt/",
   "x-default": "/pay/",
 } as const;
 

@@ -2,6 +2,14 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "regkits-site",
   "compatibility_date": "2026-12-08",
+  // Кастомные домены объявлены в конфиге: каждый `wrangler deploy` (включая
+  // автосборку из main) проверяет и при необходимости пересоздаёт привязку
+  // домена и DNS-записи. Без этого удаление воркера в дашборде сносит и DNS,
+  // а повторная загрузка сайта привязку не восстанавливает.
+  "routes": [
+    { "pattern": "regkits.com", "custom_domain": true },
+    { "pattern": "www.regkits.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"

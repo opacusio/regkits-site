@@ -1,9 +1,15 @@
 /**
- * Hand-rolled i18n: one dictionary object per language (English, Tiếng Việt, Русский).
- * All UI text lives here — quiz questions, option labels, obligations, verdicts,
- * fines, next steps and chrome text. The default language is English.
+ * Hand-rolled i18n: one dictionary object per language. en/ru/vi are hand-written
+ * here; ko/ja/id/es/pt live in src/i18n-dicts/*.ts (full dictionaries translated
+ * from the EN source). All UI text lives here — quiz questions, option labels,
+ * obligations, verdicts, fines, next steps and chrome text. Default: English.
  */
 import type { Dictionary, Lang } from "@/types";
+import { ko } from "@/i18n-dicts/ko";
+import { ja } from "@/i18n-dicts/ja";
+import { id } from "@/i18n-dicts/id";
+import { es } from "@/i18n-dicts/es";
+import { pt } from "@/i18n-dicts/pt";
 
 // ---------------------------------------------------------------------------
 // Shared option labels, reused across questions of one language.
@@ -1122,19 +1128,18 @@ const ru: Dictionary = {
 // ---------------------------------------------------------------------------
 
 /**
- * en/ru/vi have hand-written dictionaries. ko/ja/id/es/pt are landing-first
- * locales: the localized landing content lives in src/content/why-risks*.ts,
- * while the checker UI below it falls back to the English dictionary.
+ * Every supported language ships a full dictionary: no EN fallback remains.
+ * Landing content (why/risks/coverage) lives in src/content/why-risks*.ts.
  */
 export const DICTIONARIES: Record<Lang, Dictionary> = {
   en,
   vi,
   ru,
-  ko: en,
-  ja: en,
-  id: en,
-  es: en,
-  pt: en,
+  ko,
+  ja,
+  id,
+  es,
+  pt,
 };
 
 export const LANGS: readonly Lang[] = ["en", "vi", "ru", "ko", "ja", "id", "es", "pt"];

@@ -18,7 +18,21 @@
     <url><loc>https://regkits.com/pay/ru/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/vn/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/en/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/pay/ko/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/pay/ja/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/pay/id/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/pay/es/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/pay/pt/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://regkits.com/pay/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://regkits.com/legal/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ru/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ru/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/ru/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/vi/terms/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/vi/privacy/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://regkits.com/legal/vi/refund/</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://regkits.com/tools/policy-generator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/tools/chatbot-disclosure/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://regkits.com/tools/deadline-calculator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>

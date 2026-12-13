@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Info, Mail, QrCode, Send, ShieldCheck } from "lucide-react";
 import type { ReactNode } from "react";
 import { CONTACT_MAILTO, TELEGRAM_CHANNEL } from "@/config";
+import { PAY_GLOBAL, type PayGlobalCopy } from "@/components/pay/globalContent";
+import type { Lang } from "@/types";
 
 export const MAIL = "hello@regkits.com";
 
@@ -155,18 +157,42 @@ export function PayShell({
 }
 
 function PayDisclaimer({ homeHref = "/" }: { homeHref?: string }) {
+  const legal = [
+    ["Terms", "/legal/terms/"],
+    ["Privacy", "/legal/privacy/"],
+    ["Refund", "/legal/refund/"],
+    ["Оферта", "/legal/ru/terms/"],
+    ["Политика ПДн", "/legal/ru/privacy/"],
+    ["Возврат", "/legal/ru/refund/"],
+    ["Điều khoản", "/legal/vi/terms/"],
+    ["Quyền riêng tư", "/legal/vi/privacy/"],
+    ["Hoàn tiền", "/legal/vi/refund/"],
+  ] as const;
   return (
-    <p className="mt-8 flex items-start gap-2 text-xs leading-relaxed text-slate-500">
-      <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-      <span>
-        Материалы RegKit являются информационными и не являются юридической консультацией.
-        Лицензия: использование в рамках одной компании. · RegKit materials are informational
-        and do not constitute legal advice.{" "}
-        <Link href={homeHref} className="font-semibold text-navy-900 underline decoration-slate-300 underline-offset-4">
-          ← AI Compliance Checker
-        </Link>
-      </span>
-    </p>
+    <div className="mt-8 space-y-3">
+      <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">
+        <span className="font-semibold text-slate-600">Legal:</span>
+        {legal.map(([label, href], i) => (
+          <span key={href}>
+            {i > 0 && <span className="mr-2 text-slate-300">·</span>}
+            <a href={href} className="font-semibold text-navy-900 underline decoration-slate-300 underline-offset-2">
+              {label}
+            </a>
+          </span>
+        ))}
+      </p>
+      <p className="flex items-start gap-2 text-xs leading-relaxed text-slate-500">
+        <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+        <span>
+          Материалы RegKit являются информационными и не являются юридической консультацией.
+          Лицензия: использование в рамках одной компании. · RegKit materials are informational
+          and do not constitute legal advice.{" "}
+          <Link href={homeHref} className="font-semibold text-navy-900 underline decoration-slate-300 underline-offset-4">
+            ← AI Compliance Checker
+          </Link>
+        </span>
+      </p>
+    </div>
   );
 }
 
@@ -251,27 +277,25 @@ export function PayVnSection() {
 
 /** International — invoice / card checkout (EN). */
 export function PayEnSection() {
+  return <PayGlobalSection lang="en" />;
+}
+
+/** Localized global payment section (invoice flow) — ko/ja/id/es/pt/en. */
+export function PayGlobalSection({ lang }: { lang: Lang }) {
+  const c: PayGlobalCopy = PAY_GLOBAL[lang as keyof typeof PAY_GLOBAL];
+  const orderHref =
+    "mailto:hello@regkits.com?subject=Order%3A%20EU%20AI%20Act%20Kit%20Core%20%28%24149%29";
   return (
-    <section id="en" className="mt-10 scroll-mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-      <h2 className="text-xl font-bold text-navy-900 sm:text-2xl">
-        International — EU AI Act Kit Core ($149, EN)
-      </h2>
-      <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600">
-        International card checkout (Gumroad / Paddle) is being connected. To order the kit
-        right now, email{" "}
-        <a href="mailto:hello@regkits.com?subject=Order%3A%20EU%20AI%20Act%20Kit%20Core%20%28%24149%29" className="font-semibold text-navy-900 underline decoration-slate-300 underline-offset-4">
-          {MAIL}
-        </a>{" "}
-        — we will reply with an invoice and delivery options. Agency License, Art.&nbsp;4
-        Literacy Pack and RegKit Monitor: same address, terms in one reply.
-      </p>
+    <section id={lang} className="mt-10 scroll-mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <h2 className="text-xl font-bold text-navy-900 sm:text-2xl">{c.sectionHeading}</h2>
+      <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600">{c.sectionBody}</p>
       <div className="mt-5 flex flex-col gap-3 sm:flex-row">
         <a
-          href="mailto:hello@regkits.com?subject=Order%3A%20EU%20AI%20Act%20Kit%20Core%20%28%24149%29"
+          href={orderHref}
           className="inline-flex items-center justify-center gap-2 rounded-xl bg-navy-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-navy-700"
         >
           <Mail className="h-4 w-4" aria-hidden="true" />
-          Order by email
+          {c.orderButton}
         </a>
         <a
           href={TELEGRAM_CHANNEL}
@@ -280,20 +304,28 @@ export function PayEnSection() {
           className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50"
         >
           <Send className="h-4 w-4" aria-hidden="true" />
-          Ask on Telegram
+          {c.telegramButton}
         </a>
       </div>
+      <h3 className="mt-6 text-base font-bold text-navy-900">{c.pricesHeading}</h3>
+      <PriceTable rows={c.prices} />
+      <p className="mt-4 text-xs leading-relaxed text-slate-500">{c.note}</p>
     </section>
   );
 }
 
 /** Small cross-links between the per-locale payment pages. */
-export function PayCrossLinks({ current }: { current: "ru" | "vn" | "en" }) {
+export function PayCrossLinks({ current }: { current: string }) {
   const links: Array<[string, string, boolean]> = [
     ["Россия (СБП)", "/pay/ru/", current === "ru"],
     ["Việt Nam (VietQR)", "/pay/vn/", current === "vn"],
-    ["International (EN)", "/pay/en/", current === "en"],
-    ["Все способы", "/pay/", false],
+    ["English", "/pay/en/", current === "en"],
+    ["한국어", "/pay/ko/", current === "ko"],
+    ["日本語", "/pay/ja/", current === "ja"],
+    ["Bahasa Indonesia", "/pay/id/", current === "id"],
+    ["Español", "/pay/es/", current === "es"],
+    ["Português", "/pay/pt/", current === "pt"],
+    ["Все способы", "/pay/", current === "all"],
   ];
   return (
     <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500">

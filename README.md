@@ -1,10 +1,15 @@
 # AI Compliance Checker
 
-Trilingual (English / Tieng Viet / Russian) lead-magnet web app for a compliance-product
+Eight-language (English / Русский / Tiếng Việt / 한국어 / 日本語 / Bahasa Indonesia / Español / Português) lead-magnet web app for a compliance-product
 business. Visitors pick a jurisdiction (EU AI Act, Vietnam AI Law + PDPL, or Russia 243-FZ),
 answer a short questionnaire and receive an indicative risk verdict, a list of applicable
 obligations with effective-date chips, a fines warning, recommended next steps and calls to
 action for the paid compliance kit.
+
+Every locale ships a full dictionary (quiz + results + chrome) — no English fallback remains.
+Legal pages (/legal/terms, /legal/privacy, /legal/refund) exist in the three payment locales
+(en, ru, vi) and are linked from every payment page. Payment pages exist per locale:
+/pay/ru/ (СБП), /pay/vn/ (VietQR), /pay/en|ko|ja|id|es|pt/ (global invoice flow).
 
 Pure client-side logic: no database, no API keys, no backend calls. Next.js 16 (App Router)
 + Tailwind CSS 4, TypeScript, npm.
@@ -68,14 +73,18 @@ old and new code.
 
 The export ships these pages (each with its own canonical + hreflang cluster):
 
-- `/` — AI Compliance Checker (EN default), `/ru` — Russian, `/vi` — Vietnamese;
+- `/` — AI Compliance Checker (EN default), plus per-locale routes `/ru`, `/vi`, `/ko`,
+  `/ja`, `/id`, `/es`, `/pt` — all fully localized (quiz included);
   the header switcher navigates between the locale URLs;
 - `/landing` — the RegKit sales page with the in-page RU/EN/VN switcher (legacy
   anchors like `/landing#pricing-en` still work), plus per-language variants
   `/landing/ru/`, `/landing/en/`, `/landing/vi/` generated at build time by
   `scripts/build-landing-variants.mjs` (the master stays the single source of truth);
-- `/pay` — payment and delivery (RU: Sber SBP QR + ИП requisites, VN: VietQR BIDV,
-  EN: e-mail invoice);
+- `/pay` — payment and delivery overview; per-locale pages `/pay/ru/` (RU: Sber SBP QR +
+  ИП requisites), `/pay/vn/` (VN: VietQR BIDV) and `/pay/en/`, `/pay/ko/`, `/pay/ja/`,
+  `/pay/id/`, `/pay/es/`, `/pay/pt/` (global invoice flow, localized);
+- `/legal/terms/`, `/legal/privacy/`, `/legal/refund/` — legal documents (en, ru, vi
+  variants under `/legal/ru/…` and `/legal/vi/…`), draft v1.0, linked from payment pages;
 - `/243-fz`, `/eu-ai-act`, `/luat-ai-vn` — jurisdiction deep-dives;
 - `/tools/deadline-calculator`, `/tools/ai-label`, `/tools/chatbot-disclosure`,
   `/tools/policy-generator` — free generators (the last one is the RU 152-FZ
@@ -117,9 +126,10 @@ src/
     layout.tsx        SEO metadata (title, description, OG, robots), root shell
     page.tsx          Single route: renders the checker app
     globals.css       Tailwind theme (navy/amber palette), scrollbars, print styles
-  config.ts           SITE_NAME, PRODUCT_LINKS (result-screen CTA), CONTACT_MAILTO, SITE_URL
+  config.ts           SITE_NAME, SITE_URL, HREFLANG_*, CHECKOUT/TRIPWIRE/ORDER_MAILTO, FORM_ENDPOINT
   types.ts            Shared types (Lang, Jurisdiction, QuizDef, QuizOutcome, Dictionary)
-  i18n.ts             Hand-rolled trilingual dictionary (EN default / VI / RU)
+  i18n.ts             Dictionary registry; en/ru/vi hand-written
+  i18n-dicts/         Full dictionaries for ko/ja/id/es/pt (translated from EN, type-checked)
   quiz/
     eu.ts  vn.ts  ru.ts   One data-driven QUIZ definition per jurisdiction + result logic
     index.ts              QUIZZES registry
