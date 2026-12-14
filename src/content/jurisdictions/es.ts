@@ -197,7 +197,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
           h2: "Fechas clave",
           bullets: [
             "01.09.2026 — las normas marco de la 243-FZ están en vigor: el enfoque hacia los sistemas de IA, el registro y los requisitos básicos.",
-            "01.03.2027 — marcado obligatorio del contenido de IA (art. 9 de la 243-FZ). Hasta esa fecha el marcado es un derecho del usuario; después, una obligación del titular del servicio y del sitio.",
+            "01.03.2027 — entran en vigor las reglas de marcado del art. 9 de la 243-FZ: las plataformas con más de 500.000 usuarios diarios de Rusia deberán ofrecer la posibilidad de marcar contenido de IA, mientras que el marcado sigue siendo un derecho del usuario. El marcado obligatorio para desarrolladores de grandes modelos fundacionales solo aplica si se aprueba el proyecto de ley n.º 131978-8.",
             "Vigente ya, sin plazo — la capa de la 152-FZ: política de tratamiento de datos personales, formularios de consentimiento, notificación a Roskomnadzor para los operadores y localización de las bases de datos de ciudadanos rusos.",
             "Las normas de desarrollo (plantillas de clasificación, formularios de notificación) llegan por etapas — siga las actualizaciones para no tener que rehacer el trabajo.",
           ],
@@ -231,7 +231,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
         },
         {
           q: "¿Tengo que marcar el contenido de IA ya?",
-          a: "Hasta el 01.03.2027 el marcado es un derecho del usuario, no una obligación del titular. Pero construya la mecánica con tiempo: después del 01.03.2027 la ausencia de marcado es infracción, y cambiar el producto a última hora cuesta más.",
+          a: "El marcado es un derecho del usuario, no una obligación del titular, y sigue siéndolo después del 01.03.2027. Desde esa fecha la única obligación nueva recae en las plataformas con más de 500.000 usuarios diarios de Rusia: ofrecer la posibilidad de marcar; el marcado obligatorio para desarrolladores de modelos fundacionales solo aplica si se aprueba el proyecto de ley n.º 131978-8. Aun así, construya la mecánica con tiempo: cambiar el producto a última hora cuesta más.",
         },
         {
           q: "¿Y la 152-FZ para un sitio normal?",

@@ -197,7 +197,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
           h2: "Tanggal kunci",
           bullets: [
             "01.09.2026 — ketentuan kerangka 243-FZ berlaku: pendekatan terhadap sistem AI, daftar inventaris, persyaratan dasar.",
-            "01.03.2027 — penandaan konten AI wajib (Art. 9 243-FZ). Sebelum tanggal itu penandaan adalah hak pengguna; setelahnya menjadi kewajiban pemilik layanan dan situs.",
+            "01.03.2027 — aturan penandaan Pasal 9 dari 243-FZ mulai berlaku: platform dengan lebih dari 500.000 pengguna harian dari Rusia wajib menyediakan kemampuan penandaan konten AI, sementara penandaan tetap menjadi hak pengguna. Penandaan wajib bagi pengembang model fondasional besar hanya berlaku jika rancangan undang-undang No. 131978-8 disetujui.",
             "Berlaku sekarang, tanpa tenggat — lapisan 152-FZ: kebijakan pemrosesan data pribadi, formulir persetujuan, notifikasi Roskomnadzor untuk operator, lokalisasi basis data warga Rusia.",
             "Peraturan pelaksana (templat klasifikasi, formulir notifikasi) diterbitkan bertahap — ikuti pembaruan agar tidak perlu mengulang pekerjaan.",
           ],
@@ -231,7 +231,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
         },
         {
           q: "Apakah saya harus menandai konten AI sekarang?",
-          a: "Sampai 01.03.2027, penandaan adalah hak pengguna, bukan kewajiban pemilik. Tetapi bangun mekanismenya lebih awal: setelah 01.03.2027, ketiadaan label menjadi pelanggaran, dan perubahan produk di menit terakhir lebih mahal.",
+          a: "Penandaan adalah hak pengguna, bukan kewajiban pemilik, dan tetap menjadi hak setelah 01.03.2027. Mulai tanggal itu, kewajiban baru hanya berlaku bagi platform dengan lebih dari 500.000 pengguna harian dari Rusia: menyediakan kemampuan penandaan; penandaan wajib bagi pengembang model fondasional hanya jika rancangan undang-undang No. 131978-8 disetujui. Tetap bangun mekanismenya lebih awal: perubahan produk di menit terakhir lebih mahal.",
         },
         {
           q: "Bagaimana dengan 152-FZ untuk situs biasa?",

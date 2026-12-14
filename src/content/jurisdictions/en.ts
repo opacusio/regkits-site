@@ -110,7 +110,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
           h2: "Key dates",
           bullets: [
             "01.09.2026 — the framework provisions of 243-FZ are in force: the approach to AI systems, the register and the baseline requirements.",
-            "01.03.2027 — mandatory marking of AI-generated content (Art. 9 of 243-FZ). Before that date marking is the user's right; after it, a duty of the service and website owner.",
+            "01.03.2027 — the Art. 9 marking rules of 243-FZ take effect: platforms with more than 500,000 daily users from Russia must provide an AI content marking capability, while marking itself remains the user's right. Mandatory marking for large foundation model developers applies only if draft bill No. 131978-8 is adopted.",
             "Effective now, with no deadline — the 152-FZ layer: a personal-data processing policy, consent forms, Roskomnadzor notification for operators, and localisation of Russian citizens' databases.",
             "Implementing regulations (classification templates, notification forms) arrive in stages — track updates so you don't have to redo work.",
           ],
@@ -144,7 +144,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
         },
         {
           q: "Do I have to mark AI content right now?",
-          a: "Until 01.03.2027 marking is a user's right, not an owner's duty. But build the mechanics early: after 01.03.2027 missing marks become a violation, and last-minute product changes cost more.",
+          a: "Marking is a user's right, not a website owner's duty — and it stays a right after 01.03.2027. From that date the only new duty falls on platforms with more than 500,000 daily users from Russia: to provide a marking capability; mandatory marking for foundation model developers applies only if draft bill No. 131978-8 is adopted. Still build the mechanics early: last-minute product changes cost more.",
         },
         {
           q: "What about 152-FZ for an ordinary website?",

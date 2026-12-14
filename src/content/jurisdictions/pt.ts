@@ -197,7 +197,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
           h2: "Datas-chave",
           bullets: [
             "01.09.2026 — as normas-quadro da 243-FZ estão em vigor: a abordagem aos sistemas de IA, o registo e os requisitos de base.",
-            "01.03.2027 — marcação obrigatória de conteúdos gerados por IA (art. 9.º da 243-FZ). Até essa data a marcação é um direito do utilizador; depois, um dever do titular do serviço e do site.",
+            "01.03.2027 — entram em vigor as regras de marcação do art. 9.º da 243-FZ: as plataformas com mais de 500 mil utilizadores diários da Rússia deverão proporcionar a possibilidade de marcar conteúdos de IA, mantendo-se a marcação como um direito do utilizador. A marcação obrigatória para desenvolvedores de grandes modelos fundacionais só se aplica se for aprovado o projeto de lei n.º 131978-8.",
             "Em vigor já, sem prazo — a camada da 152-FZ: política de tratamento de dados pessoais, formulários de consentimento, notificação à Roskomnadzor para operadores e localização das bases de dados de cidadãos russos.",
             "Os atos regulamentares (modelos de classificação, formulários de notificação) saem por etapas — acompanhe as atualizações para não repetir trabalho.",
           ],
@@ -231,7 +231,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
         },
         {
           q: "Tenho de marcar conteúdos de IA já?",
-          a: "Até 01.03.2027 a marcação é um direito do utilizador, não um dever do titular. Mas construa a mecânica com antecedência: depois de 01.03.2027 a falta de marcação passa a ser infração, e mexer no produto à última da hora custa mais.",
+          a: "A marcação é um direito do utilizador, não um dever do titular, e continua a sê-lo depois de 01.03.2027. A partir dessa data a única obrigação nova recai sobre as plataformas com mais de 500 mil utilizadores diários da Rússia: proporcionar a possibilidade de marcação; a marcação obrigatória para desenvolvedores de modelos fundacionais só se aplica se for aprovado o projeto de lei n.º 131978-8. Mesmo assim, construa a mecânica com antecedência: mexer no produto à última da hora custa mais.",
         },
         {
           q: "E a 152-FZ para um site normal?",

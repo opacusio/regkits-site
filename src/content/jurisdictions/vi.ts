@@ -198,7 +198,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
           h2: "Thời hạn quan trọng",
           bullets: [
             "01.09.2026 — các quy định khung của 243-FZ có hiệu lực: cách tiếp cận hệ thống AI, danh mục, yêu cầu cơ sở.",
-            "01.03.2027 — gắn nhãn nội dung AI bắt buộc (Điều 9 243-FZ). Trước thời hạn này gắn nhãn là quyền của người dùng; sau đó là nghĩa vụ của chủ sở hữu dịch vụ và website.",
+            "01.03.2027 — quy định gắn nhãn tại Điều 9, luật 243-FZ có hiệu lực: các nền tảng có hơn 500.000 người dùng hằng ngày từ Nga phải cung cấp khả năng gắn nhãn nội dung AI, còn việc gắn nhãn vẫn là quyền của người dùng. Gắn nhãn bắt buộc với nhà phát triển mô hình nền tảng lớn chỉ áp dụng khi dự luật số 131978-8 được thông qua.",
             "Hiệu lực ngay, không thời hạn — lớp 152-FZ: chính sách xử lý dữ liệu cá nhân, biểu mẫu đồng ý, thông báo Roskomnadzor cho chủ vận hành, nội địa hóa cơ sở dữ liệu công dân Nga.",
             "Các văn bản hướng dẫn (mẫu phân loại, biểu mẫu thông báo) ban hành theo giai đoạn — theo dõi cập nhật để không phải làm lại.",
           ],
@@ -232,7 +232,7 @@ const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
         },
         {
           q: "Có phải gắn nhãn nội dung AI ngay bây giờ không?",
-          a: "Đến 01.03.2027, gắn nhãn là quyền của người dùng, không phải nghĩa vụ của chủ sở hữu. Nhưng hãy xây cơ chế sớm: sau 01.03.2027, thiếu nhãn trở thành vi phạm và sửa sản phẩm phút chót tốn kém hơn.",
+          a: "Gắn nhãn là quyền của người dùng, không phải nghĩa vụ của chủ sở hữu, và vẫn là quyền sau 01.03.2027. Từ ngày này, nghĩa vụ mới chỉ áp dụng với các nền tảng có hơn 500.000 người dùng hằng ngày từ Nga: cung cấp khả năng gắn nhãn; gắn nhãn bắt buộc với nhà phát triển mô hình nền tảng lớn chỉ khi dự luật số 131978-8 được thông qua. Vẫn hãy xây cơ chế sớm: sửa sản phẩm phút chót tốn kém hơn.",
         },
         {
           q: "152-FZ với một website thông thường thì sao?",
