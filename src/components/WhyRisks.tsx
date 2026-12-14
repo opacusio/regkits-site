@@ -32,7 +32,7 @@ export default function WhyRisks({ lang }: { lang: Lang }) {
     <div className="mx-auto mt-16 max-w-6xl sm:mt-20">
       {/* ---------------------------------------------------------------- Why */}
       <section aria-labelledby="why-title">
-        <p className="text-xs font-semibold uppercase tracking-wide text-amber-600">
+        <p className="text-xs font-semibold uppercase tracking-wide text-amber-700">
           {c.why.kicker}
         </p>
         <h2
@@ -65,7 +65,7 @@ export default function WhyRisks({ lang }: { lang: Lang }) {
 
       {/* -------------------------------------------------------------- Risks */}
       <section aria-labelledby="risks-title" className="mt-16 rounded-3xl bg-slate-50 p-6 sm:mt-20 sm:p-10">
-        <p className="text-xs font-semibold uppercase tracking-wide text-amber-600">
+        <p className="text-xs font-semibold uppercase tracking-wide text-amber-700">
           {c.risks.kicker}
         </p>
         <h2
@@ -113,7 +113,7 @@ export default function WhyRisks({ lang }: { lang: Lang }) {
 
       {/* ----------------------------------------------------------- Coverage */}
       <section aria-labelledby="coverage-title" className="mt-16 sm:mt-20">
-        <p className="text-xs font-semibold uppercase tracking-wide text-amber-600">
+        <p className="text-xs font-semibold uppercase tracking-wide text-amber-700">
           {c.coverage.kicker}
         </p>
         <h2

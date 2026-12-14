@@ -202,7 +202,7 @@ export default function JurisdictionPage({
           ))}
         </div>
 
-        <p className="mt-10 text-xs leading-relaxed text-slate-400">{data.disclaimer}</p>
+        <p className="mt-10 text-xs leading-relaxed text-slate-600">{data.disclaimer}</p>
       </main>
 
       <script

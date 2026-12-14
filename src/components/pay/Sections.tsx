@@ -75,7 +75,7 @@ function PriceTable({ rows }: { rows: Array<[string, string, string, string?]> }
         <li key={name} className="rounded-xl border border-slate-200 bg-white p-4">
           <div className="flex flex-wrap items-baseline justify-between gap-x-4">
             <span className="font-semibold text-navy-900">{name}</span>
-            <span className="font-bold text-amber-600">{price}</span>
+            <span className="font-bold text-amber-700">{price}</span>
           </div>
           <p className="mt-1 text-xs leading-relaxed text-slate-500">
             {desc}

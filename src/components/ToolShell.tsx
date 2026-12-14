@@ -81,7 +81,7 @@ export default function ToolShell({
             </a>
           ))}
         </div>
-        <p className="mt-8 text-xs leading-relaxed text-slate-400">{disclaimer}</p>
+        <p className="mt-8 text-xs leading-relaxed text-slate-600">{disclaimer}</p>
       </aside>
     </div>
   );

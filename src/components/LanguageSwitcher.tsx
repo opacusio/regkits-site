@@ -42,7 +42,7 @@ export default function LanguageSwitcher({ lang, label }: LanguageSwitcherProps)
             key={code}
             href={LANG_HREF[code]}
             aria-current={active ? "true" : undefined}
-            aria-label={LANG_LABELS[code]}
+            aria-label={`${LANG_LABELS[code]} (${LANG_SHORT[code]})`}
             title={LANG_LABELS[code]}
             onClick={() => {
               // remember the explicit choice — the "/" gate and /pay/ gate
