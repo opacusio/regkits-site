@@ -666,7 +666,7 @@ export const id: Dictionary = {
         },
         marking: {
           title: "243-FZ Pasal 9 — penandaan konten AI",
-          desc: "Aturan penandaan untuk konten AI mulai berlaku pada 01.03.2027 — hingga tanggal tersebut penandaan adalah hak pengguna, bukan kewajiban. Rancangan amandemen sudah dalam pembahasan — siapkan mekanisme penandaan Anda lebih awal.",
+          desc: "Aturan penandaan untuk konten AI mulai berlaku pada 01.03.2027 — hingga tanggal tersebut penandaan adalah hak pengguna, bukan kewajiban. Rancangan undang-undang amandemen No. 131978-8 sudah diajukan ke Duma — siapkan mekanisme penandaan Anda lebih awal.",
         },
         epr: {
           title: "EPR — rezim hukum eksperimental",
@@ -679,7 +679,7 @@ export const id: Dictionary = {
       },
       fines: {
         title: "Paparan penegakan hukum",
-        text: "Pelanggaran terhadap persyaratan 152-FZ menimbulkan tanggung jawab administratif: denda karena ketiadaan persetujuan, cacat kebijakan, dan kegagalan memberi tahu Roskomnadzor. Mulai 01.03.2027 penandaan konten AI menjadi wajib — membangun mekanisme penandaan lebih awal mengurangi risiko penegakan.",
+        text: "Pelanggaran terhadap persyaratan 152-FZ menimbulkan tanggung jawab administratif: denda karena ketiadaan persetujuan, cacat kebijakan, dan kegagalan memberi tahu Roskomnadzor. Mulai 01.03.2027, platform dengan lebih dari 500.000 pengguna harian dari Rusia wajib menyediakan kemampuan penandaan konten AI, sementara penandaan tetap menjadi hak pengguna; menjadi wajib bagi pengembang model fondasional besar hanya jika rancangan undang-undang No. 131978-8 disetujui — membangun mekanisme penandaan lebih awal mengurangi risiko penegakan.",
       },
       note: {
         title: "Keuntungan tambahan",

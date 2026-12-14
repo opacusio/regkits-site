@@ -63,7 +63,7 @@ export default function AiLabelClient() {
         : ' data-ai-generated="true"';
     const note =
       jur === "ru"
-        ? "Recommended wording ahead of 01.03.2027, when marking under Art. 9 of 243-FZ becomes mandatory."
+        ? "Recommended wording ahead of 01.03.2027, when platforms must provide a marking capability under Art. 9 of 243-FZ (marking itself remains a user right)."
         : jur === "eu"
           ? "Art. 50(2) requires machine-readable marking; the visible label covers the user-facing disclosure."
           : jur === "vn"

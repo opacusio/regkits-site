@@ -670,7 +670,7 @@ export const vi: Dictionary = {
         },
         marking: {
           title: "243-FZ Điều 9 — gắn nhãn nội dung AI",
-          desc: "Quy định gắn nhãn nội dung AI có hiệu lực từ 01.03.2027 — trước ngày này, gắn nhãn là quyền của người dùng chứ không phải nghĩa vụ. Dự án sửa đổi đang được thảo luận — hãy chuẩn bị sẵn cơ chế gắn nhãn.",
+          desc: "Quy định gắn nhãn nội dung AI có hiệu lực từ 01.03.2027 — trước ngày này, gắn nhãn là quyền của người dùng chứ không phải nghĩa vụ. Dự luật sửa đổi số 131978-8 đã được trình Quốc hội Nga — hãy chuẩn bị sẵn cơ chế gắn nhãn.",
         },
         epr: {
           title: "EPR — chế độ pháp lý thử nghiệm",
@@ -683,7 +683,7 @@ export const vi: Dictionary = {
       },
       fines: {
         title: "Rủi ro bị xử phạt",
-        text: "Vi phạm yêu cầu của 152-FZ làm phát sinh trách nhiệm hành chính: phạt vì thiếu sự đồng ý, chính sách không đầy đủ hoặc không thông báo cho Roskomnadzor. Từ 01.03.2027, gắn nhãn nội dung AI trở thành bắt buộc — xây dựng cơ chế gắn nhãn sớm giúp giảm rủi ro bị xử lý.",
+        text: "Vi phạm yêu cầu của 152-FZ làm phát sinh trách nhiệm hành chính: phạt vì thiếu sự đồng ý, chính sách không đầy đủ hoặc không thông báo cho Roskomnadzor. Từ 01.03.2027, các nền tảng có hơn 500.000 người dùng hằng ngày từ Nga phải cung cấp khả năng gắn nhãn nội dung AI, còn việc gắn nhãn vẫn là quyền của người dùng; chỉ trở thành bắt buộc đối với nhà phát triển mô hình nền tảng lớn nếu dự luật số 131978-8 được thông qua — xây dựng cơ chế gắn nhãn sớm giúp giảm rủi ro bị xử lý.",
       },
       note: {
         title: "Điểm cộng đáng chú ý",

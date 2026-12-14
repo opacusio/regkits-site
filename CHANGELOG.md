@@ -2,6 +2,24 @@
 
 All notable changes to the public site. Dates use DD.MM.YYYY.
 
+## v1.1.1 — 14.12.2026 — Regulatory wording patch: RU 243-FZ Art. 9 (marking)
+
+- **Accurate Art. 9 framing in all 8 UI languages + landing pages.** The old
+  copy said AI-content marking "becomes mandatory" on 01.03.2027. The law
+  (243-FZ, in force since 01.09.2026) actually makes marking a user's right;
+  from 01.03.2027 the duty falls on platforms (500K+ daily users from Russia)
+  to PROVIDE a labeling capability. Mandatory labeling for large foundational
+  model developers applies only if draft bill No. 131978-8 (submitted to the
+  State Duma in August 2026) is adopted. Fixed in i18n.ts + 7 dicts,
+  deadline-calculator, ai-label tool, and the landing stat blocks.
+- **RU kit rebuilt to v1.1** (checklist PDF + policy docx + EN versions +
+  personal report template): added the December 2026 status of the secondary
+  legislation — the Ministry of Digital Development package of draft bylaws
+  (sovereign/national model statuses, access to state data systems) is under
+  public consultation; no new duties for AI users yet. Timeline and 90-day
+  plan updated accordingly; sources verified 14.12.2026 (Garant, ppt.ru,
+  Consultant, ComNews).
+
 ## v1.1.0 — 14.12.2026 — US jurisdiction + US State AI Kit in the storefront
 
 - **New checker jurisdiction: `us` (US state AI laws).** 6 questions covering

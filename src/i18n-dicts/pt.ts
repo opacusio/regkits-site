@@ -666,7 +666,7 @@ export const pt: Dictionary = {
         },
         marking: {
           title: "243-FZ, art. 9.º — marcação de conteúdos de IA",
-          desc: "As regras de marcação de conteúdos de IA entram em vigor em 01.03.2027 — até essa data, a marcação é um direito do utilizador, não uma obrigação. Estão já em discussão alterações legislativas — prepare atempadamente a sua mecânica de marcação.",
+          desc: "As regras de marcação de conteúdos de IA entram em vigor em 01.03.2027 — até essa data, a marcação é um direito do utilizador, não uma obrigação. O projeto de alterações n.º 131978-8 já foi apresentado à Duma Estatal — prepare atempadamente a sua mecânica de marcação.",
         },
         epr: {
           title: "EPR — regimes jurídicos experimentais",
@@ -679,7 +679,7 @@ export const pt: Dictionary = {
       },
       fines: {
         title: "Exposição a sanções",
-        text: "As violações dos requisitos da 152-FZ implicam responsabilidade administrativa: multas por consentimentos em falta, deficiências na política e omissão da notificação ao Roskomnadzor. A partir de 01.03.2027, a marcação de conteúdos de IA torna-se obrigatória — construir a mecânica de marcação atempadamente reduz o risco de sanções.",
+        text: "As violações dos requisitos da 152-FZ implicam responsabilidade administrativa: multas por consentimentos em falta, deficiências na política e omissão da notificação ao Roskomnadzor. A partir de 01.03.2027, as plataformas com mais de 500 mil utilizadores diários da Rússia deverão proporcionar a possibilidade de marcar conteúdos de IA, mantendo-se a marcação como um direito do utilizador; só se tornará obrigatória para os desenvolvedores de grandes modelos fundacionais caso seja aprovado o projeto de lei n.º 131978-8 — construir a mecânica de marcação atempadamente reduz o risco de sanções.",
       },
       note: {
         title: "Um bónus bem-vindo",

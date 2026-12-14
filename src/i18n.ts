@@ -702,7 +702,7 @@ const en: Dictionary = {
         },
         marking: {
           title: "243-FZ Art. 9 — AI content marking",
-          desc: "Marking rules for AI content enter into force on 01.03.2027 — until that date marking is a user's right, not an obligation. Draft amendments are already under discussion — prepare your marking mechanics in advance.",
+          desc: "Marking rules for AI content enter into force on 01.03.2027 — until that date marking is a user's right, not an obligation. A draft amendment bill (No. 131978-8) has already been submitted to the State Duma — prepare your marking mechanics in advance.",
         },
         epr: {
           title: "EPR — experimental legal regimes",
@@ -715,7 +715,7 @@ const en: Dictionary = {
       },
       fines: {
         title: "Enforcement exposure",
-        text: "Violations of 152-FZ requirements entail administrative liability: fines for missing consents, policy defects and failure to notify Roskomnadzor. From 01.03.2027 AI content marking becomes mandatory — building marking mechanics early reduces enforcement risk.",
+        text: "Violations of 152-FZ requirements entail administrative liability: fines for missing consents, policy defects and failure to notify Roskomnadzor. From 01.03.2027, platforms with more than 500,000 daily users from Russia must provide an AI-content marking capability, while marking itself remains a user's right; it becomes mandatory for large foundational model developers only if draft bill No. 131978-8 is adopted — building marking mechanics early reduces enforcement risk.",
       },
       note: {
         title: "A welcome bonus",

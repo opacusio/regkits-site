@@ -29,7 +29,7 @@ const TIMELINES: Record<Jur, Milestone[]> = {
   ],
   ru: [
     { date: "2026-09-01", label: "243-ФЗ (framework)", detail: "Framework provisions on AI systems in force." },
-    { date: "2027-03-01", label: "Ст. 9 — маркировка", detail: "AI content marking becomes mandatory (until then it is a user right)." },
+    { date: "2027-03-01", label: "Ст. 9 — маркировка", detail: "Platforms (500K+ daily RU users) must provide the labeling capability; labeling itself remains a user right." },
     { date: "2026-09-01", label: "152-ФЗ — всегда", detail: "Personal data layer applies already: policy, consents, RKN notification. Treat as 'in force today'." },
   ],
 };
