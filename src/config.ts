@@ -82,8 +82,10 @@ export const CHECKOUT: Record<
   Jurisdiction,
   { url: string; price: string }
 > = {
-  eu: { url: "PENDING", price: "$149" }, // Paddle checkout (EU AI Act Kit Core) — while PENDING, mailto invoice (page: /pay/en/)
-  us: { url: "/pay/en/", price: "$79" }, // US State AI Kit (state laws) — Paddle USD when approved; invoice flow via /pay/en/ meanwhile
+  // Gumroad (мгновенный чекаут, MoR) — запущено 14.12.2026; после одобрения
+  // Paddle заменить на Paddle-checkout (см. download/gumroad-archives/GUMROAD-LINKS.md).
+  eu: { url: "https://regkit.gumroad.com/l/eu-ai-act-compliance-kit", price: "$149" }, // EU AI Act Kit Core — Gumroad (кнопки открывают в новой вкладке)
+  us: { url: "https://regkit.gumroad.com/l/us-state-ai-laws-kit", price: "$79" }, // US State AI Kit — Gumroad → Paddle USD позже
   vn: { url: "/pay/vn/", price: "₫1,9M" }, // VietQR BIDV (ИП) — dedicated VN payment page
   ru: { url: "/pay/ru/", price: "₽9 900" }, // СБП QR Сбер (ИП Копылов А.П.) — dedicated RU payment page
   kr: { url: "/pay/ko/", price: "₩199,000" }, // Paddle (KRW + KakaoPay/Naver Pay/Payco) — page: /pay/ko/ while PENDING
@@ -99,7 +101,7 @@ export const CHECKOUT: Record<
 
 /** Tripwire: personal full report sold straight from the result screen. */
 export const TRIPWIRE: Record<Jurisdiction, { url: string; price: string }> = {
-  eu: { url: "PENDING", price: "$24" }, // mailto invoice while Paddle is pending
+  eu: { url: "https://regkit.gumroad.com/l/eu-ai-act-personal-report", price: "$24" }, // Gumroad — персональный отчёт (анкета EN/RU после оплаты)
   us: { url: "PENDING", price: "$24" }, // mailto invoice while Paddle is pending
   vn: { url: "/pay/vn/", price: "₫390K" }, // VietQR BIDV — dedicated VN payment page
   ru: { url: "/pay/ru/", price: "₽1 990" }, // СБП QR Сбер — dedicated RU payment page
