@@ -1,0 +1,14 @@
+{
+  "name": "eaa-scan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "EAA accessibility scan pipeline: Playwright + axe-core, WCAG 2.1 AA, JSON + screenshots + triage report",
+  "scripts": {
+    "scan": "node scan.mjs"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.2",
+    "playwright": "1.57.0"
+  }
+}

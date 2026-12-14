@@ -1,0 +1,187 @@
+{
+  "created": "2026-12-14",
+  "source": "download/eaa-scan/2026-12-14-desktop/summary.json",
+  "rules": "wcag2a,wcag2aa,wcag21a,wcag21aa",
+  "pages": {
+    "https://regkits.com/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ru/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/vi/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ko/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ja/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/id/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/es/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/pt/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/landing/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/landing/ru/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/landing/en/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/landing/vi/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/eu-ai-act/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ru/eu-ai-act/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/vi/eu-ai-act/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ko/eu-ai-act/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ja/eu-ai-act/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/id/eu-ai-act/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/es/eu-ai-act/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/pt/eu-ai-act/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/us-ai-laws/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ru/us-ai-laws/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/vi/us-ai-laws/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ko/us-ai-laws/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/ja/us-ai-laws/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/id/us-ai-laws/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/es/us-ai-laws/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/pt/us-ai-laws/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/243-fz/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    },
+    "https://regkits.com/en/243-fz/": {
+      "critical": 0,
+      "serious": 0,
+      "total": 0,
+      "error": null
+    }
+  }
+}

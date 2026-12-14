@@ -1,0 +1,60 @@
+name: a11y-monitor
+
+# Weekly EAA/WCAG 2.1 AA monitoring of regkits.com (Playwright + axe-core).
+# Compares against scripts/eaa-scan/baseline-desktop.json: the job fails only
+# when NEW serious/critical violations appear or a page stops returning 200.
+# Reports are uploaded as artifacts for every run.
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install scan dependencies
+        working-directory: scripts/eaa-scan
+        run: |
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Run a11y scan (30 pages)
+        working-directory: scripts/eaa-scan
+        run: |
+          node scan.mjs --urls "$(node -e "console.log(JSON.parse(require('fs').readFileSync('monitor-urls.json','utf8')).join(','))")"
+
+      - name: Regression check vs baseline
+        id: check
+        working-directory: scripts/eaa-scan
+        run: |
+          OUT="../../download/eaa-scan"
+          LATEST=$(ls -td "$OUT"/*/ | head -1)
+          echo "latest=$LATEST" >> "$GITHUB_OUTPUT"
+          node a11y-regression.mjs "$LATEST/summary.json" baseline-desktop.json --report "$LATEST/regression.md"
+
+      - name: Upload scan artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: a11y-report-${{ github.run_id }}
+          path: download/eaa-scan/
+          retention-days: 90
+          if-no-files-found: warn
+
+      - name: Append summary
+        if: always()
+        run: |
+          LATEST=$(ls -td download/eaa-scan/*/ | head -1)
+          cat "$LATEST/regression.md" >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
