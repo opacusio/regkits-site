@@ -11,6 +11,7 @@ export interface JurisdictionPageFull {
 /** Slugs of the per-jurisdiction SEO detail pages. */
 export type JurisdictionSlug =
   | "eu-ai-act"
+  | "us-ai-laws"
   | "243-fz"
   | "luat-ai-vn"
   | "korea-ai-act"
@@ -22,6 +23,7 @@ export type JurisdictionSlug =
 /** Checker jurisdiction → detail page slug. */
 export const JURISDICTION_SLUGS: Record<Jurisdiction, JurisdictionSlug> = {
   eu: "eu-ai-act",
+  us: "us-ai-laws",
   ru: "243-fz",
   vn: "luat-ai-vn",
   kr: "korea-ai-act",
@@ -41,6 +43,7 @@ export const JURISDICTION_SLUGS: Record<Jurisdiction, JurisdictionSlug> = {
  */
 const LEGACY_LANG: Record<JurisdictionSlug, Lang> = {
   "eu-ai-act": "en",
+  "us-ai-laws": "en",
   "243-fz": "ru",
   "luat-ai-vn": "vi",
   "korea-ai-act": "ko",
@@ -130,6 +133,16 @@ export function siblingJurisdictionLinks(slug: JurisdictionSlug, lang: Lang): {
       id: "Vietnam: UU AI 134/2025",
       es: "Vietnam: Ley de IA 134/2025",
       pt: "Vietname: Lei IA 134/2025",
+    },
+    "us-ai-laws": {
+      en: "US: State AI Laws (EN)",
+      ru: "США: законы штатов об ИИ",
+      vi: "Mỹ: luật AI của các bang",
+      ko: "미국: 주별 AI 법률",
+      ja: "米国：州AI法",
+      id: "AS: Hukum AI negara bagian",
+      es: "EE. UU.: leyes estatales de IA",
+      pt: "EUA: leis estaduais de IA",
     },
     "korea-ai-act": {
       en: "Korea: AI Basic Act (EN)",

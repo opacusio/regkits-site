@@ -83,6 +83,7 @@ export const CHECKOUT: Record<
   { url: string; price: string }
 > = {
   eu: { url: "PENDING", price: "$149" }, // Paddle checkout (EU AI Act Kit Core) — while PENDING, mailto invoice (page: /pay/en/)
+  us: { url: "/pay/en/", price: "$79" }, // US State AI Kit (state laws) — Paddle USD when approved; invoice flow via /pay/en/ meanwhile
   vn: { url: "/pay/vn/", price: "₫1,9M" }, // VietQR BIDV (ИП) — dedicated VN payment page
   ru: { url: "/pay/ru/", price: "₽9 900" }, // СБП QR Сбер (ИП Копылов А.П.) — dedicated RU payment page
   kr: { url: "/pay/ko/", price: "₩199,000" }, // Paddle (KRW + KakaoPay/Naver Pay/Payco) — page: /pay/ko/ while PENDING
@@ -99,6 +100,7 @@ export const CHECKOUT: Record<
 /** Tripwire: personal full report sold straight from the result screen. */
 export const TRIPWIRE: Record<Jurisdiction, { url: string; price: string }> = {
   eu: { url: "PENDING", price: "$24" }, // mailto invoice while Paddle is pending
+  us: { url: "PENDING", price: "$24" }, // mailto invoice while Paddle is pending
   vn: { url: "/pay/vn/", price: "₫390K" }, // VietQR BIDV — dedicated VN payment page
   ru: { url: "/pay/ru/", price: "₽1 990" }, // СБП QR Сбер — dedicated RU payment page
   kr: { url: "/pay/ko/", price: "₩29,000" }, // Paddle KRW — page: /pay/ko/ while PENDING
@@ -115,6 +117,7 @@ export const TRIPWIRE: Record<Jurisdiction, { url: string; price: string }> = {
  */
 export const PADDLE_CHECKOUT: Record<Jurisdiction, string> = {
   eu: "PENDING",
+  us: "PENDING", // USD $79 — cards + PayPal (US State AI Kit)
   vn: "PENDING",
   ru: "PENDING",
   kr: "PENDING", // KRW ₩199,000 — local methods: KakaoPay, Naver Pay, Payco, Samsung Pay, Korean cards
@@ -127,6 +130,7 @@ export const PADDLE_CHECKOUT: Record<Jurisdiction, string> = {
 /** Manual-order mailto fallbacks (used while checkout URLs are "PENDING"). */
 export const ORDER_MAILTO: Record<Jurisdiction, string> = {
   eu: "mailto:hello@regkits.com?subject=Order%3A%20EU%20AI%20Act%20Kit%20Core%20%28%24149%29",
+  us: "mailto:hello@regkits.com?subject=Order%3A%20US%20State%20AI%20Kit%20%28%2479%29",
   vn: "mailto:hello@regkits.com?subject=VN%20kit%20waitlist%20%28%E2%82%AB1%2C9M%29",
   ru: "mailto:hello@regkits.com?subject=%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%3A%20%D0%BA%D0%B8%D1%82%20%C2%AB243-%D0%A4%D0%97%20%D0%A1%D1%82%D0%B0%D1%80%D1%82%C2%BB%20%289%20900%20%D1%80%D1%83%D0%B1.%29",
   kr: "mailto:hello@regkits.com?subject=Order%3A%20Korea%20AI%20Kit%20Core%20%28%EC%9B%A9199%2C000%29",
@@ -138,6 +142,7 @@ export const ORDER_MAILTO: Record<Jurisdiction, string> = {
 
 export const TRIPWIRE_MAILTO: Record<Jurisdiction, string> = {
   eu: "mailto:hello@regkits.com?subject=Personal%20report%20order%20%28%2424%29",
+  us: "mailto:hello@regkits.com?subject=Personal%20report%20order%20%28%2424%29",
   vn: "mailto:hello@regkits.com?subject=B%C3%A1o%20c%C3%A1o%20c%C3%A1%20nh%C3%A2n%20%28390K%20%E2%82%AB%29",
   ru: "mailto:hello@regkits.com?subject=%D0%97%D0%B0%D0%BA%D0%B0%D0%B7%3A%20%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BE%D1%82%D1%87%D1%91%D1%82%20%281%20990%20%D1%80%D1%83%D0%B1.%29",
   kr: "mailto:hello@regkits.com?subject=%EA%B0%9C%EC%9D%B8%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%A3%BC%EB%AC%B8%20%28%E2%82%A929%2C000%29",

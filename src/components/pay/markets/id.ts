@@ -52,9 +52,15 @@ export const PAY_ID: PayMarketCopy = {
     [
       "Laporan kepatuhan personal",
       "$19",
-      "dibuat dari jawaban checker Anda: peta kewajiban + kalender tenggat",
+      "berdasarkan hasil checker Anda plus formulir isian singkat: peta kewajiban + kalender tenggat",
     ],
     ["EU AI Act Kit Core (EN)", "$149", "transparansi Art. 50 + pelatihan Art. 4"],
+
+    [
+      "US State AI Kit (EN)",
+      "$79",
+      "ADMT Colorado + transparansi California + Texas TRAIGA + Illinois BIPA/AIVIA + NYC LL 144: peta hukum, pemberitahuan, templat penilaian dampak, register",
+    ],
     [
       "Agency License",
       "$399/yr",

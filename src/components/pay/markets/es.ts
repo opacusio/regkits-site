@@ -52,9 +52,11 @@ export const PAY_ES: PayMarketCopy = {
     [
       "Reporte personal de cumplimiento",
       "MX$390",
-      "basado en sus respuestas del checker: mapa de obligaciones + calendario de plazos",
+      "basado en el resultado del checker y un breve formulario: mapa de obligaciones + calendario de plazos",
     ],
     ["EU AI Act Kit Core (EN)", "$149", "transparencia Art. 50 + capacitación Art. 4"],
+
+    ["US State AI Kit (EN)", "$79", "ADMT de Colorado + transparencia de California + Texas TRAIGA + Illinois BIPA/AIVIA + NYC LL 144: mapa de leyes, avisos, plantilla de evaluación de impacto, registro"],
     [
       "Agency License",
       "$399/yr",

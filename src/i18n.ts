@@ -69,6 +69,13 @@ const en: Dictionary = {
         start: "Start",
         more: "Learn more",
       },
+      us: {
+        name: "US State AI Laws",
+        laws: "CO SB 26-189 · CA SB 942/SB 1000 · TX HB 149 · IL BIPA · NYC LL 144 · UT SB 149",
+        desc: "For products serving US users: Colorado ADMT duties from 01.01.2027, California transparency rules, Texas prohibitions, Illinois biometrics and hiring laws, NYC bias audits.",
+        start: "Start",
+        more: "Learn more",
+      },
       vn: {
         name: "Vietnam AI Law + PDPL",
         laws: "Law 134/2025/QH15 · PDPL 91/2025/QH15",
@@ -144,7 +151,7 @@ const en: Dictionary = {
         badge: "Paid add-on",
         title: "Full personal report (PDF)",
         text:
-          "A personalised PDF built on your answers: the complete obligations map, a deadline calendar tied to your launch date and a ready action plan for your team. The report includes a coupon for the full kit — it effectively pays for itself.",
+          "A personalised PDF built on your checker outcome plus a short intake form (sent right after ordering): the complete obligations map, a deadline calendar tied to your launch date and a ready action plan for your team. The report includes a coupon for the full kit — it effectively pays for itself.",
         btn: "Order the report — {price}",
       },
       email: {
@@ -201,6 +208,34 @@ const en: Dictionary = {
         },
         gpai: {
           text: "Do you integrate third-party general-purpose AI models (OpenAI, Google, Anthropic, etc.)?",
+          options: EN_OPTS,
+        },
+      },
+    },
+    us: {
+      questions: {
+        usUsers: {
+          text: "Do you offer your product or service to users, customers or employees located in the United States?",
+          options: EN_OPTS,
+        },
+        biometrics: {
+          text: "Do you collect biometric identifiers (face recognition, fingerprints, voiceprints) of applicants, employees or customers — face login, ID verification, biometric time clocks?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        hiring: {
+          text: "Do you use AI or automated tools to screen, score or filter job applicants (CV ranking, video interview analysis, gamified tests)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        consequential: {
+          text: "Do you use AI to make or materially influence decisions about people in employment, housing, lending/credit, insurance, education, healthcare or essential government services?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        chatbots: {
+          text: "Do you operate chatbots or companion AI that interacts with consumers (customer support, mental-health-adjacent or emotionally expressive bots)?",
+          options: { yes: EN_OPTS.yes, no: EN_OPTS.no },
+        },
+        genContent: {
+          text: "Do you generate or distribute AI-generated content (images, video, audio, text) to users in California, or train/release generative models?",
           options: EN_OPTS,
         },
       },
@@ -494,6 +529,88 @@ const en: Dictionary = {
         "If you run chatbots or publish AI-generated content, add AI disclosures and content labels (Art. 50).",
         "If Annex III applies, run a gap assessment against high-risk requirements (risk management, data governance, logging, human oversight, conformity assessment) ahead of 02.12.2027 — the deadline postponed by the AI Omnibus.",
         "Deliver AI literacy training (Art. 4) and keep completion records.",
+      ],
+    },
+    us: {
+      intro:
+        "Based on your answers, here is your indicative position under the leading US state AI laws: Colorado SB 26-189 (ADMT Act), the California transparency package, Texas TRAIGA, Illinois BIPA/AIVIA/HB 3773, NYC LL 144 and Utah SB 149.",
+      verdicts: {
+        high: {
+          label: "Multiple State Duties Likely (High)",
+          detail:
+            "Biometric identifiers, AI-assisted hiring or consequential decisions put you in scope of Illinois BIPA, NYC LL 144, Illinois AIVIA/HB 3773 and the Colorado ADMT Act — the rules with real money at stake: private class actions and attorney-general penalties.",
+        },
+        limited: {
+          label: "Limited-Risk (Transparency Duties)",
+          detail:
+            "Chatbots or AI-generated content trigger disclosure duties: Utah SB 149 (disclosure on request now), California provenance rules (SB 942/SB 1000 — since 02.08.2026) and, from 01.01.2027, the Colorado Chatbot Safety Act and California SB 243 chatbot duties.",
+        },
+        minimal: {
+          label: "Minimal Risk (Good Practice)",
+          detail:
+            "No US state-law triggers found in your answers. Keep the inventory and re-run this check whenever you add an AI feature — state AI laws change every quarter (1,208 bills were introduced across states in 2025 alone).",
+        },
+      },
+      obligations: {
+        txScreen: {
+          title: "Texas TRAIGA — prohibited-practices screen",
+          desc: "Since 01.01.2026, AI must not be developed or deployed to incite self-harm or violence, encourage criminal acts, unlawfully discriminate, create deepfakes/CSAM of minors or infringe constitutional rights. The Texas AG enforces exclusively; a 60-day cure applies before penalties ($10,000–12,000 curable, $80,000–200,000 uncurable, $2,000–40,000 per day for continuing violations).",
+        },
+        bipa: {
+          title: "Illinois BIPA — biometric consent and retention schedule",
+          desc: "Written consent before collecting face/voice/fingerprint data, a public retention-and-deletion schedule, and no sale or profiting from biometric identifiers. Enforcement is by class action: $1,000 negligent / $5,000 reckless-intentional per violation, capped at one recovery per collection method after the 2024 amendment.",
+        },
+        aedt: {
+          title: "NYC LL 144 — bias audit and notices for hiring AEDT",
+          desc: "An independent bias audit at least once a year, a published results summary with audit dates, and candidate notice at least 10 business days before the tool is used (30 business days for existing employees in promotion uses), with an alternative process on request. DCWP penalties: $500 for a first violation, $500–1,500 for each subsequent one — every day is a separate violation.",
+        },
+        aivia: {
+          title: "Illinois AI Video Interview Act — notice, explanation, consent",
+          desc: "Before recording: explain how the AI evaluates the video and what characteristics it looks for, get consent, share recordings only with trained reviewers, and delete within 30 days of an applicant request. When AI screens applicants, Illinois reports applicant demographics to the state; civil penalties up to $1,000 per violation.",
+        },
+        il3773: {
+          title: "Illinois HB 3773 — no discriminatory AI in employment",
+          desc: "Since 01.01.2026, employers may not use AI (including proxy metrics) that discriminates in employment decisions, and must notify employees and applicants when AI is used. Keep records for 4 years; IDHR notice-content rules are being finalised.",
+        },
+        coAdmt: {
+          title: "Colorado SB 26-189 (ADMT Act) — notices, disclosures, records",
+          desc: "From 01.01.2027, if your ADMT materially influences consequential decisions (employment, housing, lending, insurance, education, healthcare, essential government services): developer documentation, point-of-interaction notice, plain-language explanation within 30 days after an adverse outcome, consumer rights to correct data and get human review, 3-year records. AG enforcement with a 60-day cure; final rules expected by 01.01.2027.",
+        },
+        caAdmt: {
+          title: "California CPPA rules — ADMT notice and opt-out",
+          desc: "From 01.01.2027 the CPPA ADMT regulations add a pre-use notice, an opt-out and access rights for significant automated decisions (inflation-adjusted fines up to $7,988 per intentional violation). Risk-assessment duties already apply since 01.01.2026.",
+        },
+        utDisclosure: {
+          title: "Utah SB 149 — disclose that users talk to AI",
+          desc: "Since 2024/2025: on request, tell consumers they are interacting with AI; proactive disclosure is required for regulated occupations in high-risk interactions. Mental-health chatbots (HB 452) must disclose before use, after a 7-day gap and on request, and cannot sell identifiable health data or run targeted ads on user input. Penalties up to $2,500 per violation.",
+        },
+        chatbotSafety: {
+          title: "Colorado Chatbot Safety Act + California SB 243 — minor safeguards",
+          desc: "From 01.01.2027: chatbot operators must estimate user age, disclose AI interactions, protect teen users from sexually explicit content and simulated emotional dependence, run self-harm response protocols and stop posing as licensed professionals; California SB 243 adds companion-chatbot disclosures and crisis referrals.",
+        },
+        caTransparency: {
+          title: "California SB 942/SB 1000 — provenance disclosures and detection tools",
+          desc: "Since 02.08.2026 (SB 942 + AB 853; expanded by SB 1000 on 30.09.2026, which removed the 1M-user threshold): covered providers must supply provenance data for generated content, offer latent/manifest disclosures and provide a detection/verification interface. $5,000 per violation.",
+        },
+        ab2013: {
+          title: "California AB 2013 — publish training-data documentation",
+          desc: "Since 01.01.2026, developers of generative AI released on or after 01.01.2022 must post documentation of the training datasets (sources, whether personal data or copyrighted material is included, collection periods).",
+        },
+      },
+      fines: {
+        title: "Enforcement exposure in the US",
+        text: "Illinois BIPA class actions: $1,000–$5,000 per person per violation. Texas TRAIGA: $10,000–$200,000 per violation (AG only, 60-day cure). California SB 942/SB 1000: $5,000 per violation. NYC LL 144: $500–$1,500 per violation, each day separate. Colorado: deceptive-trade-practice enforcement with a 60-day cure window.",
+      },
+      note: {
+        title: "Rulemaking in motion",
+        text: "Colorado AG final ADMT rules are expected by 01.01.2027, Illinois IDHR notice rules (Subpart J) are being re-filed, and a federal executive order (EO 14365) plus the xAI v. Weiser litigation are shaping the state-law landscape. Re-check this snapshot monthly.",
+      },
+      steps: [
+        "Map your US footprint: where your users, applicants and employees are, and which regulated domains (hiring, lending, housing, insurance, education, healthcare) you touch.",
+        "Screen biometric flows first — BIPA class actions are the largest litigation risk: add written consent, a retention schedule and stop any sale of biometric data.",
+        "If you hire with AI: schedule the NYC LL 144 bias audit, add the 10-business-day notice and an alternative process, and check Illinois AIVIA consent flows and HB 3773 notice duties.",
+        "Prepare the Colorado ADMT pack before 01.01.2027: point-of-interaction notice, adverse-outcome disclosure template, developer documentation requests, 3-year record retention.",
+        "Add chatbot AI-disclosure (Utah on request now; Colorado teen safeguards from 01.01.2027) and California provenance/training-data documentation if you ship generative AI — then re-run this check quarterly.",
       ],
     },
     vn: {

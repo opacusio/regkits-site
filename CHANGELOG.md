@@ -1,0 +1,41 @@
+# Changelog — regkits.com (compliance-checker)
+
+All notable changes to the public site. Dates use DD.MM.YYYY.
+
+## v1.1.0 — 14.12.2026 — US jurisdiction + US State AI Kit in the storefront
+
+- **New checker jurisdiction: `us` (US state AI laws).** 6 questions covering
+  Colorado SB 26-189 (ADMT Act, from 01.01.2027), California SB 942/SB 1000 +
+  AB 2013 (training-data documentation, provenance), Texas TRAIGA (HB 149, in
+  force since 01.01.2026), Illinois BIPA / AI Video Interview Act / HB 3773,
+  NYC LL 144 (bias audits) and Utah SB 149 + HB 452. Facts verified against
+  primary sources on 13.12.2026 (see the SOURCES file in the kit).
+- **New product: US State AI Kit — $79** (recommended range from the US market
+  research: $49–99). Wired into `CHECKOUT.us` (mailto invoice via /pay/en/
+  until Paddle is approved), `ORDER_MAILTO`, `PADDLE_CHECKOUT.us`, tripwire.
+- **New SEO page `/us-ai-laws`** (EN root) + localized versions at
+  /{ru,vi,ko,ja,id,es,pt}/us-ai-laws — 8 languages, full hreflang clusters.
+- **Storefront coverage:** the US kit appears on the start screen (9
+  jurisdiction cards), on every pay page pricelist (/pay/en/ + 5 market pages),
+  and the result screen offers it after the US flow.
+- **Honest report wording (P0 fix from the December audit):** the $24 personal
+  report is now described as "built on your checker outcome + a short intake
+  form (sent right after ordering)" in all 8 languages and all pay pages — the
+  old "built on your answers" copy contradicted the privacy note that answers
+  never leave the browser.
+- Sitemap regenerated: 121 URLs. package.json bumped to 1.1.0.
+
+## v1.0.0 — December 2026 — public launch
+
+- Compliance checker: 8 questions × 8 jurisdictions (EU AI Act, Vietnam AI Law
+  + PDPL, Russia 243-FZ, Korea AI Basic Act, Japan AI Promotion Act + APPI,
+  Indonesia PDP Law, Brazil LGPD, Mexico LFPDPPP), private in-browser
+  evaluation, verdict + obligations map + fines + 5 steps, email capture.
+- 8 UI languages with hreflang + x-default; localized pay pages (СБП QR for
+  RU, VietQR BIDV for VN, KRW/JPY/MXN/BRL/USD invoice flows).
+- 4 free tools: chatbot disclosure generator, AI content label generator,
+  deadline calculator, AI usage policy generator.
+- Jurisdiction SEO pages in 8 languages; legal docs (Terms/Privacy/Refund) in
+  8 languages; landing variants for en/ru/vi.
+- Payment plumbing: CHECKOUT/PADDLE_CHECKOUT/TRIPWIRE maps with "PENDING"
+  fallback to invoice-by-email; FIRST10 promo.

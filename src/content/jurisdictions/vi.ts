@@ -7,6 +7,97 @@ import type { JurisdictionPageFull, JurisdictionSlug } from "../jurisdiction-url
 import { siblingJurisdictionLinks } from "../jurisdiction-urls";
 
 const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
+  "us-ai-laws": {
+    data: {
+      badge:
+        "Cập nhật: tháng 12/2026 · Colorado SB 26-189 · CA SB 942/SB 1000 · TX HB 149 · IL BIPA/AIVIA · NYC LL 144 · UT SB 149",
+      title:
+        "Luật AI của các bang Mỹ dành cho đội ngũ nhỏ: Colorado, California, Texas, Illinois, NYC — điều gì áp dụng và khi nào",
+      subtitle:
+        "Ở Mỹ chưa có luật AI liên bang, nhưng các bang không chờ: nghĩa vụ về \"quyết định hệ trọng\" ở Colorado từ 01.01.2027, quy tắc nguồn gốc nội dung ở California, quy định cấm ở Texas từ 01.01.2026, kiện tập thể về dữ liệu sinh trắc học ở Illinois và kiểm toán thiên lệch ở NYC. Một bản đồ duy nhất các nghĩa vụ ảnh hưởng đến SaaS hoặc doanh nghiệp trực tuyến nhỏ — kèm mẫu tài liệu sẵn dùng.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Các mốc thời gian quan trọng",
+          bullets: [
+            "Từ 01.01.2026 — Texas TRAIGA (HB 149) có hiệu lực: quy định cấm theo mục đích (xúi giục tự hại/bạo lực, phân biệt đối xử, deepfake/CSAM liên quan trẻ vị thành niên, xâm phạm quyền hiến định), nghĩa vụ của cơ quan nhà nước; chỉ tổng chưởng lý Texas thực thi, khung khắc phục 60 ngày, phạt $10.000–12.000 (khắc phục được) / $80.000–200.000 (không khắc phục) / $2.000–40.000 mỗi ngày cho vi phạm tiếp diễn.",
+            "Từ 01.01.2026 — California AB 2013: công bố công khai tài liệu dữ liệu huấn luyện cho mô hình generative phát hành từ 01.01.2022; nghĩa vụ đánh giá rủi ro của CPPA cũng áp dụng; California SB 53 bổ sung khung cho mô hình frontier (≥ 10^26 FLOP).",
+            "Từ 02.08.2026 — California AI Transparency Act (SB 942 theo AB 853): dữ liệu nguồn gốc, nhãn ẩn/hiện và nghĩa vụ phát hiện cho nhà cung cấp thuộc phạm vi — mở rộng bởi SB 1000 (ký ngày 30.09.2026): bỏ ngưỡng 1 triệu người dùng, thêm nghĩa vụ licensee/nền tảng cho 2027–2028. $5.000 mỗi vi phạm.",
+            "Từ 2024–2025 — Utah SB 149: công bố AI theo yêu cầu trong giao dịch tiêu dùng, công bố chủ động cho nghề được cấp phép, phạt tối đa $2.500; Utah HB 452 bổ sung nghĩa vụ chatbot sức khỏe tâm thần; Illinois HB 3773 (từ 01.01.2026) cấm AI phân biệt trong tuyển dụng và yêu cầu thông báo.",
+            "Hiệu lực từ 05.07.2023 — NYC Local Law 144: kiểm toán thiên lệch độc lập hằng năm cho công cụ tuyển dụng tự động, công bố tóm tắt kết quả và thông báo cho ứng viên tối thiểu 10 ngày làm việc; phạt DCWP $500 lần đầu / $500–1.500 lần sau, mỗi ngày là một vi phạm riêng. Illinois BIPA (kiện tập thể, $1.000–$5.000 mỗi vi phạm) áp dụng từ 2008.",
+            "Từ 01.01.2027 — Colorado SB 26-189 (ADMT Act, ký 14.05.2026, thay thế SB 24-205): tài liệu nhà phát triển, thông báo tại điểm tương tác, giải thích dễ hiểu trong 30 ngày sau kết quả bất lợi, quyền sửa dữ liệu và xem xét lại bởi con người, lưu hồ sơ 3 năm; quy định AG trước 01.01.2027. Cùng ngày: Colorado HB 26-1263 (Chatbot Safety Act) và nghĩa vụ chatbot theo California SB 243; nghĩa vụ thông báo/opt-out ADMT của CPPA cũng bắt đầu 01.01.2027.",
+          ],
+        },
+        {
+          h2: "Cần làm ngay bây giờ",
+          bullets: [
+            "Vẽ bản đồ hiện diện tại Mỹ: người dùng, ứng viên và nhân viên ở đâu, và bạn chạm tới những lĩnh vực được quản lý nào — tuyển dụng, nhà ở, tín dụng, bảo hiểm, giáo dục, y tế, dịch vụ công thiết yếu.",
+            "Rà soát luồng sinh trắc học trước: đồng ý bằng văn bản (Illinois BIPA), lịch lưu trữ-xóa, không bán dữ liệu sinh trắc — đây là rủi ro kiện tập thể lớn nhất ở Mỹ.",
+            "Nếu tuyển dụng bằng AI: lên lịch kiểm toán NYC LL 144, thêm thông báo ứng viên 10 ngày làm việc và quy trình thay thế, kiểm tra luồng đồng ý Illinois AIVIA (và xóa trong 30 ngày) và nghĩa vụ thông báo HB 3773.",
+            "Chuẩn bị gói Colorado ADMT trước 01.01.2027: thông báo tại điểm tương tác, mẫu giải thích kết quả bất lợi, yêu cầu tài liệu nhà phát triển, lưu hồ sơ 3 năm. Cùng gói này phủ nghĩa vụ CPPA bắt đầu cùng ngày.",
+            "Có chatbot — hãy công bố AI (Utah — theo yêu cầu ngay bây giờ; bảo vệ teen Colorado — từ 01.01.2027). Phát hành AI generative — công bố tài liệu dữ liệu huấn luyện (AB 2013) và kiểm tra nghĩa vụ nguồn gốc (SB 942/SB 1000).",
+          ],
+        },
+        {
+          h2: "Trách nhiệm pháp lý",
+          paragraphs: [
+            "Thực thi ở Mỹ được thiết kế hỗn hợp. Illinois BIPA được thực thi qua kiện tập thể tư nhân ($1.000 cẩu thả / $5.000 cố ý mỗi vi phạm, một lần bồi thường mỗi phương thức thu thập sau sửa đổi 2024). Texas và Colorado chỉ do tổng chưởng lý thực thi — với khung khắc phục 60 ngày (Colorado kéo dài đến 01.01.2030), còn DCWP ở New York tính mỗi ngày vi phạm là một vi phạm riêng.",
+            "Hai sự kiện cấp liên bang đáng theo dõi nhưng không làm ngừng các nghĩa vụ: Executive Order 14365 (ký 11.12.2025) gây áp lực lên các bang qua nguồn kinh phí, và vụ kiện xAI v. Weiser (D. Colo.) đã tạm ngừng thi hành SB 24-205 cũ — vốn được thay bằng ADMT Act từ 01.01.2027.",
+          ],
+        },
+        {
+          h2: "RegKit giúp gì",
+          paragraphs: [
+            "US State AI Kit ($79) biến bản đồ này thành tài liệu: ma trận luật các bang với trạng thái tháng 12/2026 của từng nghĩa vụ, mẫu đánh giá tác động ADMT, gói thông báo và công bố (thông báo ứng viên NYC, đồng ý Illinois AIVIA, công bố chatbot Utah, thông báo tại điểm tương tác Colorado), danh mục hệ thống AI, bộ câu hỏi thẩm định nhà cung cấp và hướng dẫn kiểm toán NYC. Word/PDF + Excel, 2–4 giờ hoàn thành — mọi sự kiện đều được xác minh theo nguồn sơ cấp liệt kê trong file SOURCES của kit.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Chưa có luật AI liên bang — luật của các bang có thực sự áp dụng cho công ty tôi?",
+          a: "Có, và chúng không chờ Washington. Năm 2025 có 1.208 dự luật AI được đệ trình ở các bang (145 được thông qua), đến tháng 3/2026 thêm 1.561 nữa. Luật các bang áp dụng cả với công ty ngoài nước Mỹ khi hệ thống của họ ảnh hưởng tới người dùng tại đó. EO 14365 gây áp lực qua kinh phí, nhưng thực sự bị tạm ngừng chỉ có Colorado SB 24-205 đang bị kiện — và nó được thay bằng SB 26-189.",
+        },
+        {
+          q: "Đạo luật nào nguy hiểm nhất cho một đội nhỏ?",
+          a: "Illinois BIPA — kiện tập thể tư nhân $1.000–$5.000/người/vi phạm, còn tính năng sinh trắc (đăng nhập bằng mặt, xác minh giấy tờ) dễ thêm mà không nhận ra nghĩa vụ. Thứ hai là NYC LL 144: $500–$1.500/vi phạm, tính theo từng ngày, cộng hồ sơ thông báo. Từ 01.01.2027 Colorado tham gia.",
+        },
+        {
+          q: "Colorado SB 26-189 yêu cầu cụ thể những gì?",
+          a: "Nó thay SB 24-205 bằng khung \"thông báo và công bố\" cho ADMT ảnh hưởng đáng kể tới quyết định hệ trọng: tài liệu nhà phát triển (mục đích, nhóm dữ liệu huấn luyện, giới hạn, hướng dẫn xem xét bởi con người), thông báo tại điểm tương tác, giải thích dễ hiểu trong 30 ngày sau kết quả bất lợi, quyền sửa dữ liệu và yêu cầu xem xét bởi con người, lưu hồ sơ 3 năm. Không còn nghĩa vụ đánh giá tác động hằng năm — nhưng quy định cuối của AG dự kiến trước 01.01.2027.",
+        },
+        {
+          q: "Quy tắc minh bạch của California có áp dụng khi công ty tôi không ở California?",
+          a: "Nếu dịch vụ generative của bạn tiếp tới người dùng ở California — có: nghĩa vụ SB 942/SB 1000 (dữ liệu nguồn gốc, công bố, giao diện phát hiện) áp dụng cho nhà cung cấp phục vụ người California, và SB 1000 đã bỏ ngưỡng 1 triệu người dùng/tháng trước đây. Nghĩa vụ AB 2013 áp dụng cho mô hình phát hành từ 01.01.2022.",
+        },
+        {
+          q: "Colorado SB 24-205 đã \"chết\"?",
+          a: "Thực tế là có: thi hành bị tạm ngừng bởi tòa trong xAI v. Weiser (tháng 4/2026), và tháng 5/2026 cơ quan lập pháp đã bãi bỏ rồi ban hành lại thành SB 26-189, hiệu lực từ 01.01.2027. Hãy chuẩn bị theo khung ADMT — thông báo, công bố, hồ sơ — chứ không theo chế độ quản trị rủi ro và đánh giá hằng năm cũ.",
+        },
+      ],
+      cta: {
+        title: "Sẵn sàng cho làn sóng 01.01.2027 trong một buổi tối",
+        text: "Chạy kiểm tra miễn phí trước — xem sản phẩm của bạn kích hoạt luật bang nào. Sau đó lấy kit và điền mẫu: thông báo, đồng ý, hướng dẫn kiểm toán và danh mục.",
+        primaryLabel: "US State AI Kit — $79",
+        primaryHref: "/pay/en/",
+        checkerLabel: "Kiểm tra miễn phí trước",
+        telegramNote: "Chúng tôi theo dõi thay đổi luật AI hằng ngày —",
+        telegramLabel: "Bản tin Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("us-ai-laws", "vi"),
+        { href: "/tools/chatbot-disclosure", label: "Miễn phí: trình tạo công bố chatbot" },
+        { href: "/tools/deadline-calculator", label: "Miễn phí: máy tính thời hạn" },
+      ],
+      disclaimer:
+        "Trang này cung cấp thông tin chung, không phải tư vấn pháp lý. Sự kiện được xác minh theo nguồn sơ cấp (leg.colorado.gov, leginfo.ca.gov, capitol.texas.gov, le.utah.gov, ilga.gov, nyc.gov) tính đến 13/12/2026; việc xây dựng quy định vẫn đang tiếp diễn — hãy xác minh trước khi ra quyết định.",
+    },
+    meta: {
+      title: "Luật AI các bang Mỹ 2026–2027: Colorado ADMT, California, Texas TRAIGA — cần làm gì",
+      description:
+        "Bản đồ luật AI các bang cho đội nhỏ: nghĩa vụ Colorado SB 26-189 từ 01.01.2027, quy tắc nguồn gốc California SB 942/SB 1000, quy định cấm Texas TRAIGA từ 01.01.2026, Illinois BIPA/AIVIA, kiểm toán NYC LL 144, Utah SB 149. Thông báo, đồng ý và kit $79.",
+    },
+  },
+
   "eu-ai-act": {
     data: {
       badge: "Cập nhật: tháng 12/2026 · phản ánh AI Omnibus (Quy định 2026/1744)",

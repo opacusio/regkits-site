@@ -15,6 +15,7 @@ interface StartScreenProps {
 
 const JURISDICTIONS: Jurisdiction[] = [
   "eu",
+  "us",
   "vn",
   "ru",
   "kr",

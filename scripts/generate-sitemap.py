@@ -14,6 +14,7 @@ LANGS = ["en", "ru", "vi", "ko", "ja", "id", "es", "pt"]
 # kit slug -> home language (root URL serves it)
 KITS = {
     "eu-ai-act": "en",
+    "us-ai-laws": "en",
     "243-fz": "ru",
     "luat-ai-vn": "vi",
     "korea-ai-act": "ko",

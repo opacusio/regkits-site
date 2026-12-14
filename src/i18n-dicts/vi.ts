@@ -37,6 +37,13 @@ export const vi: Dictionary = {
         start: "Bắt đầu",
         more: "Tìm hiểu thêm",
       },
+      us: {
+        name: "Luật AI các bang Mỹ",
+        laws: "CO SB 26-189 · CA SB 942/SB 1000 · TX HB 149 · IL BIPA · NYC LL 144 · UT SB 149",
+        desc: "Cho sản phẩm có người dùng tại Mỹ: nghĩa vụ ADMT ở Colorado từ 01.01.2027, quy tắc minh bạch của California, quy định cấm của Texas, luật dữ liệu sinh trắc học và tuyển dụng Illinois, kiểm toán thiên lệch ở NYC.",
+        start: "Bắt đầu",
+        more: "Tìm hiểu thêm",
+      },
       vn: {
         name: "Luật AI Việt Nam + PDPL",
         laws: "Luật 134/2025/QH15 · PDPL 91/2025/QH15",
@@ -112,7 +119,7 @@ export const vi: Dictionary = {
         badge: "Tiện ích trả phí",
         title: "Báo cáo cá nhân đầy đủ (PDF)",
         text:
-          "PDF cá nhân dựa trên câu trả lời của bạn: bản đồ nghĩa vụ đầy đủ, lịch thời hạn gắn với ngày ra mắt sản phẩm và kế hoạch hành động sẵn cho nhóm. Báo cáo kèm mã giảm giá cho bộ kit — về cơ bản tự hoàn vốn.",
+          "PDF cá nhân xây dựng từ kết quả kiểm tra của bạn và phiếu thông tin ngắn (gửi ngay sau khi đặt hàng): bản đồ nghĩa vụ đầy đủ, lịch thời hạn gắn với ngày ra mắt sản phẩm và kế hoạch hành động sẵn cho nhóm. Báo cáo kèm mã giảm giá cho bộ kit — về cơ bản tự hoàn vốn.",
         btn: "Đặt báo cáo — {price}",
       },
       email: {
@@ -169,6 +176,34 @@ export const vi: Dictionary = {
         },
         gpai: {
           text: "Bạn có tích hợp các mô hình AI đa năng (GPAI) của bên thứ ba (OpenAI, Google, Anthropic, v.v.) không?",
+          options: VI_OPTS,
+        },
+      },
+    },
+    us: {
+      questions: {
+        usUsers: {
+          text: "Bạn có cung cấp sản phẩm hoặc dịch vụ cho người dùng, khách hàng hoặc nhân viên đang ở Hoa Kỳ không?",
+          options: VI_OPTS,
+        },
+        biometrics: {
+          text: "Bạn có thu thập định danh sinh trắc học (nhận diện khuôn mặt, vân tay, giọng nói) của ứng viên, nhân viên hoặc khách hàng — đăng nhập bằng khuôn mặt, xác minh giấy tờ, chấm công sinh trắc học?",
+          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
+        },
+        hiring: {
+          text: "Bạn có dùng AI hoặc công cụ tự động để sàng lọc, chấm điểm hoặc lọc ứng viên (xếp hạng CV, phân tích phỏng vấn video, bài kiểm tra gamified)?",
+          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
+        },
+        consequential: {
+          text: "Bạn có dùng AI để đưa ra hoặc ảnh hưởng đáng kể đến các quyết định về việc làm, nhà ở, cho vay/tín dụng, bảo hiểm, giáo dục, y tế hoặc dịch vụ công thiết yếu?",
+          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
+        },
+        chatbots: {
+          text: "Bạn có vận hành chatbot hoặc AI companion tương tác với người tiêu dùng (hỗ trợ khách hàng, bot mang tính cảm xúc hoặc hỗ trợ sức khỏe tâm thần)?",
+          options: { yes: VI_OPTS.yes, no: VI_OPTS.no },
+        },
+        genContent: {
+          text: "Bạn có tạo hoặc phân phối nội dung do AI tạo (hình ảnh, video, âm thanh, văn bản) cho người dùng tại California, hoặc huấn luyện/phát hành mô hình generative?",
           options: VI_OPTS,
         },
       },
@@ -462,6 +497,88 @@ export const vi: Dictionary = {
         "Nếu bạn vận hành chatbot hoặc công bố nội dung do AI tạo, bổ sung thông báo AI và gắn nhãn nội dung (Điều 50).",
         "Nếu áp dụng Phụ lục III, thực hiện đánh giá khoảng cách với các yêu cầu rủi ro cao (quản trị rủi ro, quản trị dữ liệu, ghi nhật ký, giám sát của con người, đánh giá phù hợp) trước 02.12.2027 — thời hạn đã được dời theo AI Omnibus.",
         "Tổ chức đào tạo năng lực về AI (Điều 4) và lưu hồ sơ hoàn thành.",
+      ],
+    },
+    us: {
+      intro:
+        "Dựa trên câu trả lời của bạn — vị trí ước tính theo các đạo luật AI của bang hàng đầu tại Mỹ: Colorado SB 26-189 (ADMT Act), gói minh bạch của California, Texas TRAIGA, Illinois BIPA/AIVIA/HB 3773, NYC LL 144 và Utah SB 149.",
+      verdicts: {
+        high: {
+          label: "Nhiều nghĩa vụ của bang có khả năng áp dụng (cao)",
+          detail:
+            "Định danh sinh trắc học, tuyển dụng bằng AI hoặc các quyết định \"hệ trọng\" khiến bạn thuộc phạm vi của Illinois BIPA, NYC LL 144, Illinois AIVIA/HB 3773 và Colorado ADMT Act — những quy định có tiền thật sự vào cuộc: kiện tập thể và phạt của tổng chưởng lý bang.",
+        },
+        limited: {
+          label: "Rủi ro giới hạn (nghĩa vụ minh bạch)",
+          detail:
+            "Chatbot hoặc nội dung do AI tạo kích hoạt nghĩa vụ công bố: Utah SB 149 (công bố theo yêu cầu đã hiệu lực), quy tắc nguồn gốc nội dung của California (SB 942/SB 1000 — từ 02.08.2026) và từ 01.01.2027 là Colorado Chatbot Safety Act cùng nghĩa vụ chatbot theo California SB 243.",
+        },
+        minimal: {
+          label: "Rủi ro tối thiểu (thực hành tốt)",
+          detail:
+            "Không tìm thấy yếu tố kích hoạt luật của bang nào trong câu trả lời của bạn. Giữ danh mục hệ thống AI và kiểm tra lại khi thêm tính năng AI mới — luật AI của các bang thay đổi hằng quý (năm 2025 có 1.208 dự luật AI được đệ trình ở các bang).",
+        },
+      },
+      obligations: {
+        txScreen: {
+          title: "Texas TRAIGA — rà soát hành vi bị cấm",
+          desc: "Từ 01.01.2026, không được phát triển hoặc triển khai AI nhằm xúi giục tự hại/bạo lực, khuyến khích phạm tội, phân biệt đối xử trái pháp luật, tạo deepfake/CSAM liên quan đến trẻ vị thành niên hoặc xâm phạm quyền hiến định. Tổng chưởng lý Texas là cơ quan thực thi duy nhất; trước khi phạt có khung 60 ngày để khắc phục ($10.000–12.000 có thể khắc phục, $80.000–200.000 không khắc phục được, $2.000–40.000/ngày cho vi phạm tiếp diễn).",
+        },
+        bipa: {
+          title: "Illinois BIPA — đồng ý sinh trắc học và lịch lưu trữ",
+          desc: "Đồng ý bằng văn bản trước khi thu thập dữ liệu khuôn mặt/giọng nói/vân tay, lịch lưu trữ-xóa công khai, không bán hoặc hưởng lợi từ định danh sinh trắc học. Thực thi qua kiện tập thể: $1.000 (cẩu thả) / $5.000 (cố ý) mỗi vi phạm; sửa đổi 2024 giới hạn mỗi phương thức thu thập chỉ một lần bồi thường.",
+        },
+        aedt: {
+          title: "NYC LL 144 — kiểm toán thiên lệch và thông báo cho tuyển dụng AEDT",
+          desc: "Kiểm toán thiên lệch độc lập tối thiểu mỗi năm một lần, công bố tóm tắt kết quả kèm ngày kiểm toán, thông báo cho ứng viên tối thiểu 10 ngày làm việc trước khi dùng công cụ (30 ngày làm việc cho nhân viên hiện hữu khi dùng trong thăng tiến), và quy trình thay thế theo yêu cầu. Phạt DCWP: $500 lần đầu, $500–1.500 cho lần sau — mỗi ngày là một vi phạm riêng.",
+        },
+        aivia: {
+          title: "Illinois AI Video Interview Act — thông báo, giải thích, đồng ý",
+          desc: "Trước khi ghi hình: giải thích AI phân tích video như thế nào và đánh giá đặc điểm nào, xin sự đồng ý, chỉ chia sẻ bản ghi cho người xem xét đã được đào tạo, và xóa trong 30 ngày theo yêu cầu ứng viên. Khi AI sàng lọc ứng viên, Illinois thu thống kê nhân khẩu học; phạt dân sự tối đa $1.000 mỗi vi phạm.",
+        },
+        il3773: {
+          title: "Illinois HB 3773 — cấm AI phân biệt đối xử trong tuyển dụng",
+          desc: "Từ 01.01.2026, nhà tuyển dụng không được dùng AI (kể cả chỉ số thay thế) gây phân biệt trong quyết định việc làm và phải thông báo cho nhân viên/ứng viên khi dùng AI. Lưu hồ sơ 4 năm; quy định IDHR về nội dung thông báo đang hoàn thiện.",
+        },
+        coAdmt: {
+          title: "Colorado SB 26-189 (ADMT Act) — thông báo, công bố, hồ sơ",
+          desc: "Từ 01.01.2027, nếu ADMT của bạn ảnh hưởng đáng kể đến quyết định hệ trọng (việc làm, nhà ở, tín dụng, bảo hiểm, giáo dục, y tế, dịch vụ công thiết yếu): tài liệu từ nhà phát triển, thông báo tại điểm tương tác, giải thích bằng ngôn ngữ dễ hiểu trong 30 ngày sau kết quả bất lợi, quyền yêu cầu sửa dữ liệu và xem xét lại bởi con người, lưu hồ sơ 3 năm. Tổng chưởng lý thực thi với khung 60 ngày khắc phục; quy định cuối dự kiến trước 01.01.2027.",
+        },
+        caAdmt: {
+          title: "California CPPA — thông báo và quyền từ chối cho ADMT",
+          desc: "Từ 01.01.2027, quy định CPPA bổ sung thông báo trước khi dùng, quyền opt-out và quyền truy cập cho các quyết định tự động quan trọng (phạt điều chỉnh theo lạm phát tối đa $7.988/vi phạm cố ý). Nghĩa vụ đánh giá rủi ro đã áp dụng từ 01.01.2026.",
+        },
+        utDisclosure: {
+          title: "Utah SB 149 — công bố rằng người dùng đang nói với AI",
+          desc: "Từ 2024/2025: theo yêu cầu, cho người tiêu dùng biết họ đang tương tác với AI; công bố chủ động với các nghề được cấp phép trong tương tác rủi ro cao. Chatbot sức khỏe tâm thần (HB 452) phải công bố trước khi dùng, sau khoảng nghỉ 7 ngày và theo yêu cầu; không được bán dữ liệu sức khỏe định danh hay chạy quảng cáo nhắm mục tiêu theo nội dung người dùng nhập. Phạt tối đa $2.500/vi phạm.",
+        },
+        chatbotSafety: {
+          title: "Colorado Chatbot Safety Act + California SB 243 — bảo vệ trẻ vị thành niên",
+          desc: "Từ 01.01.2027: nhà vận hành chatbot phải ước tính tuổi người dùng, công bố tương tác AI, bảo vệ tuổi teen khỏi nội dung khiêu dâm và \"phụ thuộc cảm xúc mô phỏng\", xây dựng quy trình ứng phó tự hại, và không được mạo danh dịch vụ có giấy phép; California SB 243 bổ sung công bố cho companion bot và chuyển tiếp khủng hoảng tới cơ quan hỗ trợ.",
+        },
+        caTransparency: {
+          title: "California SB 942/SB 1000 — dữ liệu nguồn gốc và công cụ phát hiện",
+          desc: "Từ 02.08.2026 (SB 942 + AB 853; mở rộng bởi SB 1000 ngày 30.09.2026 — bỏ ngưỡng 1 triệu người dùng/tháng): nhà cung cấp thuộc phạm vi phải cung cấp dữ liệu nguồn gốc cho nội dung tạo ra, nhãn ẩn/hiện và giao diện phát hiện/xác minh. $5.000 mỗi vi phạm.",
+        },
+        ab2013: {
+          title: "California AB 2013 — công bố tài liệu dữ liệu huấn luyện",
+          desc: "Từ 01.01.2026, nhà phát triển AI generative phát hành từ 01.01.2022 phải công khai tài liệu về bộ dữ liệu huấn luyện (nguồn, có dữ liệu cá nhân hoặc nội dung có bản quyền không, thời gian thu thập).",
+        },
+      },
+      fines: {
+        title: "Rủi ro thực thi tại Mỹ",
+        text: "Kiện tập thể theo Illinois BIPA: $1.000–$5.000/người/vi phạm. Texas TRAIGA: $10.000–$200.000/vi phạm (chỉ tổng chưởng lý, khung khắc phục 60 ngày). California SB 942/SB 1000: $5.000/vi phạm. NYC LL 144: $500–$1.500/vi phạm, mỗi ngày tính riêng. Colorado: thực thi như \"thương mại lừa dối\" với khung khắc phục 60 ngày.",
+      },
+      note: {
+        title: "Quy định đang trong quá trình xây dựng",
+        text: "Quy định cuối của Colorado AG về ADMT dự kiến trước 01.01.2027, quy định thông báo của IDHR (Subpart J) chuẩn bị đệ trình lại, và lệnh hành pháp liên bang (EO 14365) cùng vụ kiện xAI v. Weiser đang định hình bối cảnh. Kiểm tra lại bản chụp này hằng tháng.",
+      },
+      steps: [
+        "Vẽ bản đồ hiện diện tại Mỹ: người dùng, ứng viên và nhân viên ở đâu, và bạn chạm tới những lĩnh vực được quản lý nào (tuyển dụng, tín dụng, nhà ở, bảo hiểm, giáo dục, y tế).",
+        "Rà soát luồng dữ liệu sinh trắc học trước — kiện tập thể BIPA là rủi ro lớn nhất: đồng ý bằng văn bản, lịch lưu trữ và không bán dữ liệu sinh trắc.",
+        "Nếu tuyển dụng bằng AI: lên lịch kiểm toán NYC LL 144, thêm thông báo 10 ngày làm việc và quy trình thay thế, kiểm tra luồng đồng ý Illinois AIVIA và nghĩa vụ thông báo HB 3773.",
+        "Chuẩn bị gói Colorado ADMT trước 01.01.2027: thông báo tại điểm tương tác, mẫu giải thích kết quả bất lợi, yêu cầu tài liệu từ nhà phát triển, lưu hồ sơ 3 năm.",
+        "Thêm công bố AI cho chatbot (Utah — theo yêu cầu ngay bây giờ; bảo vệ teen ở Colorado — từ 01.01.2027) và tài liệu nguồn gốc/dữ liệu huấn luyện của California nếu phát hành AI generative — sau đó kiểm tra lại hằng quý.",
       ],
     },
     vn: {

@@ -33,6 +33,13 @@ export const pt: Dictionary = {
         start: "Iniciar",
         more: "Saber mais",
       },
+      us: {
+        name: "Leis estaduais de IA (EUA)",
+        laws: "CO SB 26-189 · CA SB 942/SB 1000 · TX HB 149 · IL BIPA · NYC LL 144 · UT SB 149",
+        desc: "Para produtos com utilizadores nos EUA: deveres de ADMT no Colorado a partir de 01.01.2027, regras de transparência da Califórnia, proibições do Texas, biometria e recrutamento segundo Illinois, auditorias de viés em NYC.",
+        start: "Começar",
+        more: "Saber mais",
+      },
       vn: {
         name: "Vietnam AI Law + PDPL",
         laws: "Lei 134/2025/QH15 · PDPL 91/2025/QH15",
@@ -108,7 +115,7 @@ export const pt: Dictionary = {
         badge: "Complemento pago",
         title: "Relatório pessoal completo (PDF)",
         text:
-          "Um PDF personalizado com base nas suas respostas: o mapa completo das obrigações, um calendário de prazos ajustado à sua data de lançamento e um plano de ação pronto para a sua equipa. O relatório inclui um cupão para o kit completo — na prática, paga o próprio preço.",
+          "Um PDF personalizado com base no resultado do checker e num breve formulário (enviado logo após a encomenda): o mapa completo das obrigações, um calendário de prazos ajustado à sua data de lançamento e um plano de ação pronto para a sua equipa. O relatório inclui um cupão para o kit completo — na prática, paga o próprio preço.",
         btn: "Encomendar o relatório — {price}",
       },
       email: {
@@ -165,6 +172,34 @@ export const pt: Dictionary = {
         },
         gpai: {
           text: "Integra modelos de IA para fins gerais (GPAI) de terceiros (OpenAI, Google, Anthropic, etc.)?",
+          options: PT_OPTS,
+        },
+      },
+    },
+    us: {
+      questions: {
+        usUsers: {
+          text: "Oferece o seu produto ou serviço a utilizadores, clientes ou funcionários localizados nos Estados Unidos?",
+          options: PT_OPTS,
+        },
+        biometrics: {
+          text: "Recolhe identificadores biométricos (reconhecimento facial, impressões digitais, voz) de candidatos, funcionários ou clientes — login facial, verificação de identidade, controlo de presença biométrico?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        hiring: {
+          text: "Usa IA ou ferramentas automatizadas para pré-selecionar, pontuar ou filtrar candidatos (ranking de CV, análise de entrevistas em vídeo, testes gamificados)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        consequential: {
+          text: "Usa IA para tomar ou influenciar materialmente decisões sobre pessoas em emprego, habitação, crédito/empréstimos, seguros, educação, saúde ou serviços públicos essenciais?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        chatbots: {
+          text: "Opera chatbots ou IA de companhia que interagem com consumidores (apoio ao cliente, bots afetivos ou de apoio ao bem-estar emocional)?",
+          options: { yes: PT_OPTS.yes, no: PT_OPTS.no },
+        },
+        genContent: {
+          text: "Gera ou distribui conteúdos criados por IA (imagens, vídeo, áudio, texto) para utilizadores na Califórnia, ou treina/publica modelos generativos?",
           options: PT_OPTS,
         },
       },
@@ -458,6 +493,88 @@ export const pt: Dictionary = {
         "Se opera chatbots ou publica conteúdos gerados por IA, acrescente avisos de IA e marcações nos conteúdos (art. 50.º).",
         "Se o Anexo III se aplica, realize uma avaliação de lacunas face aos requisitos de risco elevado (gestão de riscos, governação de dados, registo de eventos, supervisão humana, avaliação da conformidade) antes de 02.12.2027 — o prazo adiado pelo Pacote Omnibus de IA.",
         "Proporcione a formação em literacia em IA (art. 4.º) e guarde os registos de conclusão.",
+      ],
+    },
+    us: {
+      intro:
+        "Com base nas suas respostas, esta é a sua posição indicativa sob as principais leis estaduais de IA dos EUA: Colorado SB 26-189 (ADMT Act), o pacote de transparência da Califórnia, Texas TRAIGA, Illinois BIPA/AIVIA/HB 3773, NYC LL 144 e Utah SB 149.",
+      verdicts: {
+        high: {
+          label: "Vários deveres estaduais provavelmente aplicáveis (Alto)",
+          detail:
+            "Identificadores biométricos, recrutamento assistido por IA ou decisões consequentes colocam-no no âmbito de Illinois BIPA, NYC LL 144, Illinois AIVIA/HB 3773 e da ADMT Act do Colorado — as regras com dinheiro real em jogo: ações coletivas e sanções dos procuradores-gerais estaduais.",
+        },
+        limited: {
+          label: "Risco limitado (deveres de transparência)",
+          detail:
+            "Chatbots ou conteúdos gerados por IA desencadeiam deveres de divulgação: Utah SB 149 (divulgação a pedido — já em vigor), regras de proveniência da Califórnia (SB 942/SB 1000 — desde 02.08.2026) e, a partir de 01.01.2027, a Lei de Segurança de Chatbots do Colorado e os deveres de chatbots da California SB 243.",
+        },
+        minimal: {
+          label: "Risco mínimo (boas práticas)",
+          detail:
+            "Não foram encontrados gatilhos de leis estaduais nas suas respostas. Mantenha o inventário de sistemas de IA e repita esta verificação sempre que adicionar uma função de IA — as leis estaduais mudam a cada trimestre (só em 2025 foram apresentados 1.208 projetos de lei sobre IA nos estados).",
+        },
+      },
+      obligations: {
+        txScreen: {
+          title: "Texas TRAIGA — triagem de práticas proibidas",
+          desc: "Desde 01.01.2026, a IA não pode ser desenvolvida ou implementada para incitar a automutilação ou violência, encorajar atos criminosos, discriminar ilegalmente, criar deepfakes/CSAM de menores ou infringir direitos constitucionais. O procurador-geral do Texas é o único executor; antes da sanção aplica-se um prazo de correção de 60 dias ($10.000–12.000 corrigíveis, $80.000–200.000 não corrigíveis, $2.000–40.000/dia por violações continuadas).",
+        },
+        bipa: {
+          title: "Illinois BIPA — consentimento biométrico e calendário de retenção",
+          desc: "Consentimento escrito antes de recolher dados de rosto/voz/impressões digitais, calendário público de retenção e eliminação, venda de identificadores biométricos proibida. Executado através de ações coletivas: $1.000 (negligência) / $5.000 (dolo) por violação; a emenda de 2024 limita a uma indemnização por método de recolha.",
+        },
+        aedt: {
+          title: "NYC LL 144 — auditoria de viés e avisos para AEDT de recrutamento",
+          desc: "Auditoria de viés independente pelo menos uma vez por ano, publicação do resumo de resultados com datas de auditoria, aviso ao candidato com pelo menos 10 dias úteis de antecedência antes do uso da ferramenta (30 dias úteis para funcionários em usos de promoção) e um processo alternativo a pedido. Sanções DCWP: $500 pela primeira violação, $500–1.500 pelas seguintes — cada dia conta como violação separada.",
+        },
+        aivia: {
+          title: "Illinois AI Video Interview Act — aviso, explicação, consentimento",
+          desc: "Antes de gravar: explique como a IA avalia o vídeo e que características procura, obtenha o consentimento, partilhe as gravações apenas com revisores formados e elimine em 30 dias a pedido do candidato. Quando a IA pré-seleciona candidatos, Illinois recolhe estatísticas demográficas; coimas civis até $1.000 por violação.",
+        },
+        il3773: {
+          title: "Illinois HB 3773 — proibição de IA discriminatória no emprego",
+          desc: "Desde 01.01.2026, os empregadores não podem usar IA (incluindo métricas substitutas) que discrimine em decisões de emprego e devem notificar funcionários e candidatos da sua utilização. Conserve registos durante 4 anos; as regras da IDHR sobre o conteúdo do aviso estão em fase final.",
+        },
+        coAdmt: {
+          title: "Colorado SB 26-189 (ADMT Act) — avisos, divulgações e registos",
+          desc: "A partir de 01.01.2027, se a sua ADMT influenciar materialmente decisões consequentes (emprego, habitação, crédito, seguros, educação, saúde, serviços públicos essenciais): documentação do desenvolvedor, aviso no ponto de interação, explicação em linguagem simples no prazo de 30 dias após um resultado adverso, direitos do consumidor para corrigir dados e obter revisão humana, retenção de registos 3 anos. Execução pelo procurador-geral com prazo de correção de 60 dias; regras finais previstas até 01.01.2027.",
+        },
+        caAdmt: {
+          title: "Regras CPPA da Califórnia — aviso e opt-out para ADMT",
+          desc: "A partir de 01.01.2027, a regulamentação ADMT da CPPA acrescenta um aviso prévio ao uso, um opt-out e direitos de acesso para decisões automatizadas significativas (coimas ajustadas pela inflação até $7.988 por violação intencional). O dever de avaliação de riscos já se aplica desde 01.01.2026.",
+        },
+        utDisclosure: {
+          title: "Utah SB 149 — divulgue que o utilizador fala com uma IA",
+          desc: "Desde 2024/2025: a pedido, informe os consumidores de que estão a interagir com IA; a divulgação proativa é obrigatória para profissões reguladas em interações de alto risco. Chatbots de saúde mental (HB 452) devem divulgar antes do uso, após uma pausa de 7 dias e a pedido, e não podem vender dados de saúde identificáveis nem exibir publicidade direcionada com base no que o utilizador escreve. Sanções até $2.500 por violação.",
+        },
+        chatbotSafety: {
+          title: "Lei de Segurança de Chatbots do Colorado + California SB 243 — proteção de menores",
+          desc: "A partir de 01.01.2027: os operadores de chatbots devem estimar a idade do utilizador, divulgar a interação com IA, proteger adolescentes de conteúdo sexual explícito e dependência emocional simulada, implementar protocolos de resposta à automutilação e deixar de fazer-se passar por serviços profissionais licenciados; a California SB 243 acrescenta divulgações para chatbots de companhia e encaminhamento em crises.",
+        },
+        caTransparency: {
+          title: "California SB 942/SB 1000 — dados de proveniência e ferramentas de deteção",
+          desc: "Desde 02.08.2026 (SB 942 + AB 853; ampliada pela SB 1000 a 30.09.2026 — o limiar de 1 milhão de utilizadores foi removido): os fornecedores abrangidos devem fornecer dados de proveniência do conteúdo gerado, marcas latentes/visíveis e uma interface de deteção/verificação. $5.000 por violação.",
+        },
+        ab2013: {
+          title: "California AB 2013 — publicar a documentação dos dados de treino",
+          desc: "Desde 01.01.2026, os developers de IA generativa lançada a 01.01.2022 ou depois devem publicar documentação dos conjuntos de dados de treino (fontes, se incluem dados pessoais ou material protegido, períodos de recolha).",
+        },
+      },
+      fines: {
+        title: "Exposição sancionatória nos EUA",
+        text: "Ações coletivas por Illinois BIPA: $1.000–$5.000 por pessoa e por violação. Texas TRAIGA: $10.000–$200.000 por violação (só procurador-geral, prazo de 60 dias). California SB 942/SB 1000: $5.000 por violação. NYC LL 144: $500–$1.500 por violação, cada dia em separado. Colorado: execução como prática comercial enganosa com prazo de correção de 60 dias.",
+      },
+      note: {
+        title: "Regras em curso de aprovação",
+        text: "As regras finais de ADMT do procurador-geral do Colorado são esperadas até 01.01.2027, as regras de aviso da IDHR de Illinois (Subpart J) estão a ser reapresentadas, e uma ordem executiva federal (EO 14365) mais o litígio xAI v. Weiser estão a moldar o panorama. Reveja esta fotografia mensalmente.",
+      },
+      steps: [
+        "Mapeie a sua presença nos EUA: onde estão os seus utilizadores, candidatos e funcionários e que domínios regulados toca (recrutamento, crédito, habitação, seguros, educação, saúde).",
+        "Revise primeiro os fluxos biométricos — as ações coletivas por BIPA são o maior risco de litígio: consentimento escrito, calendário de retenção e proibição de vender biometria.",
+        "Se recruta com IA: agende a auditoria de viés da NYC LL 144, acrescente o aviso de 10 dias úteis e um processo alternativo, e verifique os fluxos de consentimento da Illinois AIVIA e os avisos da HB 3773.",
+        "Prepare o pacote ADMT do Colorado antes de 01.01.2027: aviso no ponto de interação, modelo de explicação de resultados adversos, pedidos de documentação ao desenvolvedor, retenção de registos 3 anos.",
+        "Acrescente a divulgação de IA para chatbots (Utah — a pedido, já em vigor; proteção de adolescentes no Colorado — a partir de 01.01.2027) e a documentação de proveniência/dados de treino da Califórnia se publicar IA generativa — depois repita esta verificação a cada trimestre.",
       ],
     },
     vn: {

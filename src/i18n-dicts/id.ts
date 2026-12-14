@@ -33,6 +33,13 @@ export const id: Dictionary = {
         start: "Mulai",
         more: "Selengkapnya",
       },
+      us: {
+        name: "Hukum AI Negara Bagian AS",
+        laws: "CO SB 26-189 · CA SB 942/SB 1000 · TX HB 149 · IL BIPA · NYC LL 144 · UT SB 149",
+        desc: "Untuk produk dengan pengguna di AS: kewajiban ADMT Colorado mulai 01.01.2027, aturan transparansi California, larangan Texas, hukum biometrik & rekrutmen Illinois, audit bias NYC.",
+        start: "Mulai",
+        more: "Selengkapnya",
+      },
       vn: {
         name: "Vietnam AI Law + PDPL",
         laws: "Law 134/2025/QH15 · PDPL 91/2025/QH15",
@@ -108,7 +115,7 @@ export const id: Dictionary = {
         badge: "Tambahan berbayar",
         title: "Laporan personal lengkap (PDF)",
         text:
-          "PDF yang dipersonalisasi berdasarkan jawaban Anda: peta kewajiban lengkap, kalender tenggat waktu yang terkait dengan tanggal peluncuran Anda, dan rencana aksi siap pakai untuk tim Anda. Laporan ini menyertakan kupon untuk kit lengkap — praktis membayar biayanya sendiri.",
+          "PDF yang dipersonalisasi berdasarkan hasil pemeriksaan Anda plus formulir isian singkat (dikirim tepat setelah pemesanan): peta kewajiban lengkap, kalender tenggat waktu yang terkait dengan tanggal peluncuran Anda, dan rencana aksi siap pakai untuk tim Anda. Laporan ini menyertakan kupon untuk kit lengkap — praktis membayar biayanya sendiri.",
         btn: "Pesan laporan — {price}",
       },
       email: {
@@ -165,6 +172,34 @@ export const id: Dictionary = {
         },
         gpai: {
           text: "Apakah Anda mengintegrasikan model AI tujuan umum (GPAI) dari pihak ketiga (OpenAI, Google, Anthropic, dll.)?",
+          options: ID_OPTS,
+        },
+      },
+    },
+    us: {
+      questions: {
+        usUsers: {
+          text: "Apakah Anda menawarkan produk atau layanan kepada pengguna, pelanggan, atau karyawan yang berada di Amerika Serikat?",
+          options: ID_OPTS,
+        },
+        biometrics: {
+          text: "Apakah Anda mengumpulkan pengidentifikasi biometrik (pengenalan wajah, sidik jari, cetakan suara) dari pelamar, karyawan, atau pelanggan — login wajah, verifikasi dokumen, mesin absensi biometrik?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        hiring: {
+          text: "Apakah Anda menggunakan AI atau alat otomatis untuk menyaring, menilai, atau memfilter kandidat (peringkat CV, analisis wawancara video, tes gamifikasi)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        consequential: {
+          text: "Apakah Anda menggunakan AI untuk membuat atau memengaruhi secara material keputusan tentang orang di bidang ketenagakerjaan, perumahan, pinjaman/kredit, asuransi, pendidikan, kesehatan, atau layanan pemerintah esensial?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        chatbots: {
+          text: "Apakah Anda menjalankan chatbot atau AI pendamping yang berinteraksi dengan konsumen (dukungan pelanggan, bot afektif atau dukungan kesehatan mental)?",
+          options: { yes: ID_OPTS.yes, no: ID_OPTS.no },
+        },
+        genContent: {
+          text: "Apakah Anda membuat atau mendistribusikan konten buatan AI (gambar, video, audio, teks) untuk pengguna di California, atau melatih/meluncurkan model generatif?",
           options: ID_OPTS,
         },
       },
@@ -458,6 +493,88 @@ export const id: Dictionary = {
         "Jika Anda menjalankan chatbot atau menerbitkan konten yang dihasilkan AI, tambahkan pengungkapan AI dan label konten (Pasal 50).",
         "Jika Lampiran III berlaku, lakukan penilaian kesenjangan terhadap persyaratan berisiko tinggi (manajemen risiko, tata kelola data, pencatatan log, pengawasan manusia, penilaian kesesuaian) sebelum 02.12.2027 — tenggat waktu yang ditunda oleh AI Omnibus.",
         "Selenggarakan pelatihan literasi AI (Pasal 4) dan simpan catatan penyelesaiannya.",
+      ],
+    },
+    us: {
+      intro:
+        "Berdasarkan jawaban Anda, berikut posisi indikatif Anda di bawah undang-undang AI negara bagian AS terkemuka: Colorado SB 26-189 (ADMT Act), paket transparansi California, Texas TRAIGA, Illinois BIPA/AIVIA/HB 3773, NYC LL 144, dan Utah SB 149.",
+      verdicts: {
+        high: {
+          label: "Kemungkinan Besar Ada Kewajiban Multi-Negara Bagian (High)",
+          detail:
+            "Pengidentifikasi biometrik, rekrutmen berbantuan AI, atau keputusan konsekuensial menempatkan Anda dalam cakupan Illinois BIPA, NYC LL 144, Illinois AIVIA/HB 3773, dan Colorado ADMT Act — aturan dengan risiko uang nyata: gugatan kelompok dan penalti jaksa agung negara bagian.",
+        },
+        limited: {
+          label: "Risiko Terbatas (Kewajiban Transparansi)",
+          detail:
+            "Chatbot atau konten buatan AI memicu kewajiban pengungkapan: Utah SB 149 (pengungkapan atas permintaan — sudah berlaku), aturan provenance California (SB 942/SB 1000 — sejak 02.08.2026), dan mulai 01.01.2027 Colorado Chatbot Safety Act serta kewajiban chatbot California SB 243.",
+        },
+        minimal: {
+          label: "Risiko Minimal (Praktik Baik)",
+          detail:
+            "Tidak ditemukan pemicu undang-undang negara bagian AS dalam jawaban Anda. Pertahankan inventaris sistem AI dan jalankan ulang pemeriksaan ini setiap menambah fitur AI — hukum AI negara bagian berubah setiap kuartal (saja pada 2025 ada 1.208 RUU AI diajukan di negara-negara bagian).",
+        },
+      },
+      obligations: {
+        txScreen: {
+          title: "Texas TRAIGA — penyaringan praktik terlarang",
+          desc: "Sejak 01.01.2026, AI tidak boleh dikembangkan atau diterapkan untuk mendorong melukai diri/kekerasan, memicu tindak kriminal, diskriminasi melawan hukum, membuat deepfake/CSAM anak di bawah umur, atau melanggar hak konstitusional. Jaksa Agung Texas adalah penegak tunggal; ada jendela perbaikan 60 hari sebelum penalti ($10.000–12.000 dapat diperbaiki, $80.000–200.000 tidak dapat, $2.000–40.000/hari untuk pelanggaran berkelanjutan).",
+        },
+        bipa: {
+          title: "Illinois BIPA — persetujuan biometrik dan jadwal retensi",
+          desc: "Persetujuan tertulis sebelum mengumpulkan data wajah/suara/sidik jari, jadwal retensi-penghapusan publik, dilarang menjual pengidentifikasi biometrik. Penegakan melalui gugatan kelompok: $1.000 (kelalaian) / $5.000 (disengaja) per pelanggaran; amandemen 2024 membatasi satu pemulihan per metode pengumpulan.",
+        },
+        aedt: {
+          title: "NYC LL 144 — audit bias dan pemberitahuan untuk AEDT rekrutmen",
+          desc: "Audit bias independen setidaknya setahun sekali, publikasi ringkasan hasil dengan tanggal audit, pemberitahuan kandidat minimal 10 hari kerja sebelum alat digunakan (30 hari kerja untuk karyawan dalam penggunaan promosi), dan proses alternatif atas permintaan. Penalti DCWP: $500 untuk pelanggaran pertama, $500–1.500 untuk pelanggaran berikutnya — setiap hari dihitung pelanggaran terpisah.",
+        },
+        aivia: {
+          title: "Illinois AI Video Interview Act — pemberitahuan, penjelasan, persetujuan",
+          desc: "Sebelum merekam: jelaskan bagaimana AI mengevaluasi video dan karakteristik apa yang dinilai, dapatkan persetujuan, bagikan rekaman hanya dengan peninjau terlatih, dan hapus dalam 30 hari atas permintaan pelamar. Ketika AI menyaring pelamar, Illinois mengumpulkan statistik demografis; penalti sipil hingga $1.000 per pelanggaran.",
+        },
+        il3773: {
+          title: "Illinois HB 3773 — larangan AI diskriminatif dalam ketenagakerjaan",
+          desc: "Sejak 01.01.2026, pemberi kerja dilarang menggunakan AI (termasuk metrik proksi) yang mendiskriminasi dalam keputusan ketenagakerjaan dan wajib memberi tahu karyawan/pelamar saat AI digunakan. Simpan catatan 4 tahun; aturan IDHR tentang isi pemberitahuan sedang difinalkan.",
+        },
+        coAdmt: {
+          title: "Colorado SB 26-189 (ADMT Act) — pemberitahuan, pengungkapan, catatan",
+          desc: "Mulai 01.01.2027, jika ADMT Anda memengaruhi secara material keputusan konsekuensial (ketenagakerjaan, perumahan, pinjaman, asuransi, pendidikan, kesehatan, layanan pemerintah esensial): dokumentasi pengembang, pemberitahuan di titik interaksi, penjelasan bahasa sederhana dalam 30 hari setelah hasil merugikan, hak konsumen memperbaiki data dan mendapat peninjauan manusia, retensi catatan 3 tahun. Penegakan oleh jaksa agung dengan jendela perbaikan 60 hari; aturan final diharapkan sebelum 01.01.2027.",
+        },
+        caAdmt: {
+          title: "Aturan CPPA California — pemberitahuan dan opt-out ADMT",
+          desc: "Mulai 01.01.2027, regulasi ADMT CPPA menambahkan pemberitahuan pra-penggunaan, opt-out, dan hak akses untuk keputusan otomatis signifikan (denda setelah penyesuaian inflasi hingga $7.988 per pelanggaran disengaja). Kewajiban penilaian risiko sudah berlaku sejak 01.01.2026.",
+        },
+        utDisclosure: {
+          title: "Utah SB 149 — ungkapkan bahwa pengguna berbicara dengan AI",
+          desc: "Sejak 2024/2025: atas permintaan, beri tahu konsumen bahwa mereka berinteraksi dengan AI; pengungkapan proaktif untuk profesi lisensi dalam interaksi berisiko tinggi. Chatbot kesehatan mental (HB 452) wajib mengungkap sebelum digunakan, setelah jeda 7 hari, dan atas permintaan; dilarang menjual data kesehatan yang teridentifikasi dan menayangkan iklan bertarget berdasarkan masukan pengguna. Penalti hingga $2.500 per pelanggaran.",
+        },
+        chatbotSafety: {
+          title: "Colorado Chatbot Safety Act + California SB 243 — perlindungan anak di bawah umur",
+          desc: "Mulai 01.01.2027: operator chatbot wajib memperkirakan usia pengguna, mengungkap interaksi AI, melindungi remaja dari konten eksplisit dan ketergantungan emosional simulasi, membangun protokol respons luka diri, dan tidak boleh berpura-pura menjadi layanan berlisensi; California SB 243 menambah pengungkapan companion bot dan rujukan krisis.",
+        },
+        caTransparency: {
+          title: "California SB 942/SB 1000 — data provenance dan alat deteksi",
+          desc: "Sejak 02.08.2026 (SB 942 + AB 853; diperluas oleh SB 1000 pada 30.09.2026 — ambang 1 juta pengguna dihapus): penyedia tercakup wajib menyediakan data provenance untuk konten yang dihasilkan, label laten/manifest, dan antarmuka deteksi/verifikasi. $5.000 per pelanggaran.",
+        },
+        ab2013: {
+          title: "California AB 2013 — publikasi dokumentasi data pelatihan",
+          desc: "Sejak 01.01.2026, pengembang AI generatif yang dirilis 01.01.2022 atau setelahnya wajib mempublikasikan dokumentasi dataset pelatihan (sumber, keberadaan data pribadi atau materi berhak cipta, periode pengumpulan).",
+        },
+      },
+      fines: {
+        title: "Paparan penegakan hukum di AS",
+        text: "Gugatan kelompok Illinois BIPA: $1.000–$5.000 per orang per pelanggaran. Texas TRAIGA: $10.000–$200.000 per pelanggaran (hanya jaksa agung, jendela 60 hari). California SB 942/SB 1000: $5.000 per pelanggaran. NYC LL 144: $500–$1.500 per pelanggaran, setiap hari terpisah. Colorado: penegakan sebagai praktik dagang menipu dengan jendela perbaikan 60 hari.",
+      },
+      note: {
+        title: "Pembuatan aturan sedang berlangsung",
+        text: "Aturan final ADMT dari Jaksa Agung Colorado diharapkan sebelum 01.01.2027, aturan pemberitahuan IDHR Illinois (Subpart J) sedang diajukan ulang, sementara perintah eksekutif federal (EO 14365) dan litigasi xAI v. Weiser membentuk lanskap. Periksa ulang potret ini setiap bulan.",
+      },
+      steps: [
+        "Petakan jejak Anda di AS: di mana pengguna, pelamar, dan karyawan Anda, serta domain terregulasi apa yang Anda sentuh (rekrutmen, kredit, perumahan, asuransi, pendidikan, kesehatan).",
+        "Saring alur biometrik lebih dulu — gugatan kelompok BIPA adalah risiko litigasi terbesar: persetujuan tertulis, jadwal retensi, dan larangan penjualan data biometrik.",
+        "Jika Anda merekrut dengan AI: jadwalkan audit bias NYC LL 144, tambahkan pemberitahuan 10 hari kerja dan proses alternatif, serta periksa alur persetujuan Illinois AIVIA dan kewajiban pemberitahuan HB 3773.",
+        "Siapkan paket Colorado ADMT sebelum 01.01.2027: pemberitahuan di titik interaksi, templat penjelasan hasil merugikan, permintaan dokumentasi pengembang, retensi catatan 3 tahun.",
+        "Tambahkan pengungkapan AI untuk chatbot (Utah — atas permintaan sekarang; perlindungan remaja Colorado — mulai 01.01.2027) dan dokumentasi provenance/data pelatihan California jika Anda meluncurkan AI generatif — lalu jalankan ulang pemeriksaan ini setiap kuartal.",
       ],
     },
     vn: {

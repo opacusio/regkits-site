@@ -7,13 +7,14 @@
 export type Lang = "en" | "vi" | "ru" | "ko" | "ja" | "id" | "es" | "pt";
 
 /**
- * Jurisdiction flows offered by the checker. Eight kits as of December 2026:
- * eu (EU AI Act), vn (Vietnam AI Law + PDPL), ru (Russia 243-FZ), kr (Korea AI
- * Basic Act), jp (Japan AI Promotion Act + APPI), id (Indonesia PDP Law),
- * br (Brazil LGPD), mx (Mexico new LFPDPPP).
+ * Jurisdiction flows offered by the checker. Nine kits as of December 2026:
+ * eu (EU AI Act), us (US state AI laws), vn (Vietnam AI Law + PDPL),
+ * ru (Russia 243-FZ), kr (Korea AI Basic Act), jp (Japan AI Promotion Act
+ * + APPI), id (Indonesia PDP Law), br (Brazil LGPD), mx (Mexico LFPDPPP).
  */
 export type Jurisdiction =
   | "eu"
+  | "us"
   | "vn"
   | "ru"
   | "kr"

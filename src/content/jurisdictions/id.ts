@@ -6,6 +6,97 @@ import type { JurisdictionPageFull, JurisdictionSlug } from "../jurisdiction-url
 import { siblingJurisdictionLinks } from "../jurisdiction-urls";
 
 const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
+  "us-ai-laws": {
+    data: {
+      badge:
+        "Diperbarui: Desember 2026 · Colorado SB 26-189 · CA SB 942/SB 1000 · TX HB 149 · IL BIPA/AIVIA · NYC LL 144 · UT SB 149",
+      title:
+        "Hukum AI negara bagian AS untuk tim kecil: Colorado, California, Texas, Illinois, NYC — apa yang berlaku, dan kapan",
+      subtitle:
+        "Belum ada undang-undang AI federal di AS, tetapi negara bagian tidak menunggu: kewajiban \"keputusan konsekuensial\" di Colorado mulai 01.01.2027, aturan provenance di California, larangan di Texas sejak 01.01.2026, gugatan kelompok biometrik di Illinois dan audit bias di NYC. Satu peta kewajiban yang menyentuh SaaS atau bisnis online kecil — dengan templat siap pakai.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Tenggat yang penting",
+          bullets: [
+            "Sejak 01.01.2026 — Texas TRAIGA (HB 149) berlaku: larangan berbasis intent (pemanasan luka diri/kekerasan, diskriminasi, deepfake/CSAM anak di bawah umur, pelanggaran hak konstitusional), kewajiban AI pemerintah; penegakan hanya oleh jaksa agung, jendela perbaikan 60 hari, penalti $10.000–12.000 (dapat diperbaiki) / $80.000–200.000 (tidak) / $2.000–40.000 per hari untuk pelanggaran berkelanjutan.",
+            "Sejak 01.01.2026 — California AB 2013: dokumentasi data pelatihan publik untuk model generatif yang dirilis 01.01.2022 atau setelahnya; kewajiban penilaian risiko CPPA juga berlaku; California SB 53 menambahkan kerangka model frontier (≥ 10^26 FLOP).",
+            "Sejak 02.08.2026 — California AI Transparency Act (SB 942, dipindahkan oleh AB 853): data provenance, label laten/manifest, dan kewajiban deteksi untuk penyedia tercakup — diperluas oleh SB 1000 (ditandatangani 30.09.2026): ambang 1 juta pengguna dihapus, kewajiban licensee/platform untuk 2027–2028 ditambahkan. $5.000 per pelanggaran.",
+            "Sejak 2024–2025 — Utah SB 149: pengungkapan AI atas permintaan dalam transaksi konsumen, pengungkapan proaktif untuk profesi berlisensi, penalti hingga $2.500; Utah HB 452 menambah kewajiban chatbot kesehatan mental; Illinois HB 3773 (sejak 01.01.2026) melarang AI diskriminatif dalam ketenagakerjaan dan mewajibkan pemberitahuan.",
+            "Berlaku sejak 05.07.2023 — NYC Local Law 144: audit bias independen tahunan untuk alat keputusan ketenagakerjaan otomatis, publikasi ringkasan hasil, dan pemberitahuan kandidat minimal 10 hari kerja sebelum digunakan; penalti DCWP $500 pertama / $500–1.500 berikutnya, setiap hari pelanggaran terpisah. Illinois BIPA (gugatan kelompok privat, $1.000–$5.000 per pelanggaran) berlaku sejak 2008.",
+            "Mulai 01.01.2027 — Colorado SB 26-189 (ADMT Act, ditandatangani 14.05.2026, menggantikan SB 24-205): dokumentasi pengembang, pemberitahuan di titik interaksi, penjelasan bahasa sederhana dalam 30 hari setelah hasil merugikan, hak koreksi data dan peninjauan manusia, retensi catatan 3 tahun; aturan AG sebelum 01.01.2027. Hari yang sama: Colorado HB 26-1263 (Chatbot Safety Act) dan kewajiban chatbot California SB 243; kewajiban pemberitahuan/opt-out ADMT CPPA juga dimulai 01.01.2027.",
+          ],
+        },
+        {
+          h2: "Yang perlu dilakukan sekarang",
+          bullets: [
+            "Petakan jejak Anda di AS: di mana pengguna, pelamar, dan karyawan Anda, serta domain terregulasi apa yang disentuh — ketenagakerjaan, perumahan, kredit, asuransi, pendidikan, kesehatan, layanan pemerintah esensial.",
+            "Saring alur biometrik lebih dulu: persetujuan tertulis (Illinois BIPA), jadwal retensi-penghapusan, larangan menjual biometrik — ini paparan gugatan kelompok terbesar di AS.",
+            "Jika merekrut dengan AI: jadwalkan audit bias NYC LL 144, tambahkan pemberitahuan kandidat 10 hari kerja dan proses alternatif, periksa alur persetujuan Illinois AIVIA (dan penghapusan 30 hari) serta kewajiban pemberitahuan HB 3773.",
+            "Siapkan paket Colorado ADMT sebelum 01.01.2027: pemberitahuan di titik interaksi, templat penjelasan hasil merugikan, permintaan dokumentasi pengembang, retensi catatan 3 tahun. Paket yang sama juga menutup kewajiban CPPA yang dimulai hari yang sama.",
+            "Menjalankan chatbot — ungkapkan AI (Utah — atas permintaan sekarang; perlindungan remaja Colorado — mulai 01.01.2027). Meluncurkan AI generatif — publikasikan dokumentasi data pelatihan (AB 2013) dan periksa kewajiban provenance (SB 942/SB 1000).",
+          ],
+        },
+        {
+          h2: "Tanggung jawab hukum",
+          paragraphs: [
+            "Penegakan di AS sengaja dibuat campuran. Illinois BIPA ditegakkan melalui gugatan kelompok privat ($1.000 kelalaian / $5.000 disengaja per pelanggaran, satu pemulihan per metode pengumpulan setelah amandemen 2024). Texas dan Colorado ditegakkan hanya oleh jaksa agung — dengan jendela perbaikan 60 hari (Colorado berlaku hingga 01.01.2030) — dan DCWP New York menghitung setiap hari ketidakpatuhan sebagai pelanggaran terpisah.",
+            "Dua peristiwa tingkat federal layak dipantau tetapi tidak menghentikan kewajiban: Executive Order 14365 (ditandatangani 11.12.2025) menekan regulasi negara bagian melalui pendanaan, dan litigasi xAI v. Weiser (D. Colo.) menangguhkan penegakan SB 24-205 lama — yang digantikan ADMT Act mulai 01.01.2027.",
+          ],
+        },
+        {
+          h2: "Cara RegKit membantu",
+          paragraphs: [
+            "US State AI Kit ($79) mengubah peta ini menjadi dokumen: matriks hukum negara bagian dengan status Desember 2026 untuk setiap kewajiban, templat penilaian dampak ADMT, paket pemberitahuan dan pengungkapan (pemberitahuan kandidat NYC, persetujuan Illinois AIVIA, pengungkapan chatbot Utah, pemberitahuan titik interaksi Colorado), register inventaris AI, kuesioner uji tuntas vendor, dan panduan audit NYC. Word/PDF + Excel, selesai dalam 2–4 jam — setiap fakta diverifikasi terhadap sumber primer yang tercantum di file SOURCES kit.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Belum ada undang-undang AI federal — apakah hukum negara bagian benar-benar berlaku untuk perusahaan saya?",
+          a: "Ya, dan mereka tidak menunggu Washington. Pada 2025 saja ada 1.208 RUU AI diajukan di negara-negara bagian (145 disahkan), dan 1.561 lagi hingga Maret 2026. Hukum negara bagian menjangkau perusahaan di luar AS kapan pun output sistemnya memengaruhi pengguna di sana. EO 14365 menekan lewat pendanaan, tetapi yang benar-benar ditangguhkan hanya Colorado SB 24-205 yang digugat — dan digantikan SB 26-189.",
+        },
+        {
+          q: "Undang-undang mana yang paling berbahaya untuk tim kecil?",
+          a: "Illinois BIPA — gugatan kelompok privat $1.000–$5.000 per orang per pelanggaran, dan fitur biometrik (login wajah, verifikasi ID) mudah ditambahkan tanpa menyadari kewajibannya. Kedua adalah NYC LL 144: $500–$1.500 per pelanggaran dihitung per hari, plus dokumen pemberitahuan. Mulai 01.01.2027 Colorado bergabung.",
+        },
+        {
+          q: "Apa persisnya yang diminta Colorado SB 26-189?",
+          a: "Ia menggantikan SB 24-205 dengan kerangka \"pemberitahuan dan pengungkapan\" untuk ADMT yang memengaruhi secara material keputusan konsekuensial: dokumentasi pengembang (kegunaan yang dimaksud, kategori data pelatihan, keterbatasan, instruksi peninjauan manusia), pemberitahuan di titik interaksi, penjelasan bahasa sederhana dalam 30 hari setelah hasil merugikan, hak koreksi data dan peninjauan manusia, retensi catatan 3 tahun. Mandat penilaian dampak tahunan sudah tidak ada — tetapi aturan final AG diharapkan sebelum 01.01.2027.",
+        },
+        {
+          q: "Apakah aturan transparansi California berlaku jika perusahaan saya tidak di California?",
+          a: "Jika layanan generatif Anda menjangkau pengguna di California — ya: kewajiban SB 942/SB 1000 (data provenance, pengungkapan, antarmuka deteksi) berlaku untuk penyedia tercakup yang melayani penduduk California, dan SB 1000 menghapus ambang 1 juta pengguna bulanan sebelumnya. Kewajiban dokumentasi AB 2013 berlaku untuk model yang dirilis 01.01.2022 atau setelahnya.",
+        },
+        {
+          q: "Apakah Colorado SB 24-205 sudah mati?",
+          a: "Secara efektif, ya: penegakan ditangguhkan pengadilan dalam xAI v. Weiser (April 2026), dan pada Mei 2026 legislatif mencabut lalu mengundangkannya kembali sebagai SB 26-189 yang berlaku 01.01.2027. Bangun untuk kerangka ADMT — pemberitahuan, pengungkapan, catatan — bukan rezim lama manajemen risiko dan penilaian tahunan.",
+        },
+      ],
+      cta: {
+        title: "Siap menghadapi gelombang 01.01.2027 dalam satu malam",
+        text: "Jalankan pemeriksaan gratis dulu — lihat hukum negara bagian mana yang memicu produk Anda. Lalu ambil kit dan isi templatnya: pemberitahuan, persetujuan, panduan audit, dan register.",
+        primaryLabel: "US State AI Kit — $79",
+        primaryHref: "/pay/en/",
+        checkerLabel: "Pemeriksaan gratis dulu",
+        telegramNote: "Kami memantau perubahan hukum AI setiap hari —",
+        telegramLabel: "Digest Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("us-ai-laws", "id"),
+        { href: "/tools/chatbot-disclosure", label: "Gratis: generator pengungkapan chatbot" },
+        { href: "/tools/deadline-calculator", label: "Gratis: kalkulator tenggat" },
+      ],
+      disclaimer:
+        "Halaman ini memberikan informasi umum, bukan nasihat hukum. Fakta diverifikasi terhadap sumber primer (leg.colorado.gov, leginfo.ca.gov, capitol.texas.gov, le.utah.gov, ilga.gov, nyc.gov) per 13 Desember 2026; pembuatan aturan masih berlangsung — verifikasi sebelum mengambil keputusan.",
+    },
+    meta: {
+      title: "Hukum AI negara bagian AS 2026–2027: Colorado ADMT, transparansi California, Texas TRAIGA — panduan",
+      description:
+        "Peta hukum AI negara bagian untuk tim kecil: kewajiban Colorado SB 26-189 mulai 01.01.2027, aturan provenance California SB 942/SB 1000, larangan Texas TRAIGA sejak 01.01.2026, Illinois BIPA/AIVIA, audit bias NYC LL 144, Utah SB 149. Pemberitahuan, templat persetujuan, dan kit $79.",
+    },
+  },
+
   "eu-ai-act": {
     data: {
       badge: "Diperbarui: Desember 2026 · mencerminkan AI Omnibus (Regulasi 2026/1744)",

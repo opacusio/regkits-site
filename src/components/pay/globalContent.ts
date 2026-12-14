@@ -46,7 +46,8 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
     pricesHeading: "Products (USD, EN)",
     prices: [
       ["EU AI Act Kit Core", "$149", "6 files: checklist, register, policy, Art. 50 notices, Art. 4 training, vendor clauses"],
-      ["Personal compliance report", "$24", "built on your checker answers: obligations map + deadline calendar"],
+      ["US State AI Kit", "$79", "Colorado ADMT (SB 26-189) + CA transparency (SB 942/SB 1000, AB 2013) + TX TRAIGA + IL BIPA/AIVIA + NYC LL 144: law map, notices, impact-assessment template, register"],
+      ["Personal compliance report", "$24", "based on your checker outcome + a short intake form: obligations map + deadline calendar"],
       ["Art. 4 AI Literacy Pack", "$39", "training deck, quiz and certificates for your team"],
       ["RegKit Monitor", "$29/mo", "legal-monitoring subscription: law changes, updated files"],
       ["Agency License", "$399/yr", "pass the kits to your clients + 20% affiliate share"],
@@ -69,7 +70,8 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
     pricesHeading: "제품 가격 (USD, 영어판)",
     prices: [
       ["EU AI Act Kit Core", "$149", "6개 파일: 체크리스트, 등록부, 정책, 제50조 공지, 제4조 교육, 벤더 계약 조항"],
-      ["맞춤 컴플라이언스 보고서", "$24", "체커 답변 기반: 의무 맵 + 기한 캘린더"],
+      ["US State AI Kit", "$79", "콜로라도 ADMT(SB 26-189) + 캘리포니아 투명성(SB 942/SB 1000, AB 2013) + 텍사스 TRAIGA + 일리노이 BIPA/AIVIA + NYC LL 144: 법률 맵, 통지서, 영향평가 템플릿, 등록부"],
+      ["맞춤 컴플라이언스 보고서", "$24", "체커 결과와 짧은 입력 양식 기반: 의무 맵 + 기한 캘린더"],
       ["Art. 4 AI 리터러시 팩", "$39", "교육 자료, 퀴즈, 수료증 템플릿"],
       ["RegKit Monitor", "$29/월", "법령 모니터링 구독: 개정 사항과 업데이트 파일 제공"],
       ["Agency License", "$399/년", "고객사에 키트 제공 가능 + 20% 제휴 수익 공유"],
@@ -92,7 +94,8 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
     pricesHeading: "製品価格(USD、英語版)",
     prices: [
       ["EU AI Act Kit Core", "$149", "6ファイル: チェックリスト、登録簿、ポリシー、第50条通知、第4条研修、ベンダー条項"],
-      ["個人向けコンプライアンス報告書", "$24", "チェッカーの回答に基づく義務マップ + 締切カレンダー"],
+      ["US State AI Kit", "$79", "コロラドADMT(SB 26-189) + カリフォルニア透明性(SB 942/SB 1000、AB 2013) + テキサスTRAIGA + イリノイBIPA/AIVIA + NYC LL 144: 法マップ、通知書、影響評価テンプレート、登録簿"],
+      ["個人向けコンプライアンス報告書", "$24", "チェッカーの結果と短いインテークフォームに基づく義務マップ + 締切カレンダー"],
       ["Art. 4 AIリテラシーパック", "$39", "研修資料、クイズ、修了証テンプレート"],
       ["RegKit Monitor", "$29/月", "法改正モニタリング購読: 改正情報と更新ファイル"],
       ["Agency License", "$399/年", "顧客へのキット提供権 + 20%アフィリエイト報酬"],
@@ -115,7 +118,8 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
     pricesHeading: "Daftar produk (USD, EN)",
     prices: [
       ["EU AI Act Kit Core", "$149", "6 file: checklist, register, kebijakan, pemberitahuan Art. 50, pelatihan Art. 4, klausul vendor"],
-      ["Laporan kepatuhan personal", "$24", "dibuat dari jawaban checker Anda: peta kewajiban + kalender tenggat"],
+      ["US State AI Kit", "$79", "ADMT Colorado (SB 26-189) + transparansi California (SB 942/SB 1000, AB 2013) + Texas TRAIGA + Illinois BIPA/AIVIA + NYC LL 144: peta hukum, pemberitahuan, templat penilaian dampak, register"],
+      ["Laporan kepatuhan personal", "$24", "berdasarkan hasil checker Anda plus formulir isian singkat: peta kewajiban + kalender tenggat"],
       ["Art. 4 AI Literacy Pack", "$39", "materi pelatihan, kuis, dan sertifikat untuk tim Anda"],
       ["RegKit Monitor", "$29/bln", "langganan pemantauan hukum: perubahan regulasi, file terbaru"],
       ["Agency License", "$399/thn", "teruskan kit ke klien Anda + bagi hasil afiliasi 20%"],
@@ -138,7 +142,8 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
     pricesHeading: "Productos (USD, EN)",
     prices: [
       ["EU AI Act Kit Core", "$149", "6 archivos: checklist, registro, política, avisos art. 50, formación art. 4, cláusulas para proveedores"],
-      ["Informe personal de cumplimiento", "$24", "basado en sus respuestas del checker: mapa de obligaciones + calendario de plazos"],
+      ["US State AI Kit", "$79", "ADMT de Colorado (SB 26-189) + transparencia de California (SB 942/SB 1000, AB 2013) + Texas TRAIGA + Illinois BIPA/AIVIA + NYC LL 144: mapa de leyes, avisos, plantilla de evaluación de impacto, registro"],
+      ["Informe personal de cumplimiento", "$24", "basado en el resultado del checker y un breve formulario: mapa de obligaciones + calendario de plazos"],
       ["Art. 4 AI Literacy Pack", "$39", "material de formación, test y certificados para su equipo"],
       ["RegKit Monitor", "$29/mes", "suscripción de seguimiento legal: cambios normativos y archivos actualizados"],
       ["Agency License", "$399/año", "entregue los kits a sus clientes + 20% de comisión de afiliado"],
@@ -161,7 +166,8 @@ export const PAY_GLOBAL: Record<"en" | "ko" | "ja" | "id" | "es" | "pt", PayGlob
     pricesHeading: "Produtos (USD, EN)",
     prices: [
       ["EU AI Act Kit Core", "$149", "6 ficheiros: checklist, registo, política, avisos art. 50.º, formação art. 4.º, cláusulas para fornecedores"],
-      ["Relatório pessoal de conformidade", "$24", "baseado nas respostas do checker: mapa de obrigações + calendário de prazos"],
+      ["US State AI Kit", "$79", "ADMT do Colorado (SB 26-189) + transparência da Califórnia (SB 942/SB 1000, AB 2013) + Texas TRAIGA + Illinois BIPA/AIVIA + NYC LL 144: mapa de leis, avisos, modelo de avaliação de impacto, registo"],
+      ["Relatório pessoal de conformidade", "$24", "baseado no resultado do checker e num breve formulário: mapa de obrigações + calendário de prazos"],
       ["Art. 4 AI Literacy Pack", "$39", "materiais de formação, quiz e certificados para a equipa"],
       ["RegKit Monitor", "$29/mês", "subscrição de monitorização legal: alterações legislativas e ficheiros atualizados"],
       ["Agency License", "$399/ano", "entregue os kits aos seus clientes + 20% de partilha de afiliado"],

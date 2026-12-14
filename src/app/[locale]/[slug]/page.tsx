@@ -36,6 +36,7 @@ const MODULES: Record<Lang, Partial<Record<JurisdictionSlug, JurisdictionPageFul
 const LANG_SET = new Set<string>(Object.keys(MODULES));
 const SLUG_SET = new Set<string>([
   "eu-ai-act",
+  "us-ai-laws",
   "243-fz",
   "luat-ai-vn",
   "korea-ai-act",

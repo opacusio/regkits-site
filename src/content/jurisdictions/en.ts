@@ -7,6 +7,97 @@ import type { JurisdictionPageFull, JurisdictionSlug } from "../jurisdiction-url
 import { siblingJurisdictionLinks } from "../jurisdiction-urls";
 
 const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
+  "us-ai-laws": {
+    data: {
+      badge:
+        "Updated: December 2026 · Colorado SB 26-189 · CA SB 942/SB 1000 · TX HB 149 · IL BIPA/AIVIA · NYC LL 144 · UT SB 149",
+      title:
+        "US state AI laws for small teams: Colorado, California, Texas, Illinois, NYC — what applies, and when",
+      subtitle:
+        "There is still no federal AI law, but the states are not waiting: consequential-decision duties in Colorado from 01.01.2027, provenance rules in California, prohibitions in Texas since 01.01.2026, biometric class actions in Illinois and bias audits in NYC. One map of the duties that touch a small SaaS or online business — with ready-made templates.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "The deadlines that matter",
+          bullets: [
+            "Since 01.01.2026 — Texas TRAIGA (HB 149) is in force: intent-based prohibitions (self-harm/violence incitement, discrimination, deepfakes/CSAM of minors, constitutional-rights infringement), government AI duties; attorney-general-only enforcement with a 60-day cure and penalties of $10,000–12,000 (curable) / $80,000–200,000 (uncurable) / $2,000–40,000 per day for continuing violations.",
+            "Since 01.01.2026 — California AB 2013: public training-data documentation for generative models released on/after 01.01.2022; the CPPA risk-assessment duty also applies; California SB 53 adds a frontier-model framework (≥ 10^26 FLOP).",
+            "Since 02.08.2026 — the California AI Transparency Act (SB 942, as moved by AB 853): provenance data, latent/manifest disclosures and detection duties for covered providers — expanded by SB 1000 (signed 30.09.2026), which removed the 1M-user threshold and added licensee/platform duties for 2027–2028. $5,000 per violation.",
+            "Since 2024–2025 — Utah SB 149: AI disclosure on request in consumer transactions, proactive disclosure for regulated occupations, penalties up to $2,500; Utah HB 452 adds mental-health-chatbot duties; Illinois HB 3773 (from 01.01.2026) bans discriminatory AI in employment and requires notice.",
+            "In force since 05.07.2023 — NYC Local Law 144: an annual independent bias audit for automated employment decision tools, a published results summary and candidate notice at least 10 business days before use; DCWP fines $500 first / $500–1,500 subsequent, each day a separate violation. Illinois BIPA (private class actions, $1,000–$5,000 per violation) has applied since 2008.",
+            "From 01.01.2027 — Colorado SB 26-189 (the ADMT Act, signed 14.05.2026, repealing and re-enacting SB 24-205): developer documentation, point-of-interaction notice, plain-language disclosure within 30 days after an adverse outcome, consumer rights to correction and human review, 3-year records; AG rules due by 01.01.2027. The same day: Colorado HB 26-1263 Chatbot Safety Act and California SB 243 chatbot duties; CPPA ADMT notice/opt-out duties also start 01.01.2027.",
+          ],
+        },
+        {
+          h2: "What to do right now",
+          bullets: [
+            "Map your US footprint: where your users, applicants and employees are, and which regulated domains you touch — employment, housing, lending, insurance, education, healthcare, essential government services.",
+            "Screen biometric flows first: written consent (Illinois BIPA), a retention-and-deletion schedule and no sale of biometric identifiers — this is the largest class-action exposure in the country.",
+            "If you hire with AI: schedule the NYC LL 144 bias audit, add the 10-business-day candidate notice and an alternative process, check Illinois AIVIA consent flows (and the 30-day deletion duty) and the HB 3773 notice duty.",
+            "Prepare the Colorado ADMT pack before 01.01.2027: point-of-interaction notice, an adverse-outcome disclosure template, developer-documentation requests, 3-year record retention. The same pack covers the California CPPA ADMT duties starting the same day.",
+            "If you run chatbots: disclose that users talk to AI (Utah on request now; Colorado teen safeguards from 01.01.2027). If you ship generative AI: publish training-data documentation (AB 2013) and check California provenance duties (SB 942/SB 1000).",
+          ],
+        },
+        {
+          h2: "Liability",
+          paragraphs: [
+            "Enforcement in the US is mixed by design. Illinois BIPA is enforced by private class actions ($1,000 negligent / $5,000 reckless-intentional per violation, one recovery per collection method after the 2024 amendment). Texas TRAIGA and Colorado enforce through the attorney general only — with a 60-day cure window (Colorado's cure sunsets on 01.01.2030) — and New York's DCWP counts every day of non-compliance as a separate violation.",
+            "Two federal-level events are worth tracking but do not suspend the duties: Executive Order 14365 (signed 11.12.2025) pressures state regulation through funding, and the xAI v. Weiser litigation (D. Colo.) stayed enforcement of the old SB 24-205 — which is being replaced by the ADMT Act from 01.01.2027 anyway.",
+          ],
+        },
+        {
+          h2: "How RegKit helps",
+          paragraphs: [
+            "The US State AI Kit ($79) turns this map into documents: a state-law matrix with the December 2026 status of every duty, an ADMT impact-assessment template, a notices-and-disclosures pack (NYC candidate notice, Illinois AIVIA consent, Utah chatbot disclosure, Colorado point-of-interaction notice), an AI inventory register, a vendor due-diligence questionnaire and an NYC bias-audit guide. Word/PDF + Excel, 2–4 hours to complete — and every fact is verified against the primary sources listed in the kit's SOURCES file.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "There is no federal AI law — do US state laws really apply to my company?",
+          a: "Yes, and they are not waiting for Washington. 1,208 AI bills were introduced across the states in 2025 (145 enacted), and 1,561 more were filed by March 2026. The state laws reach companies outside the US whenever their output affects users there. Executive Order 14365 pressures states through funding, but only the litigated Colorado SB 24-205 is actually stayed — and it is being replaced by SB 26-189.",
+        },
+        {
+          q: "Which single law is the most dangerous for a small team?",
+          a: "Illinois BIPA — it is enforced by private class actions at $1,000–$5,000 per person per violation, and biometric features (face login, ID verification) are easy to add without realising the duty. NYC LL 144 is second: $500–$1,500 per violation with every day counted separately, plus the notice paperwork. Colorado joins from 01.01.2027.",
+        },
+        {
+          q: "What exactly does Colorado SB 26-189 require?",
+          a: "It replaces SB 24-205 with a notice-and-disclosure framework for ADMT that materially influences consequential decisions: developer documentation (intended uses, training-data categories, limitations, human-review instructions), point-of-interaction notice, a plain-language explanation within 30 days after an adverse outcome, consumer rights to correct data and request human review, and 3-year records. No annual impact-assessment mandate anymore — but the AG's final rules are expected by 01.01.2027.",
+        },
+        {
+          q: "Do California transparency rules apply if my company is not in California?",
+          a: "If your generative service reaches users in California, yes: SB 942/SB 1000 duties (provenance data, disclosures, detection interface) apply to covered providers serving Californians, and SB 1000 removed the 1M-monthly-user threshold that previously limited the law. AB 2013 documentation duties apply to models released on or after 01.01.2022.",
+        },
+        {
+          q: "Is Colorado's SB 24-205 dead?",
+          a: "Effectively, yes: enforcement was stayed by the court in xAI v. Weiser (April 2026), and in May 2026 the legislature repealed and re-enacted it as SB 26-189, effective 01.01.2027. Build for the ADMT framework — notices, disclosures, records — not for the old risk-management and annual-assessment regime.",
+        },
+      ],
+      cta: {
+        title: "Get ready for the 01.01.2027 wave in one evening",
+        text: "Run the free check first — see which state laws your product triggers. Then take the kit and fill in the templates: notices, consent forms, the audit guide and the register.",
+        primaryLabel: "Get the US State AI Kit — $79",
+        primaryHref: "/pay/en/",
+        checkerLabel: "Run the free check first",
+        telegramNote: "We track AI-law changes daily —",
+        telegramLabel: "Telegram digest",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("us-ai-laws", "en"),
+        { href: "/tools/chatbot-disclosure", label: "Free: chatbot disclosure generator" },
+        { href: "/tools/deadline-calculator", label: "Free: AI deadline calculator" },
+      ],
+      disclaimer:
+        "This page provides general information, not legal advice. Facts verified against primary sources (leg.colorado.gov, leginfo.ca.gov, capitol.texas.gov, le.utah.gov, ilga.gov, nyc.gov) as of 13 December 2026; rulemaking is ongoing — verify before making decisions.",
+    },
+    meta: {
+      title: "US state AI laws 2026–2027: Colorado ADMT, California transparency, Texas TRAIGA — what to do",
+      description:
+        "State AI law map for small teams: Colorado SB 26-189 duties from 01.01.2027, California SB 942/SB 1000 provenance rules, Texas TRAIGA prohibitions since 01.01.2026, Illinois BIPA/AIVIA, NYC LL 144 bias audits, Utah SB 149. Notices, consent templates and the $79 US State AI Kit.",
+    },
+  },
+
   "243-fz": {
     data: {
       badge: "Updated: December 2026 · 243-FZ, with the 152-FZ layer",

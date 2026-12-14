@@ -6,6 +6,97 @@ import type { JurisdictionPageFull, JurisdictionSlug } from "../jurisdiction-url
 import { siblingJurisdictionLinks } from "../jurisdiction-urls";
 
 const pages: Partial<Record<JurisdictionSlug, JurisdictionPageFull>> = {
+  "us-ai-laws": {
+    data: {
+      badge:
+        "Atualizado: dezembro de 2026 · Colorado SB 26-189 · CA SB 942/SB 1000 · TX HB 149 · IL BIPA/AIVIA · NYC LL 144 · UT SB 149",
+      title:
+        "Leis estaduais de IA dos EUA para equipas pequenas: Colorado, Califórnia, Texas, Illinois, NYC — o que se aplica, e quando",
+      subtitle:
+        "Ainda não há lei federal de IA nos EUA, mas os estados não esperam: deveres sobre decisões consequentes no Colorado a partir de 01.01.2027, regras de proveniência na Califórnia, proibições no Texas desde 01.01.2026, ações coletivas por biometria em Illinois e auditorias de viés em NYC. Um único mapa dos deveres que tocam um SaaS ou negócio online pequeno — com modelos prontos a usar.",
+      ogImage: "/og/og-default.png",
+      sections: [
+        {
+          h2: "Os prazos que importam",
+          bullets: [
+            "Desde 01.01.2026 vigora o Texas TRAIGA (HB 149): proibições baseadas na intenção (incitação à automutilação ou violência, discriminação, deepfakes/CSAM de menores, violação de direitos constitucionais), deveres de IA do governo; execução exclusiva pelo procurador-geral, prazo de correção de 60 dias, sanções de $10.000–12.000 (corrigíveis) / $80.000–200.000 (não corrigíveis) / $2.000–40.000 por dia para violações continuadas.",
+            "Desde 01.01.2026 — California AB 2013: documentação pública dos dados de treino para modelos generativos lançados a 01.01.2022 ou depois; o dever de avaliação de riscos da CPPA também se aplica; a California SB 53 acrescenta um enquadramento para modelos de fronteira (≥ 10^26 FLOP).",
+            "Desde 02.08.2026 — California AI Transparency Act (SB 942, movida pela AB 853): dados de proveniência, marcas latentes/visíveis e deveres de deteção para fornecedores abrangidos — ampliada pela SB 1000 (assinada a 30.09.2026): o limiar de 1 milhão de utilizadores foi removido e acrescentados deveres de licenciatários/plataformas para 2027–2028. $5.000 por violação.",
+            "Desde 2024–2025 — Utah SB 149: divulgação de IA a pedido em transações de consumo, divulgação proativa para profissões reguladas, sanções até $2.500; a Utah HB 452 acrescenta deveres para chatbots de saúde mental; a Illinois HB 3773 (desde 01.01.2026) proíbe IA discriminatória no emprego e exige avisos.",
+            "Em vigor desde 05.07.2023 — NYC Local Law 144: auditoria de viés independente anual para ferramentas automatizadas de decisão de emprego, publicação do resumo de resultados e aviso ao candidato pelo menos 10 dias úteis antes do uso; sanções DCWP de $500 na primeira / $500–1.500 nas seguintes, cada dia uma violação separada. A Illinois BIPA (ações coletivas privadas, $1.000–$5.000 por violação) aplica-se desde 2008.",
+            "A partir de 01.01.2027 — Colorado SB 26-189 (ADMT Act, assinada a 14.05.2026, substitui a SB 24-205): documentação do developer, aviso no ponto de interação, explicação em linguagem simples no prazo de 30 dias após um resultado adverso, direitos do consumidor a corrigir dados e obter revisão humana, retenção de registos 3 anos; regras do AG até 01.01.2027. No mesmo dia: Colorado HB 26-1263 (Lei de Segurança de Chatbots) e deveres de chatbots da California SB 243; os deveres de aviso/opt-out ADMT da CPPA também começam a 01.01.2027.",
+          ],
+        },
+        {
+          h2: "O que fazer agora",
+          bullets: [
+            "Mapeie a sua presença nos EUA: onde estão os seus utilizadores, candidatos e funcionários e que domínios regulados toca — emprego, habitação, crédito, seguros, educação, saúde, serviços públicos essenciais.",
+            "Revise primeiro os fluxos biométricos: consentimento escrito (Illinois BIPA), calendário de retenção e eliminação, proibição de vender biometria — é a maior exposição a ações coletivas do país.",
+            "Se recruta com IA: agende a auditoria de viés da NYC LL 144, acrescente o aviso ao candidato de 10 dias úteis e um processo alternativo, verifique os fluxos de consentimento da Illinois AIVIA (e a eliminação em 30 dias) e os avisos da HB 3773.",
+            "Prepare o pacote ADMT do Colorado antes de 01.01.2027: aviso no ponto de interação, modelo de explicação de resultados adversos, pedidos de documentação ao developer, retenção de registos 3 anos. O mesmo pacote cobre os deveres da CPPA que começam no mesmo dia.",
+            "Se opera chatbots — divulgue a IA (Utah — a pedido, já em vigor; proteção de adolescentes no Colorado — a partir de 01.01.2027). Se lança IA generativa — publique a documentação dos dados de treino (AB 2013) e verifique os deveres de proveniência (SB 942/SB 1000).",
+          ],
+        },
+        {
+          h2: "Responsabilidade",
+          paragraphs: [
+            "A execução nos EUA é mista por desenho. A Illinois BIPA é executada através de ações coletivas privadas ($1.000 por negligência / $5.000 por dolo por violação, uma indemnização por método de recolha após a emenda de 2024). O Texas e o Colorado são executados apenas pelo procurador-geral — com um prazo de correção de 60 dias (o do Colorado vence a 01.01.2030) — e a DCWP de Nova Iorque conta cada dia de incumprimento como uma violação separada.",
+            "Dois eventos de nível federal merecem acompanhamento mas não suspendem os deveres: a Ordem Executiva 14365 (assinada a 11.12.2025) pressiona a regulamentação estadual via financiamento, e o litígio xAI v. Weiser (D. Colo.) suspendeu a execução da antiga SB 24-205 — que de qualquer forma é substituída pela ADMT Act a partir de 01.01.2027.",
+          ],
+        },
+        {
+          h2: "Como a RegKit ajuda",
+          paragraphs: [
+            "O US State AI Kit ($79) transforma este mapa em documentos: uma matriz de leis estaduais com o estado de dezembro de 2026 de cada dever, um modelo de avaliação de impacto ADMT, um pacote de avisos e divulgações (aviso ao candidato de NYC, consentimento da Illinois AIVIA, divulgação de chatbot de Utah, aviso no ponto de interação do Colorado), um registo de inventário de IA, um questionário de diligência devida de fornecedores e um guia de auditoria de NYC. Word/PDF + Excel, 2–4 horas para completar — cada facto é verificado contra as fontes primárias listadas no ficheiro SOURCES do kit.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Não há lei federal de IA — as leis estaduais aplicam-se mesmo à minha empresa?",
+          a: "Sim, e não esperam por Washington. Em 2025 foram apresentados 1.208 projetos de lei sobre IA nos estados (145 aprovados) e mais 1.561 até março de 2026. As leis estaduais alcançam empresas fora dos EUA sempre que os seus sistemas afetam utilizadores aí. A EO 14365 pressiona via financiamento, mas o único realmente suspenso é a Colorado SB 24-205 litigada — e é substituída pela SB 26-189.",
+        },
+        {
+          q: "Que lei única é a mais perigosa para uma equipa pequena?",
+          a: "Illinois BIPA — ações coletivas privadas de $1.000–$5.000 por pessoa e por violação, e as funções biométricas (login facial, verificação de identidade) acrescentam-se facilmente sem perceber o dever. A segunda é a NYC LL 144: $500–$1.500 por violação contando cada dia, mais a papelada de avisos. A partir de 01.01.2027 junta-se o Colorado.",
+        },
+        {
+          q: "O que exige exatamente a Colorado SB 26-189?",
+          a: "Substitui a SB 24-205 por um enquadramento de «avisos e divulgações» para ADMT que influencia materialmente decisões consequentes: documentação do developer (usos previstos, categorias de dados de treino, limitações, instruções de revisão humana), aviso no ponto de interação, explicação em linguagem simples no prazo de 30 dias após um resultado adverso, direitos de corrigir dados e obter revisão humana, e retenção de registos 3 anos. Já não há mandato anual de avaliação de impacto — mas as regras finais do AG são esperadas até 01.01.2027.",
+        },
+        {
+          q: "As regras de transparência da Califórnia aplicam-se se a minha empresa não está na Califórnia?",
+          a: "Se o seu serviço generativo chega a utilizadores da Califórnia, sim: os deveres da SB 942/SB 1000 (dados de proveniência, divulgações, interface de deteção) aplicam-se a fornecedores abrangidos que servem californianos, e a SB 1000 removeu o limiar anterior de 1 milhão de utilizadores mensais. Os deveres de documentação da AB 2013 aplicam-se a modelos lançados a 01.01.2022 ou depois.",
+        },
+        {
+          q: "A SB 24-205 do Colorado está morta?",
+          a: "Na prática, sim: a execução foi suspensa pelo tribunal em xAI v. Weiser (abril de 2026) e em maio de 2026 o legislativo revogou-a e voltou a promulgá-la como SB 26-189, vigente a partir de 01.01.2027. Prepare-se para o enquadramento ADMT — avisos, divulgações, registos — e não para o antigo regime de gestão de riscos e avaliações anuais.",
+        },
+      ],
+      cta: {
+        title: "Prepare a onda de 01.01.2027 numa noite",
+        text: "Corra primeiro a verificação gratuita — verá que leis estaduais o seu produto aciona. Depois pegue no kit e preencha os modelos: avisos, consentimentos, o guia de auditoria e o registo.",
+        primaryLabel: "US State AI Kit — $79",
+        primaryHref: "/pay/en/",
+        checkerLabel: "Verificação gratuita primeiro",
+        telegramNote: "Acompanhamos as mudanças nas leis de IA diariamente —",
+        telegramLabel: "Digest de Telegram",
+      },
+      seeAlso: [
+        ...siblingJurisdictionLinks("us-ai-laws", "pt"),
+        { href: "/tools/chatbot-disclosure", label: "Grátis: gerador de divulgação para chatbots" },
+        { href: "/tools/deadline-calculator", label: "Grátis: calculadora de prazos" },
+      ],
+      disclaimer:
+        "Esta página fornece informação geral, não aconselhamento jurídico. Os factos estão verificados contra fontes primárias (leg.colorado.gov, leginfo.ca.gov, capitol.texas.gov, le.utah.gov, ilga.gov, nyc.gov) a 13 de dezembro de 2026; o normativo continua em elaboração — verifique antes de decidir.",
+    },
+    meta: {
+      title: "Leis estaduais de IA dos EUA 2026–2027: Colorado ADMT, transparência da Califórnia, Texas TRAIGA — o que fazer",
+      description:
+        "Mapa de leis estaduais de IA para equipas pequenas: deveres do Colorado SB 26-189 a partir de 01.01.2027, regras de proveniência da California SB 942/SB 1000, proibições do Texas TRAIGA desde 01.01.2026, Illinois BIPA/AIVIA, auditorias NYC LL 144, Utah SB 149. Avisos, modelos de consentimento e o kit de $79.",
+    },
+  },
+
   "eu-ai-act": {
     data: {
       badge: "Atualizado: dezembro de 2026 · reflete o AI Omnibus (Regulamento 2026/1744)",

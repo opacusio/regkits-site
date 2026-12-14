@@ -52,12 +52,18 @@ export const PAY_KO: PayMarketCopy = {
     [
       "개인 맞춤 컴플라이언스 보고서",
       "₩29,000",
-      "체커 답변을 바탕으로 작성됩니다: 의무 지도 + 기한 캘린더",
+      "체커 결과와 짧은 입력 양식 기반: 의무 지도 + 기한 캘린더",
     ],
     [
       "EU AI Act Kit Core (EN)",
       "$149",
       "제50조 투명성 + 제4조 교육; KRW 환산액은 인보이스에서 확정됩니다",
+    ],
+
+    [
+      "US State AI Kit (EN)",
+      "$79",
+      "콜로라도 ADMT + 캘리포니아 투명성 + 텍사스 TRAIGA + 일리노이 BIPA/AIVIA + NYC LL 144: 법률 맵, 통지서, 영향평가 템플릿, 등록부",
     ],
     [
       "Agency License",
