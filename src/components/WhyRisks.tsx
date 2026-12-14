@@ -125,7 +125,7 @@ export default function WhyRisks({ lang }: { lang: Lang }) {
         <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-600">
           {c.coverage.lead}
         </p>
-        <div className="mt-8 overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+        <div className="mt-8 overflow-x-auto rounded-2xl border border-slate-200 shadow-sm" tabIndex={0} role="region" aria-label="Compliance table, scroll horizontally">
           <table className="w-full min-w-[640px] border-collapse text-left text-sm">
             <caption className="sr-only">{c.coverage.title}</caption>
             <thead>

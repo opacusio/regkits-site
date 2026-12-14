@@ -102,7 +102,7 @@ export default function ChatbotDisclosureClient() {
         <h2 className="mt-6 text-sm font-bold uppercase tracking-wide text-slate-500">
           Ready-to-paste HTML
         </h2>
-        <pre className="mt-2 overflow-x-auto rounded-xl border border-slate-200 bg-slate-900 p-4 text-xs leading-relaxed text-slate-100">
+        <pre tabIndex={0} className="mt-2 overflow-x-auto rounded-xl border border-slate-200 bg-slate-900 p-4 text-xs leading-relaxed text-slate-100">
           {html}
         </pre>
         <button

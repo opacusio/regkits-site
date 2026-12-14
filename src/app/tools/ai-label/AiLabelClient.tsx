@@ -153,7 +153,7 @@ export default function AiLabelClient() {
           className="mt-2"
           dangerouslySetInnerHTML={{ __html: output.html }}
         />
-        <pre className="mt-3 overflow-x-auto rounded-xl border border-slate-200 bg-slate-900 p-4 text-xs leading-relaxed text-slate-100">
+        <pre tabIndex={0} className="mt-3 overflow-x-auto rounded-xl border border-slate-200 bg-slate-900 p-4 text-xs leading-relaxed text-slate-100">
           {output.html}
         </pre>
         <button
