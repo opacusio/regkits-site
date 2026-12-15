@@ -102,7 +102,7 @@ export const CHECKOUT: Record<
 /** Tripwire: personal full report sold straight from the result screen. */
 export const TRIPWIRE: Record<Jurisdiction, { url: string; price: string }> = {
   eu: { url: "https://regkit.gumroad.com/l/eu-ai-act-personal-report", price: "$24" }, // Gumroad — персональный отчёт (анкета EN/RU после оплаты)
-  us: { url: "PENDING", price: "$24" }, // mailto invoice while Paddle is pending
+  us: { url: "https://regkit.gumroad.com/l/us-state-ai-personal-report", price: "$24" }, // Gumroad — US-версия отчёта (анкета EN, доставка 3 раб. дня)
   vn: { url: "/pay/vn/", price: "₫390K" }, // VietQR BIDV — dedicated VN payment page
   ru: { url: "/pay/ru/", price: "₽1 990" }, // СБП QR Сбер — dedicated RU payment page
   kr: { url: "/pay/ko/", price: "₩29,000" }, // Paddle KRW — page: /pay/ko/ while PENDING
