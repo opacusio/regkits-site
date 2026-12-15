@@ -32,10 +32,10 @@ const RU_PRICES: Array<[string, string, string]> = [
   ["EU AI Act Kit Core (EN)", "$149", "транспарентность ст. 50 + обучение ст. 4; счёт в рублях по запросу"],
 ];
 
-const VN_PRICES: Array<[string, string, string, string?]> = [
+const VN_PRICES: Array<[string, string, string, string?, string?]> = [
+  ["Bộ kit Việt Nam (Luật AI 134/2025/QH15 + PDPL)", "1.900.000 ₫", "checklist, đăng ký hệ thống AI, thông báo minh bạch, gói đồng ý PDPL — VI + EN. VietQR như hướng dẫn trên; khối lượng file gửi qua email trong 1 ngày làm việc", "https://regkit.gumroad.com/l/vietnam-ai-law-kit", "→ mua nhanh trên Gumroad (76 USD, nhận file ngay)"],
   ["Báo cáo cá nhân theo kết quả kiểm tra", "390.000 ₫", "bản đồ nghĩa vụ + lịch deadline theo câu trả lời của bạn"],
   ["EU AI Act Kit Core (EN)", "149 USD", "số tiền VND tương ứng sẽ được xác nhận trong hóa đơn email"],
-  ["Bộ kit Việt Nam (Luật AI + PDPL)", "Sắp ra mắt", "đang hoàn thiện — tham gia danh sách chờ để nhận thông báo phát hành", "/landing/vi/#pricing-vi"],
 ];
 
 const RU_STEPS = [
@@ -68,10 +68,10 @@ function RequisitesTable({ rows }: { rows: Array<[string, string]> }) {
   );
 }
 
-function PriceTable({ rows }: { rows: Array<[string, string, string, string?]> }) {
+function PriceTable({ rows }: { rows: Array<[string, string, string, string?, string?]> }) {
   return (
     <ul className="mt-4 space-y-2 text-sm">
-      {rows.map(([name, price, desc, href]) => (
+      {rows.map(([name, price, desc, href, hrefLabel]) => (
         <li key={name} className="rounded-xl border border-slate-200 bg-white p-4">
           <div className="flex flex-wrap items-baseline justify-between gap-x-4">
             <span className="font-semibold text-navy-900">{name}</span>
@@ -82,8 +82,13 @@ function PriceTable({ rows }: { rows: Array<[string, string, string, string?]> }
             {href && (
               <>
                 {" "}
-                <a href={href} className="font-semibold text-navy-900 underline decoration-slate-300 underline-offset-2">
-                  → danh sách chờ
+                <a
+                  href={href}
+                  target={href.startsWith("http") ? "_blank" : undefined}
+                  rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+                  className="font-semibold text-navy-900 underline decoration-slate-300 underline-offset-2"
+                >
+                  {hrefLabel || "→ danh sách chờ"}
                 </a>
               </>
             )}
