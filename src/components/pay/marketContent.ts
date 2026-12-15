@@ -51,8 +51,8 @@ export interface PayMarketCopy {
   steps: string[];
   /** Heading above the price list. */
   pricesHeading: string;
-  /** Price rows: [name, price, description]. */
-  prices: Array<[string, string, string]>;
+  /** Price rows: [name, price, description, href?, hrefLabel?]. */
+  prices: Array<[string, string, string, string?, string?]>;
   /** One-line checkout-status note under the section. */
   note: string;
 }

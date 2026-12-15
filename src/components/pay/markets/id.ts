@@ -48,6 +48,8 @@ export const PAY_ID: PayMarketCopy = {
       "Indonesia PDP Kit",
       "$99",
       "Register kepatuhan PDP, templat pemberitahuan privasi, proses penolakan Art. 10, paket notifikasi pelanggaran 72 jam, lembar kerja DPIA dan DPO, checklist PSE — PDF/Word/Excel",
+      "https://regkit.gumroad.com/l/indonesia-pdp-kit",
+      "→ beli cepat di Gumroad (99 USD, file langsung)",
     ],
     [
       "Laporan kepatuhan personal",
@@ -67,5 +69,5 @@ export const PAY_ID: PayMarketCopy = {
       "teruskan kit ke klien Anda + bagi hasil afiliasi 20%",
     ],
   ],
-  note: "Tautan checkout Paddle akan dipasang di sini begitu akun disetujui — tombol otomatis beralih ke pembayaran instan. Paralel, toko Gumroad dengan produk yang sama sedang dibuka — pesanan via e-mail tetap berjalan seperti biasa.",
+  note: "Checkout Paddle dipasang di sini begitu akun disetujui — tombol otomatis beralih ke pembayaran instan. Sementara itu Indonesia PDP Kit sudah bisa dibeli langsung di Gumroad (kartu internasional, USD) — file tiba segera setelah pembayaran.",
 };

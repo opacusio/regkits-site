@@ -25,11 +25,11 @@ const VN_REQUISITES: Array<[string, string]> = [
   ["Loại chuyển khoản", "Chuyển khoản nhanh 24/7 (QRIBFTTA)"],
 ];
 
-const RU_PRICES: Array<[string, string, string]> = [
-  ["Кит «243-ФЗ Старт»", "9 900 ₽", "маркировка ИИ-контента, реестр ИИ-систем, политика — PDF/Word/Excel"],
-  ["Кит «152-ФЗ Сайт»", "4 900 ₽", "политика ПД для сайта, формы согласий, уведомление РКН и чек-лист страницы"],
+const RU_PRICES: Array<[string, string, string, string?, string?]> = [
+  ["Кит «243-ФЗ Старт»", "9 900 ₽", "маркировка ИИ-контента, реестр ИИ-систем, политика — PDF/Word/Excel", "https://regkit.gumroad.com/l/243-fz-kit", "→ мгновенно на Gumroad (99 USD, карта)"],
+  ["Кит «152-ФЗ Сайт»", "4 900 ₽", "политика ПД для сайта, формы согласий, уведомление РКН и чек-лист страницы", "https://regkit.gumroad.com/l/152-fz-website-kit", "→ мгновенно на Gumroad (49 USD, карта)"],
   ["Персональный отчёт по вашей проверке", "1 990 ₽", "карта обязанностей + календарь дедлайнов по вашим ответам из чекера"],
-  ["EU AI Act Kit Core (EN)", "$149", "транспарентность ст. 50 + обучение ст. 4; счёт в рублях по запросу"],
+  ["EU AI Act Kit Core (EN)", "$149", "транспарентность ст. 50 + обучение ст. 4; счёт в рублях по запросу", "https://regkit.gumroad.com/l/eu-ai-act-compliance-kit", "→ купить на Gumroad (149 USD)"],
 ];
 
 const VN_PRICES: Array<[string, string, string, string?, string?]> = [
@@ -47,6 +47,9 @@ const RU_STEPS = [
 
 const YOOKASSA_NOTE =
   "Оплата картой и по короткой ссылке ЮKassa подключается — реквизиты и СБП выше работают уже сейчас, карта (Paddle) появится в английской версии.";
+
+const USD_NOTE =
+  "Оплата в долларах (Gumroad): ссылки «мгновенно на Gumroad» в прайсе открывают карточку с оплатой картой — файлы приходят на e-mail сразу после оплаты. Для рублёвых платежей внутри РФ остаются СБП и реквизиты выше.";
 
 const VN_STEPS = [
   "Quét mã QR bằng ứng dụng ngân hàng và chuyển số tiền theo bảng giá bên dưới.",
@@ -239,6 +242,7 @@ export function PayRuSection() {
       <p className="mt-4 text-xs leading-relaxed text-slate-500">{YOOKASSA_NOTE}</p>
       <h3 className="mt-6 text-base font-bold text-navy-900">Прайс</h3>
       <PriceTable rows={RU_PRICES} />
+      <p className="mt-4 text-xs leading-relaxed text-slate-500">{USD_NOTE}</p>
     </section>
   );
 }

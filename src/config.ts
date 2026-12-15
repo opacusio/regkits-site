@@ -90,7 +90,7 @@ export const CHECKOUT: Record<
   ru: { url: "/pay/ru/", price: "₽9 900" }, // СБП QR Сбер (ИП Копылов А.П.) — dedicated RU payment page
   kr: { url: "/pay/ko/", price: "₩199,000" }, // Paddle (KRW + KakaoPay/Naver Pay/Payco) — page: /pay/ko/ while PENDING
   jp: { url: "/pay/ja/", price: "¥23,000" }, // Paddle (JPY, cards incl. JCB + PayPal) — page: /pay/ja/ while PENDING
-  id: { url: "/pay/id/", price: "$99" }, // Paddle USD (no IDR at Paddle) — page: /pay/id/ while PENDING
+  id: { url: "/pay/id/", price: "$99" }, // /pay/id/ has instant Gumroad card link (indonesia-pdp-kit); Paddle USD later — page: /pay/id/ while PENDING
   br: { url: "/pay/pt/", price: "R$549" }, // Paddle (BRL + Pix) — page: /pay/pt/ while PENDING
   mx: { url: "/pay/es/", price: "MX$2,490" }, // Paddle (MXN + PayPal) — page: /pay/es/ while PENDING
   // YooKassa: как только в личном кабинете ЮKassa появится «ссылка на оплату»
