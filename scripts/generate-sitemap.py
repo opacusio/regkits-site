@@ -33,8 +33,10 @@ def url(loc: str, freq: str, priority: str) -> str:
 
 urls: list[str] = []
 
-# home pages
+# home pages (root = project hub since 2026-12-29; the AI Compliance
+# Checker home is preserved at /kits/)
 urls.append(url("/", "weekly", "1.0"))
+urls.append(url("/kits/", "weekly", "0.9"))
 for lang in LANGS[1:]:
     urls.append(url(f"/{lang}/", "weekly", "0.9"))
 
