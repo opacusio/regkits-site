@@ -41,7 +41,6 @@ for lang in LANGS[1:]:
 
 # dedicated project pages
 urls.append(url("/store/", "monthly", "0.7"))
-urls.append(url("/shop/", "monthly", "0.6"))
 urls.append(url("/geo/", "monthly", "0.7"))
 
 # landing variants

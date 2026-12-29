@@ -3,3 +3,7 @@
 # back at the root now.
 /kits / 301
 /kits/ / 301
+# The shop mirror moved to its own subdomain (DNS + TLS are live there).
+/shop https://store.regkits.com/ 301
+/shop/ https://store.regkits.com/ 301
+/shop/* https://store.regkits.com/ 301
