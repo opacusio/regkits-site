@@ -2,6 +2,17 @@
 
 All notable changes to the public site. Dates use DD.MM.YYYY.
 
+## v1.2.1 — 29.12.2026 — Store page synced with the 5-product catalog
+
+- `/store/` now lists **5 products**: the new **Landing Compliance Checker**
+  ($19, Claude-skill audit of landing pages and ad copy for legal/platform
+  risks — companion to the AI Compliance Checker) joins GEO Auditor,
+  Vibe-Code Reviewer, SaaS Landing Starter Kit and the free Answer-Checklist.
+- Catalog description updated (5 продуктов). Store side deployed in lockstep:
+  bot catalog.json (5 products), landing page (5 cards) and the new product
+  zip are live on the VPS; the @Newagentstorebot poller crash-loop on stale
+  NOWPayments invoices is fixed.
+
 ## v1.2.0 — 29.12.2026 — Root restored to the checker; dedicated project pages
 
 - **Root is the AI Compliance Checker again**, exactly as before the

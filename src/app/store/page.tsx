@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Agent Store — Newagentstore | regkits.com",
   description:
-    "Newagentstore — цифровые продукты для эпохи ИИ-агентов: GEO Auditor, Vibe-Code Reviewer, SaaS Landing Starter Kit. Оплата криптой, доставка мгновенно. Каталог в Telegram-боте @Newagentstorebot.",
+    "Newagentstore — цифровые продукты для эпохи ИИ-агентов: GEO Auditor, Vibe-Code Reviewer, Landing Compliance Checker, SaaS Landing Starter Kit. Оплата криптой, доставка мгновенно. Каталог в Telegram-боте @Newagentstorebot.",
   alternates: {
     canonical: "/store/",
   },
@@ -78,7 +78,7 @@ export default function StoreProject() {
         </div>
       </header>
       <main className="rk-wrap">
-        <h2>Каталог — 4 продукта</h2>
+        <h2>Каталог — 5 продуктов</h2>
         <div className="rk-grid">
           <div className="rk-item">
             <div>
@@ -101,6 +101,19 @@ export default function StoreProject() {
               </p>
             </div>
             <span className="rk-price">$29</span>
+          </div>
+          <div className="rk-item">
+            <div>
+              <b>Landing Compliance Checker — аудит лендинга на юр-риски</b>
+              <p>
+                Навык для Claude: проверяет лендинг и рекламные тексты по 10
+                блокам (согласия у форм, cookie, дисклеймеры, earnings claims,
+                автопродление), ставит балл риска из 100 и даёт готовые
+                формулировки для вставки. Партнёр навыка AI Compliance Checker
+                с regkits.com.
+              </p>
+            </div>
+            <span className="rk-price">$19</span>
           </div>
           <div className="rk-item">
             <div>
