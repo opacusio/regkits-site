@@ -2,6 +2,21 @@
 
 All notable changes to the public site. Dates use DD.MM.YYYY.
 
+## v1.2.0 — 29.12.2026 — Root restored to the checker; dedicated project pages
+
+- **Root is the AI Compliance Checker again**, exactly as before the
+  29.12.2026 hub experiment: language gate, canonical `/`, hreflang cluster.
+- **Project hub removed.** The expat/invoice cards (and the hub page itself)
+  are gone; expat.regkits.com and invoice.regkits.com remain separate,
+  untouched projects.
+- **Dedicated pages for the three regkits.com projects:**
+  - `/store/` — Agent Store (Newagentstore): 4-product catalog, CTA to
+    store.regkits.com and the @Newagentstorebot Telegram catalog.
+  - `/geo/` — GEO journal: articles list, CTA to geo.regkits.com.
+- `/kits/` now only redirects to `/` (meta-refresh stub plus `_redirects`
+  301 rules on Cloudflare Pages).
+- sitemap.xml regenerated: 123 URLs, `/kits/` out, `/store/` + `/geo/` in.
+
 ## v1.1.1 — 14.12.2026 — Regulatory wording patch: RU 243-FZ Art. 9 (marking)
 
 - **Accurate Art. 9 framing in all 8 UI languages + landing pages.** The old
