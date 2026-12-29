@@ -144,7 +144,12 @@ export default function StoreProject() {
             @Newagentstorebot
           </a>
           : каталог, оплата в криптовалюте, файлы приходят в чат сразу после
-          оплаты. Лендинг магазина — <code>store.regkits.com</code>.
+          оплаты. Лендинг магазина — <code>store.regkits.com</code> (поддомен
+          настраивается); пока он открывается по адресу{" "}
+          <a href="/shop/" style={{ color: "#7c3aed" }}>
+            regkits.com/shop
+          </a>
+          .
         </p>
       </main>
       <footer className="rk-footer">
