@@ -33,12 +33,15 @@ def url(loc: str, freq: str, priority: str) -> str:
 
 urls: list[str] = []
 
-# home pages (root = project hub since 2026-12-29; the AI Compliance
-# Checker home is preserved at /kits/)
+# home pages (root = AI Compliance Checker as before; the other two
+# regkits.com projects have dedicated pages at /store/ and /geo/)
 urls.append(url("/", "weekly", "1.0"))
-urls.append(url("/kits/", "weekly", "0.9"))
 for lang in LANGS[1:]:
     urls.append(url(f"/{lang}/", "weekly", "0.9"))
+
+# dedicated project pages
+urls.append(url("/store/", "monthly", "0.7"))
+urls.append(url("/geo/", "monthly", "0.7"))
 
 # landing variants
 urls.append(url("/landing/", "weekly", "0.9"))

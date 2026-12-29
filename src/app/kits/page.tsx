@@ -1,30 +1,25 @@
 import type { Metadata } from "next";
-import CheckerApp from "@/components/CheckerApp";
-import { HREFLANG_HOME } from "@/config";
 
 /**
- * AI Compliance Checker home (English), preserved at /kits/ after the root
- * of regkits.com became the project hub. The locale checker routes (/ru/,
- * /vi/, ...) are unchanged and serve as the language alternates.
+ * /kits/ used to hold the AI Compliance Checker home while the root of
+ * regkits.com was a project hub (2026-12-29). The checker is back at the
+ * root, so this route only redirects visitors (and preserves old links).
  */
 
-const SEO_DESCRIPTION =
-  "Free multilingual self-check for AI compliance: answer a short questionnaire and get an indicative risk verdict, applicable obligations and deadlines under the EU AI Act, Korea's AI Basic Act, Japan's AI Promotion Act, Vietnam's AI Law and PDPL, Indonesia's PDP Law, Brazil's LGPD, Mexico's LFPDPPP or Russia's 243-FZ.";
-
 export const metadata: Metadata = {
-  title:
-    "AI Compliance Checker — EU AI Act, Korea, Japan, Vietnam, Indonesia, Brazil, Mexico & Russia",
-  description: SEO_DESCRIPTION,
-  alternates: {
-    canonical: "/kits/",
-    languages: {
-      ...HREFLANG_HOME,
-      en: "/kits/",
-      "x-default": "/kits/",
-    },
-  },
+  title: "Redirecting…",
+  robots: { index: false, follow: true },
 };
 
-export default function KitsHome() {
-  return <CheckerApp initialLang="en" />;
+export default function KitsRedirect() {
+  return (
+    <>
+      <meta httpEquiv="refresh" content="0; url=/" />
+      <script dangerouslySetInnerHTML={{ __html: 'location.replace("/");' }} />
+      <p>
+        The AI Compliance Checker lives at <a href="/">regkits.com</a> —
+        redirecting…
+      </p>
+    </>
+  );
 }

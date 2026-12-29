@@ -1,0 +1,5 @@
+# Cloudflare Pages redirects (regkits.com)
+# /kits/ held the checker home during the hub experiment; the checker is
+# back at the root now.
+/kits / 301
+/kits/ / 301
