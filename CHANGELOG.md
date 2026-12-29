@@ -2,6 +2,15 @@
 
 All notable changes to the public site. Dates use DD.MM.YYYY.
 
+## v1.2.2 — 29.12.2026 — Cross-links on the checker footer
+
+- The checker footer (root page + all eight locale routes) now carries a
+  **"regkits.com projects"** row with links to `/store/` (Agent Store) and
+  `/geo/` (GEO Journal). Clicks are tracked as `project_link_click` with a
+  `target` prop; the checker itself is unchanged.
+- The dedicated pages keep their own top nav strip (Laws · Agent Store ·
+  GEO Journal), so the three projects are now reachable from every page.
+
 ## v1.2.1 — 29.12.2026 — Store page synced with the 5-product catalog
 
 - `/store/` now lists **5 products**: the new **Landing Compliance Checker**

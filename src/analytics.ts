@@ -16,7 +16,8 @@ export type TrackEvent =
   | "tripwire_click"
   | "email_capture"
   | "telegram_click"
-  | "tool_used";
+  | "tool_used"
+  | "project_link_click";
 
 type WindowWithAnalytics = Window & {
   plausible?: (name: string, options?: { props?: Record<string, string> }) => void;
