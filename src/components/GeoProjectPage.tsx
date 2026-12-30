@@ -74,11 +74,11 @@ export default function GeoProjectPage({ lang }: { lang: Lang }) {
   const base = ru ? journalBase : `/journal/${lang}/`;
   const links = {
     home: base,
-    a1url: ru ? "https://geo.regkits.com/chto-takoe-geo.html" : `/journal/${lang}/what-is-geo.html`,
+    a1url: ru ? "https://geo.regkits.com/chto-takoe-geo.html" : `/journal/${lang}/what-is-geo`,
     a2url: ru
       ? "https://geo.regkits.com/kak-popast-v-otvety-chatgpt.html"
-      : `/journal/${lang}/get-into-chatgpt-answers.html`,
-    a3url: ru ? "https://geo.regkits.com/geo-vs-seo.html" : `/journal/${lang}/geo-vs-seo.html`,
+      : `/journal/${lang}/get-into-chatgpt-answers`,
+    a3url: ru ? "https://geo.regkits.com/geo-vs-seo.html" : `/journal/${lang}/geo-vs-seo`,
   };
   return (
     <div className="rk-p">
