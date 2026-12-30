@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Get Into ChatGPT and Perplexity Answers: 8 Citability Factors</title>
+<meta name="description" content="A practical GEO guide: citation mechanics, 8 visibility factors from the Princeton study (KDD 2024), allowing AI crawlers in robots.txt, and a 10-point pre-publication checklist.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Get Into ChatGPT and Perplexity Answers: 8 Citability Factors">
+<meta property="og:site_name" content="NEWAGENTSTORE">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to Get Into ChatGPT and Perplexity Answers: 8 Citability Factors",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "inLanguage": "en",
+  "author": { "@type": "Organization", "name": "NEWAGENTSTORE" },
+  "publisher": { "@type": "Organization", "name": "NEWAGENTSTORE" },
+  "description": "Citation mechanics, 8 visibility factors, the technical minimum for AI crawlers, and a 10-point checklist."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Should you block or allow GPTBot in robots.txt?",
+      "acceptedAnswer": { "@type": "Answer", "text": "If your goal is citation in answers, AI crawlers must be explicitly allowed: GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended, ClaudeBot. A site that blocks these bots drops out of the pool of potential sources." } },
+    { "@type": "Question", "name": "How much statistics and how many sources does an article need?",
+      "acceptedAnswer": { "@type": "Answer", "text": "At least 3–5 key figures with a named source and a date per article. The Princeton study (KDD 2024) showed that quotes, statistics, and source attribution are the strongest visibility-boosting factors, up to +40%." } },
+    { "@type": "Question", "name": "Do backlinks help you get into ChatGPT answers?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The direct impact of a link profile on citation is unconfirmed. Explicit facts, structure, and content freshness matter more. That said, an authoritative domain and fast indexing help indirectly: without indexing there is nothing to cite." } }
+  ]
+}
+</script>
+<link rel="canonical" href="https://regkits.com/journal/en/get-into-chatgpt-answers.html">
+<link rel="alternate" hreflang="ru" href="https://geo.regkits.com/kak-popast-v-otvety-chatgpt.html">
+<link rel="alternate" hreflang="en" href="https://regkits.com/journal/en/get-into-chatgpt-answers.html">
+<link rel="alternate" hreflang="es" href="https://regkits.com/journal/es/get-into-chatgpt-answers.html">
+<link rel="alternate" hreflang="pt" href="https://regkits.com/journal/pt/get-into-chatgpt-answers.html">
+<link rel="alternate" hreflang="vi" href="https://regkits.com/journal/vi/get-into-chatgpt-answers.html">
+<link rel="alternate" hreflang="ja" href="https://regkits.com/journal/ja/get-into-chatgpt-answers.html">
+<link rel="alternate" hreflang="ko" href="https://regkits.com/journal/ko/get-into-chatgpt-answers.html">
+<link rel="alternate" hreflang="id" href="https://regkits.com/journal/id/get-into-chatgpt-answers.html">
+<link rel="alternate" hreflang="x-default" href="https://regkits.com/journal/en/get-into-chatgpt-answers.html">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html">NEWAGENTSTORE</a>
+  <span class="tag">GEO journal</span>
+  <a class="cta" href="https://t.me/Newagentstorebot">Skill Store</a>
+</header>
+<nav aria-label="Language" style="max-width:860px;margin:14px auto 0;padding:10px 16px;background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;font-size:13px;text-align:center;line-height:1.9">
+  <a href="https://geo.regkits.com/">RU</a> · <b>EN</b> · <a href="/journal/es/">ES</a> · <a href="/journal/pt/">PT</a> · <a href="/journal/vi/">VI</a> · <a href="/journal/ja/">JA</a> · <a href="/journal/ko/">KO</a> · <a href="/journal/id/">ID</a>
+</nav>
+
+<main class="wrap">
+<article>
+<p class="crumbs">Updated December 27, 2026 · 9 min read · GEO practice</p>
+<h1>How to Get Into ChatGPT and Perplexity Answers: 8 Citability Factors</h1>
+
+<div class="tldr"><b>TL;DR.</b> Generative systems cite pages from which a ready, verifiable answer is easy to extract. The eight factors with the greatest effect: a definition within the first 100 words, statistics with named sources, tables and lists, question-and-answer blocks, explicit entities, freshness, a TL;DR at the top, and a scannable structure. Technical minimum: allow AI crawlers in robots.txt and serve server-rendered HTML. Per the Princeton study (KDD 2024), this kind of formatting delivers up to +40% visibility in answers.</div>
+
+<h2>What we know about how sources are selected</h2>
+<p>The most reliable public research is the paper "GEO: Generative Engine Optimization" (Aggarwal et al., Princeton, Georgia Tech, Allen Institute for AI, IIT Delhi; accepted at KDD 2024). The authors collected thousands of questions, ran them through a generative engine, and measured which text edits raise a source's visibility in the answer. The result: <strong>up to +40% visibility</strong> — and up to +115% for pages that ranked low. The strongest techniques: adding <strong>quotes</strong>, <strong>statistics</strong>, and <strong>explicit source attribution</strong>, followed by structured blocks and a coherent, fluent style of writing without excessive keywords.</p>
+<p>The second source of knowledge is crawler engineering practice. ChatGPT uses the GPTBot crawler for indexing and OAI-SearchBot for search mode; Perplexity crawls the web with PerplexityBot; Google-Extended governs the use of content for training and Gemini answers. If a site blocks these bots, it is by definition out of the source pool. Below we cover both layers: content and technology.</p>
+
+<h2>Factor 1. A definition within the first 100 words</h2>
+<p>To the question "what is X," the engine looks for a definition paragraph. The formula: "<strong>X is …</strong>" in the first paragraph of the page, in one or two sentences, with no "in today's world" warm-ups. Compare: a paragraph like "In the dynamic world of marketing, it is important to consider…" is useless for extraction; a paragraph like "GEO is generative engine optimization: a set of techniques that makes AI cite your content in answers" is a ready-made quotable fragment the engine will lift almost verbatim.</p>
+
+<h2>Factor 2. Statistics with a named source</h2>
+<p>To an AI, a number without a source is noise; a number with a source is a verifiable fact worth citing. The formula: <strong>number + source + date</strong>. An example from this journal: "visits from AI platforms grew 357% year over year — to 1.13 billion visits in June 2025 (Similarweb; TechCrunch)." An article should contain at least 3–5 such anchors. This is the strongest factor according to Princeton.</p>
+
+<h2>Factor 3. Tables and numbered lists</h2>
+<p>AI engines prefer to take comparisons from tables and step sequences from numbered lists. The rules: one table = one comparison across clear columns; every list item is a complete thought; the table heading repeats the user's question ("GEO vs SEO: which to choose"). The table in this journal's article on the differences between GEO and SEO is a working example.</p>
+
+<h2>Factor 4. Question-and-answer blocks</h2>
+<p>An FAQ block at the end of an article covers neighboring phrasings of the same question — the engine can cite your page for a query whose exact wording never appears in the text. Requirements: the question sounds the way people actually type it; the answer is 2–4 sentences and self-contained (no "see above"); add schema.org FAQPage markup — a ready JSON block sits in the source of every article on this site.</p>
+
+<h2>Factor 5. Explicit entities</h2>
+<p>Generative systems think in entities: a product, a technology, a company, a city. Write names out fully and consistently: not "our bot" but "the NEWAGENTSTORE bot (@Newagentstorebot)"; not "a new law" but "Vietnam's law on the digital industry, effective January 1, 2026." Consistent naming across all pages of the site helps the engine associate your brand with the topic and repeat it in answers.</p>
+
+<h2>Factor 6. Freshness</h2>
+<p>Show the update date on the page (an "Updated …" line at the top), put the year in your figures ("in June 2025," "as of February 2026"), and refresh statistics regularly. All else being equal, AI engines prefer fresh sources: an article with a date and current numbers consistently beats an otherwise identical article without dates.</p>
+
+<h2>Factor 7. A TL;DR at the top</h2>
+<p>A block of 3–4 sentences right under the heading solves two problems: a person grasps the article's value in 15 seconds, and the engine gets a compressed summary that is easy to quote in full. The TL;DR formula: the gist of the topic + the key figure with its source + what the reader will get next.</p>
+
+<h2>Factor 8. A scannable structure</h2>
+<p>Phrase H2 headings as questions or short statements ("What Is GEO," "Why It Happened Now"); one paragraph = one thought, 3–5 sentences; there should be no "empty" screens between the introduction and the conclusions. A quick eyeball test: scroll through the article in 20 seconds, reading only the headings and the first paragraph of each section. If the thread of meaning holds up, the structure works.</p>
+
+<h2>The technical minimum: let the bots see you</h2>
+<p>Content edits are useless if an AI crawler cannot fetch the page. Three mandatory items:</p>
+<pre><code># robots.txt — explicitly allow AI crawlers
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: ClaudeBot
+Allow: /</code></pre>
+<ol>
+  <li><strong>Server-rendered HTML.</strong> Key text must be in the HTML, not loaded via JavaScript. ChatGPT and Perplexity do not always execute JS; static pages win. The site you are reading is pure HTML with no JS.</li>
+  <li><strong>No walls.</strong> An article behind a login or a paywall is never cited: the crawler will not see the content.</li>
+  <li><strong>schema.org markup.</strong> Article and FAQPage in JSON-LD help engines attribute the heading, date, and author correctly.</li>
+</ol>
+
+<h2>A 10-point pre-publication checklist</h2>
+<ol>
+  <li>The "X is …" definition appears within the first 100 words.</li>
+  <li>The article contains at least 3–5 figures with a named source and a date.</li>
+  <li>There is at least one table or a numbered list of steps.</li>
+  <li>The end has an FAQ block with 3 questions phrased the way people actually ask.</li>
+  <li>A TL;DR block of 3–4 sentences sits right under the heading.</li>
+  <li>H2 headings read as stand-alone answers to questions.</li>
+  <li>Brand and product names are spelled out fully and consistently throughout the text.</li>
+  <li>The update date is shown on the page; figures include months and years.</li>
+  <li>AI crawlers are allowed in robots.txt; the text is accessible without a login.</li>
+  <li>Article/FAQPage markup is connected; the page is served as server-rendered HTML.</li>
+</ol>
+
+<h2>How to measure results</h2>
+<p>Keep a list of 5–10 prompts your page should ideally answer, and once a week put them to ChatGPT and Perplexity in a clean chat. Record whether the brand is mentioned, whether the link is cited, and who gets cited instead of you. In your site analytics, track referral traffic from chatgpt.com, perplexity.ai, and gemini.google.com. The trend matters more than absolute values: a week-over-week rise in your share of mentions is the main signal that GEO is working.</p>
+
+<div class="cta-box">
+  <b>An automated audit instead of manual checking</b>
+  <p>The GEO Auditor skill ($19) runs your article through all 8 factors from this piece, assigns a score out of 80, flags the red lines, and delivers ready-made wording for the fixes. The free 10-point checklist is in the store too. Payment in USDT, the file arrives in Telegram instantly.</p>
+  <a class="btn" href="https://t.me/Newagentstorebot">Open the Store in Telegram</a>
+</div>
+
+<section class="faq">
+  <h2>FAQ</h2>
+  <details>
+    <summary>Should GPTBot and PerplexityBot be allowed in robots.txt?</summary>
+    <p>Yes, if the goal is citation. GPTBot handles indexing for ChatGPT, OAI-SearchBot handles search mode, PerplexityBot handles Perplexity's crawling, and Google-Extended governs the use of content in Gemini. A site that blocks these bots drops out of the pool of potential sources entirely.</p>
+  </details>
+  <details>
+    <summary>How much statistics and how many sources does an article need?</summary>
+    <p>At least 3–5 key figures with a named source and a date. According to the Princeton study (KDD 2024), quotes, statistics, and source attribution produced the largest visibility gain — up to +40%.</p>
+  </details>
+  <details>
+    <summary>Do backlinks help you get into ChatGPT answers?</summary>
+    <p>The direct impact of a link profile on citation is unconfirmed — explicit facts, structure, and freshness work stronger. Still, an authoritative domain and fast indexing help indirectly: without indexing there is nothing to cite, so basic SEO remains the foundation.</p>
+  </details>
+</section>
+
+<section class="sources">
+  <h2>Sources</h2>
+  <ul>
+    <li>Aggarwal et al. — GEO: Generative Engine Optimization, KDD 2024 (arXiv 2311.09735): up to +40% visibility, +115% for low-ranking pages.</li>
+    <li>OpenAI documentation on GPTBot and OAI-SearchBot; Perplexity documentation on PerplexityBot; Google documentation on Google-Extended.</li>
+    <li>Similarweb — AI Referral Traffic Winners (June 2025): the scale and growth of AI-driven visits.</li>
+    <li>Ahrefs — AI Overviews Reduce Clicks (April 2025, February 2026 update): the dynamics of classic SERP CTR.</li>
+  </ul>
+</section>
+
+<nav class="next">
+  <a href="what-is-geo.html"><span class="nlabel">Basics</span>What Is GEO, Explained Simply</a>
+  <a href="geo-vs-seo.html"><span class="nlabel">Comparison</span>GEO vs SEO: a Table of Differences</a>
+</nav>
+</article>
+</main>
+
+<footer>
+  NEWAGENTSTORE · GEO journal · Payment and delivery — in the bot <a href="https://t.me/Newagentstorebot">t.me/Newagentstorebot</a>
+</footer>
+</body>
+</html>

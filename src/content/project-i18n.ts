@@ -221,7 +221,7 @@ export const GEO: Record<Lang, GeoDict> = {
     a1: "Что такое GEO (Generative Engine Optimization) простыми словами — 2026",
     a2: "Как попасть в ответы ChatGPT и Perplexity: 8 факторов цитируемости",
     a3: "GEO vs SEO: отличия в таблице и стратегия на 2026 год",
-    notePre: "Журнал ведётся на русском языке, адрес — geo.regkits.com. Связанные инструменты: GEO Auditor в ",
+    notePre: "Журнал выходит на восьми языках: русская версия — geo.regkits.com, переводы — regkits.com/journal/. Связанные инструменты: GEO Auditor в ",
     notePost: " и бесплатный Answer-Checklist.",
   },
   en: {
@@ -235,7 +235,7 @@ export const GEO: Record<Lang, GeoDict> = {
     a1: "What is GEO (Generative Engine Optimization) in plain words — 2026",
     a2: "How to get into ChatGPT and Perplexity answers: 8 citability factors",
     a3: "GEO vs SEO: differences in a table and a 2026 strategy",
-    notePre: "The journal is published in Russian at geo.regkits.com. Related tools: GEO Auditor in ",
+    notePre: "The journal is published in eight languages: the Russian original at geo.regkits.com, translations at regkits.com/journal/. Related tools: GEO Auditor in ",
     notePost: " and the free Answer-Checklist.",
   },
   pt: {
@@ -249,7 +249,7 @@ export const GEO: Record<Lang, GeoDict> = {
     a1: "O que é GEO (Generative Engine Optimization) em palavras simples — 2026",
     a2: "Como entrar nas respostas do ChatGPT e Perplexity: 8 fatores de citabilidade",
     a3: "GEO vs SEO: diferenças em tabela e estratégia para 2026",
-    notePre: "A revista é publicada em russo em geo.regkits.com. Ferramentas relacionadas: GEO Auditor no ",
+    notePre: "A revista é publicada em oito idiomas: o original em russo está em geo.regkits.com e as traduções em regkits.com/journal/. Ferramentas relacionadas: GEO Auditor no ",
     notePost: " e o gratuito Answer-Checklist.",
   },
   es: {
@@ -263,7 +263,7 @@ export const GEO: Record<Lang, GeoDict> = {
     a1: "Qué es GEO (Generative Engine Optimization) en palabras sencillas — 2026",
     a2: "Cómo entrar en las respuestas de ChatGPT y Perplexity: 8 factores de citabilidad",
     a3: "GEO vs SEO: diferencias en una tabla y estrategia para 2026",
-    notePre: "La revista se publica en ruso en geo.regkits.com. Herramientas relacionadas: GEO Auditor en ",
+    notePre: "La revista se publica en ocho idiomas: el original en ruso está en geo.regkits.com y las traducciones en regkits.com/journal/. Herramientas relacionadas: GEO Auditor en ",
     notePost: " y el gratuito Answer-Checklist.",
   },
   vi: {
@@ -277,7 +277,7 @@ export const GEO: Record<Lang, GeoDict> = {
     a1: "GEO (Generative Engine Optimization) là gì, giải thích đơn giản — 2026",
     a2: "Cách xuất hiện trong câu trả lời của ChatGPT và Perplexity: 8 yếu tố citability",
     a3: "GEO vs SEO: khác biệt trong bảng và chiến lược cho 2026",
-    notePre: "Tạp chí đăng bằng tiếng Nga tại geo.regkits.com. Công cụ liên quan: GEO Auditor trong ",
+    notePre: "Tạp chí phát hành bằng tám ngôn ngữ: bản tiếng Nga gốc tại geo.regkits.com, bản dịch tại regkits.com/journal/. Công cụ liên quan: GEO Auditor trong ",
     notePost: " và Answer-Checklist miễn phí.",
   },
   ko: {
@@ -291,7 +291,7 @@ export const GEO: Record<Lang, GeoDict> = {
     a1: "GEO(Generative Engine Optimization)란 무엇인가 — 2026",
     a2: "ChatGPT·Perplexity 답변에 등장하는 법: 8가지 인용성 요인",
     a3: "GEO vs SEO: 표로 정리한 차이와 2026년 전략",
-    notePre: "저널은 러시아어로 geo.regkits.com에서 발행됩니다. 관련 도구: ",
+    notePre: "저널은 8개 언어로 발행됩니다: 러시아어 원문은 geo.regkits.com, 번역본은 regkits.com/journal/에 있습니다. 관련 도구: ",
     notePost: "의 GEO Auditor와 무료 Answer-Checklist.",
   },
   ja: {
@@ -305,7 +305,7 @@ export const GEO: Record<Lang, GeoDict> = {
     a1: "GEO(Generative Engine Optimization)とは何か、わかりやすく解説 — 2026",
     a2: "ChatGPTとPerplexityの回答に引用される方法：8つの引用性要素",
     a3: "GEO vs SEO：表で見る違いと2026年の戦略",
-    notePre: "ジャーナルはロシア語で geo.regkits.com にて発行しています。関連ツール：",
+    notePre: "ジャーナルは8言語で発行しています：ロシア語原文は geo.regkits.com、翻訳版は regkits.com/journal/。関連ツール：",
     notePost: " の GEO Auditor と無料の Answer-Checklist。",
   },
   id: {
@@ -319,7 +319,7 @@ export const GEO: Record<Lang, GeoDict> = {
     a1: "Apa itu GEO (Generative Engine Optimization) secara sederhana — 2026",
     a2: "Cara muncul di jawaban ChatGPT dan Perplexity: 8 faktor sitabilitas",
     a3: "GEO vs SEO: perbedaan dalam tabel dan strategi 2026",
-    notePre: "Jurnal diterbitkan dalam bahasa Rusia di geo.regkits.com. Alat terkait: GEO Auditor di ",
+    notePre: "Jurnal terbit dalam delapan bahasa: asli bahasa Rusia di geo.regkits.com, terjemahan di regkits.com/journal/. Alat terkait: GEO Auditor di ",
     notePost: " dan Answer-Checklist gratis.",
   },
 };

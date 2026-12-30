@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { GEO } from "@/content/project-i18n";
 import { clusterLangsProject } from "@/content/project-urls";
 import type { Lang } from "@/types";
+import ProjectsCards from "./ProjectsCards";
 
 /**
  * Dedicated project page: GEO Journal — one of the three regkits.com
@@ -66,26 +67,33 @@ export function geoPageMetadata(lang: Lang): Metadata {
 
 export default function GeoProjectPage({ lang }: { lang: Lang }) {
   const c = GEO[lang];
+  // Russian original lives on geo.regkits.com; the other seven languages are
+  // served from this site under /journal/{lang}/ (same articles, translated).
+  const ru = lang === "ru";
+  const journalBase = `https://geo.regkits.com/`;
+  const base = ru ? journalBase : `/journal/${lang}/`;
+  const links = {
+    home: base,
+    a1url: ru ? "https://geo.regkits.com/chto-takoe-geo.html" : `/journal/${lang}/what-is-geo.html`,
+    a2url: ru
+      ? "https://geo.regkits.com/kak-popast-v-otvety-chatgpt.html"
+      : `/journal/${lang}/get-into-chatgpt-answers.html`,
+    a3url: ru ? "https://geo.regkits.com/geo-vs-seo.html" : `/journal/${lang}/geo-vs-seo.html`,
+  };
   return (
     <div className="rk-p">
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
-      <div className="rk-top rk-wrap">
-        <span style={{ fontSize: 13.5, color: "#64748b" }}>regkits.com · projects</span>
-        <nav>
-          <a href="/">Laws</a>
-          <a href="/store/">Agent Store</a>
-          <a href="/geo/" className="on">GEO Journal</a>
-        </nav>
-      </div>
+      {/* Large cross-project cards at the very top (moved up + enlarged). */}
+      <ProjectsCards lang={lang} current="geo" variant="large" />
       <header className="rk-header rk-wrap">
         <span className="rk-kicker">GEO Journal</span>
         <h1>{c.h1}</h1>
         <p className="rk-sub">{c.sub}</p>
         <div className="rk-cta">
-          <a className="rk-btn1" href="https://geo.regkits.com/">
-            geo.regkits.com →
+          <a className="rk-btn1" href={links.home}>
+            {ru ? "geo.regkits.com →" : `/journal/${lang}/ →`}
           </a>
-          <a className="rk-btn2" href="https://geo.regkits.com/chto-takoe-geo.html">
+          <a className="rk-btn2" href={links.a1url}>
             {c.startCta}
           </a>
         </div>
@@ -93,17 +101,17 @@ export default function GeoProjectPage({ lang }: { lang: Lang }) {
       <main className="rk-wrap">
         <h2>{c.articlesHeading}</h2>
         <div className="rk-list">
-          <a className="rk-item" href="https://geo.regkits.com/chto-takoe-geo.html">
+          <a className="rk-item" href={links.a1url}>
             <b>{c.a1}</b>
-            <span>geo.regkits.com/chto-takoe-geo.html</span>
+            <span>{links.a1url}</span>
           </a>
-          <a className="rk-item" href="https://geo.regkits.com/kak-popast-v-otvety-chatgpt.html">
+          <a className="rk-item" href={links.a2url}>
             <b>{c.a2}</b>
-            <span>geo.regkits.com/kak-popast-v-otvety-chatgpt.html</span>
+            <span>{links.a2url}</span>
           </a>
-          <a className="rk-item" href="https://geo.regkits.com/geo-vs-seo.html">
+          <a className="rk-item" href={links.a3url}>
             <b>{c.a3}</b>
-            <span>geo.regkits.com/geo-vs-seo.html</span>
+            <span>{links.a3url}</span>
           </a>
         </div>
         <p className="rk-note">

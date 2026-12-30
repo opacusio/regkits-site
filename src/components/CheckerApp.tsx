@@ -7,6 +7,7 @@ import { QUIZZES } from "@/quiz";
 import type { Jurisdiction, Lang, QuizOutcome, Step } from "@/types";
 import Footer from "./Footer";
 import Header from "./Header";
+import ProjectsCards from "./ProjectsCards";
 import Quiz from "./Quiz";
 import Result from "./Result";
 import StartScreen from "./StartScreen";
@@ -86,6 +87,9 @@ export default function CheckerApp({ initialLang = "en" }: { initialLang?: Lang 
   return (
     <div className="flex min-h-screen flex-col bg-white">
       <Header t={t} lang={lang} onHome={restart} />
+      {/* Project cross-links at the very top of every page: large cards on the
+          start screen, a compact strip while the funnel is in progress. */}
+      <ProjectsCards lang={lang} current="laws" variant={step === "jurisdiction" ? "large" : "compact"} />
       <main className="flex-1">
         {step !== "jurisdiction" && (
           <div className="border-b border-slate-100 bg-slate-50 px-4 py-4 sm:py-5">

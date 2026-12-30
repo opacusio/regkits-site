@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { STORE } from "@/content/project-i18n";
 import { clusterLangsProject } from "@/content/project-urls";
 import type { Lang } from "@/types";
+import ProjectsCards from "./ProjectsCards";
 
 /**
  * Dedicated project page: Agent Store (Newagentstore) — one of the three
@@ -70,14 +71,8 @@ export default function StoreProjectPage({ lang }: { lang: Lang }) {
   return (
     <div className="rk-p">
       <style dangerouslySetInnerHTML={{ __html: CSS }} />
-      <div className="rk-top rk-wrap">
-        <span style={{ fontSize: 13.5, color: "#64748b" }}>regkits.com · projects</span>
-        <nav>
-          <a href="/">Laws</a>
-          <a href="/store/" className="on">Agent Store</a>
-          <a href="/geo/">GEO Journal</a>
-        </nav>
-      </div>
+      {/* Large cross-project cards at the very top (moved up + enlarged). */}
+      <ProjectsCards lang={lang} current="store" variant="large" />
       <header className="rk-header rk-wrap">
         <span className="rk-kicker">Agent Store</span>
         <h1>Newagentstore</h1>

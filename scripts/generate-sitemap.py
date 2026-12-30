@@ -75,6 +75,14 @@ for lang in LANGS:
 for tool in TOOLS:
     urls.append(url(f"/tools/{tool}/", "monthly", "0.7"))
 
+# GEO journal translations (7 languages x 4 pages). The Russian original
+# lives on geo.regkits.com (separate sitemap on the VPS) and is NOT listed here.
+JOURNAL_SLUGS = ["", "what-is-geo", "geo-vs-seo", "get-into-chatgpt-answers"]
+for lang in ["en", "es", "pt", "vi", "ja", "ko", "id"]:
+    for slug in JOURNAL_SLUGS:
+        loc = f"/journal/{lang}/" if not slug else f"/journal/{lang}/{slug}.html"
+        urls.append(url(loc, "monthly", "0.5"))
+
 xml = (
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
