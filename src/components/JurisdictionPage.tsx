@@ -99,10 +99,10 @@ export default function JurisdictionPage({
                   href={v.href}
                   hrefLang={v.lang}
                   aria-current={v.active ? "true" : undefined}
-                  className={`rounded-full border px-3 py-1 text-xs font-semibold transition-colors ${
+                  className={`rounded-full border px-3.5 py-1.5 text-sm font-bold tracking-wide transition-colors ${
                     v.active
-                      ? "border-amber-400/60 bg-amber-400/15 text-amber-200"
-                      : "border-white/25 text-white/80 hover:border-white/60 hover:text-white"
+                      ? "border-amber-400/70 bg-amber-400/20 text-amber-200"
+                      : "border-white/30 bg-white/5 text-white/85 hover:border-white/70 hover:text-white"
                   }`}
                 >
                   {v.label}

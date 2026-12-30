@@ -39,9 +39,13 @@ urls.append(url("/", "weekly", "1.0"))
 for lang in LANGS[1:]:
     urls.append(url(f"/{lang}/", "weekly", "0.9"))
 
-# dedicated project pages
+# dedicated project pages: home lang keeps the root URL, others /{lang}/...
 urls.append(url("/store/", "monthly", "0.7"))
 urls.append(url("/geo/", "monthly", "0.7"))
+for lang in LANGS:
+    if lang != "ru":
+        urls.append(url(f"/{lang}/store/", "monthly", "0.6"))
+        urls.append(url(f"/{lang}/geo/", "monthly", "0.6"))
 
 # landing variants
 urls.append(url("/landing/", "weekly", "0.9"))

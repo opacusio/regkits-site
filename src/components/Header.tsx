@@ -14,8 +14,13 @@ interface HeaderProps {
 export default function Header({ t, lang, onHome }: HeaderProps) {
   return (
     <header className="print-hide sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
-      {/* min-h + flex-wrap: 8 language pills wrap to a second row on phones. */}
-      <div className="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-2 sm:px-6">
+      {/*
+        Three-column grid: brand | LARGE language cross-links (the prominent
+        middle slot — every language version one tap away) | spacer balancing
+        the brand width so the switcher sits optically centered. On phones the
+        pills keep their own row and wrap under the brand.
+      */}
+      <div className="mx-auto grid min-h-16 w-full max-w-6xl grid-cols-[auto_1fr] items-center gap-x-4 gap-y-2 px-4 py-2 sm:grid-cols-[auto_1fr_auto] sm:px-6">
         <Link
           href="/"
           onClick={(e) => {
@@ -38,7 +43,13 @@ export default function Header({ t, lang, onHome }: HeaderProps) {
             {SITE_NAME}
           </span>
         </Link>
-        <LanguageSwitcher lang={lang} label={t.ui.langLabel} />
+        <div className="flex justify-end sm:justify-center">
+          <LanguageSwitcher lang={lang} label={t.ui.langLabel} />
+        </div>
+        <div
+          aria-hidden="true"
+          className="hidden sm:block sm:w-[218px]"
+        />
       </div>
     </header>
   );

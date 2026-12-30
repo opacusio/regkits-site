@@ -25,15 +25,17 @@ interface LanguageSwitcherProps {
 }
 
 /**
- * All 8 locales as compact pills — every language is visible at once (short
- * codes fit even on phones; the full native name is the tooltip/aria-label).
+ * All 8 locales as LARGE pills, centered in the header — the cross-language
+ * links are the primary navigation between the 8 language versions, so they
+ * get the prominent middle slot instead of the old tiny corner pills (every
+ * language is visible at once; the full native name is the tooltip/aria-label).
  * No hidden dropdown: users kept asking where the other languages are.
  */
 export default function LanguageSwitcher({ lang, label }: LanguageSwitcherProps) {
   return (
     <nav
       aria-label={label}
-      className="flex flex-wrap items-center justify-end gap-1"
+      className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2"
     >
       {LANGS.map((code) => {
         const active = code === lang;
@@ -53,8 +55,10 @@ export default function LanguageSwitcher({ lang, label }: LanguageSwitcherProps)
                 /* private mode */
               }
             }}
-            className={`rounded-full px-2 py-1 text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 ${
-              active ? "bg-navy-900 text-white" : "text-slate-600 hover:bg-slate-100"
+            className={`rounded-full px-3 py-1.5 text-sm font-bold tracking-wide shadow-sm transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 sm:px-3.5 sm:text-[15px] ${
+              active
+                ? "border border-navy-900 bg-navy-900 text-white"
+                : "border border-slate-300 bg-white text-slate-700 hover:border-navy-700 hover:bg-slate-100 hover:text-navy-900"
             }`}
           >
             {LANG_SHORT[code]}
