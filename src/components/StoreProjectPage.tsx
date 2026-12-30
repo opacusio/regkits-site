@@ -86,7 +86,10 @@ export default function StoreProjectPage({ lang }: { lang: Lang }) {
           <a className="rk-btn1" href="https://store.regkits.com/">
             store.regkits.com →
           </a>
-          <a className="rk-btn2" href="https://t.me/Newagentstorebot">
+          <a
+            className="rk-btn2"
+            href="https://t.me/Newagentstorebot?start=src_site_store"
+          >
             {c.catalogBtn}
           </a>
         </div>
@@ -132,7 +135,10 @@ export default function StoreProjectPage({ lang }: { lang: Lang }) {
         </div>
         <p className="rk-note">
           {c.notePre}
-          <a href="https://t.me/Newagentstorebot" style={{ color: "#7c3aed" }}>
+          <a
+            href="https://t.me/Newagentstorebot?start=src_site_store"
+            style={{ color: "#7c3aed" }}
+          >
             @Newagentstorebot
           </a>
           {c.notePost}
